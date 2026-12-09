@@ -1,0 +1,144 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tbl50phqwemRrAXd",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 22,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl50phqwemRrAXd-0.ndjson",
+  "record_file_size_bytes": 6763,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl50phqwemRrAXd-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QflXTCWye"
+    },
+    "动作": {
+      "field_id": "fldBCQUOns",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "edit"
+    },
+    "备注": {
+      "field_id": "fld3yIbOiI",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 32
+      },
+      "example": "巡检类：履约"
+    },
+    "工作流名称": {
+      "field_id": "fldGArMam6",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 12
+      },
+      "example": "商品采集"
+    },
+    "工作流标识": {
+      "field_id": "fldubO6eLA",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 23
+      },
+      "example": "ad-batch"
+    },
+    "数据源": {
+      "field_id": "fldQpQ0F6M",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "page"
+      ]
+    },
+    "状态": {
+      "field_id": "fldzZPcI6I",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "已落地"
+      ]
+    },
+    "窗口": {
+      "field_id": "fld2KYEMlo",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 18,
+        "max_length": 9
+      },
+      "example": "7,15,30"
+    },
+    "表id": {
+      "field_id": "flddUUlOn9",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 19,
+        "max_length": 16
+      },
+      "example": "tblVl4IEd6T0fjmG"
+    },
+    "采集器": {
+      "field_id": "fldNfnLXB3",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 14,
+        "max_length": 25
+      },
+      "example": "order_sales"
+    },
+    "门": {
+      "field_id": "fldbh3jE39",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 15
+      },
+      "example": "none"
+    },
+    "阈值": {
+      "field_id": "fld2zQVoQt",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 38
+      },
+      "example": "{}"
+    }
+  }
+}

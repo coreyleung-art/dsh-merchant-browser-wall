@@ -1,0 +1,183 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblzo1UvfK8UDpsg",
+  "rev": 2,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 64,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblzo1UvfK8UDpsg-0.ndjson",
+  "record_file_size_bytes": 35462,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblzo1UvfK8UDpsg-0.manifest.json",
+  "columns": {
+    "API 字段名": {
+      "field_id": "fldkBskdNC",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 41
+      },
+      "example": "name"
+    },
+    "DOM 选择器": {
+      "field_id": "fldI5phdOr",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 60
+      },
+      "example": "#skuList"
+    },
+    "Tab": {
+      "field_id": "fldenhxLyU",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "基础详情"
+      ]
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QRjDYmLHr"
+    },
+    "validatorKey": {
+      "field_id": "fldffK07BT",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 18,
+        "max_length": 35
+      },
+      "example": "preSale"
+    },
+    "备注": {
+      "field_id": "fldNvp8Tcr",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 4,
+        "max_length": 58
+      },
+      "example": "上限 15 字"
+    },
+    "字段名": {
+      "field_id": "fld6FXpqsc",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 6
+      },
+      "example": "色系"
+    },
+    "字段类型": {
+      "field_id": "fld2zdUz5Q",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "文本"
+      ]
+    },
+    "当前值示例": {
+      "field_id": "fldlYGhFvu",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 24
+      },
+      "example": "19"
+    },
+    "是否必填": {
+      "field_id": "fldRBpPRrD",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "是"
+      ]
+    },
+    "模块": {
+      "field_id": "fldKbOtlgd",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 4
+      },
+      "example": "基础详情"
+    },
+    "登记键": {
+      "field_id": "fldqpJi4fE",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 16
+      },
+      "example": "基础详情/类目属性/色系"
+    },
+    "读取方式": {
+      "field_id": "fldMhFhM4y",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 68
+      },
+      "example": "input.value"
+    },
+    "走查状态": {
+      "field_id": "fldN1uYeFW",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "已实测"
+      ]
+    },
+    "输入方式": {
+      "field_id": "fldLCtApxB",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "input"
+      ]
+    }
+  }
+}

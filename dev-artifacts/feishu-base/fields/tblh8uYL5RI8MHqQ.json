@@ -1,0 +1,114 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldWKAwSVu",
+        "id": "fldNFE7zMo",
+        "link_table": "tblQVV6qGLOgAEuO",
+        "name": "关联巡检任务",
+        "type": "link"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldvPpAUUt",
+        "id": "fldIWZBp4m",
+        "link_table": "tblavylPPLnrTrQv",
+        "name": "关联处理原语",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldbJ6kyMN",
+        "name": "问题名称",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldbyk9O5b",
+        "multiple": false,
+        "name": "大类",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "违规"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "售后"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "商品"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "流量"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "经营"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "系统"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld8D9O6yy",
+        "multiple": false,
+        "name": "严重程度",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "高"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "中"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "低"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldAidGhaJ",
+        "name": "判定标准",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 6
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

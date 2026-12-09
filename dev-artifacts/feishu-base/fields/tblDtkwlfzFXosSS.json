@@ -1,0 +1,189 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "expression": "[预估到手]/0.25",
+        "id": "fldKashfLb",
+        "name": "原价",
+        "type": "formula"
+      },
+      {
+        "default_value": null,
+        "id": "fldGVcxcgF",
+        "name": "预估低位成本（花材资产+配送）",
+        "style": {
+          "percentage": false,
+          "precision": 0,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "expression": "[预估到手]-[预估低位成本（花材资产+配送）]-[预估到手]*0.12",
+        "id": "fldvgNzv1z",
+        "name": "低位毛利",
+        "type": "formula"
+      },
+      {
+        "default_value": null,
+        "id": "fld2K9ybhE",
+        "name": "店铺",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "flddS1nLkg",
+        "name": "预估到手",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "expression": "[低位毛利]/[预估到手]",
+        "id": "fldE7YFBGi",
+        "name": "低位毛利率",
+        "type": "formula"
+      },
+      {
+        "default_value": null,
+        "id": "fldgEz1ZfZ",
+        "name": "所属分类",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "id": "fldJzKhRyo",
+        "name": "商品图片",
+        "style": {
+          "type": "plain"
+        },
+        "type": "attachment"
+      },
+      {
+        "default_value": null,
+        "id": "fldrcbOBXg",
+        "name": "店内码",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldirie3fc",
+        "name": "可上架日期",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fld5WAbpdB",
+        "multiple": false,
+        "name": "出品尺寸要求",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "XS"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "S"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "M"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "L"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld5VNfyfR",
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "已下架"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "售卖中"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "已售罄"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "expression": "[高位毛利]/[预估到手]",
+        "id": "fldD9DQHlC",
+        "name": "高位毛利率",
+        "type": "formula"
+      },
+      {
+        "expression": "[预估到手]-[预估高位成本（花材资材+配送）]-[预估到手]*0.12",
+        "id": "fldIOeQey3",
+        "name": "高位毛利",
+        "type": "formula"
+      },
+      {
+        "default_value": null,
+        "id": "fldh8FQ7i9",
+        "name": "预估高位成本（花材资材+配送）",
+        "style": {
+          "percentage": false,
+          "precision": 0,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fld5SDMJMm",
+        "name": "商品名称",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 16
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

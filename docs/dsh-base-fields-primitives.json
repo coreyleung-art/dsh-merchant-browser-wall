@@ -1,0 +1,11 @@
+[
+  {"name":"原语ID","type":"text"},
+  {"name":"名称","type":"text"},
+  {"name":"平台","type":"text"},
+  {"name":"风险","type":"select","multiple":false,"options":[{"name":"只读"},{"name":"低"},{"name":"高"}]},
+  {"name":"域","type":"text"},
+  {"name":"决策","type":"select","multiple":false,"options":[{"name":"adopt-implemented"},{"name":"adopt-contract-only"},{"name":"defer-read"},{"name":"contract-candidate"},{"name":"gated-candidate"}]},
+  {"name":"映射动作","type":"text"},
+  {"name":"Base记录ID","type":"text"},
+  {"name":"状态","type":"select","multiple":false,"options":[{"name":"mapped"},{"name":"unmapped"},{"name":"stale"},{"name":"placeholder"}]}
+]

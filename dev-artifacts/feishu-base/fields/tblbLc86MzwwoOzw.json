@@ -1,0 +1,96 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fld5klwOec",
+        "name": "内容",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldQ4HppE1",
+        "name": "关联工具",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld7PAkoQ3",
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "生效"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "待补"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldSK048K8",
+        "name": "规则编号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldanXAzw6",
+        "multiple": false,
+        "name": "层级",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "整改规则R"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "纪律D"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "门G"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldlmaz6vQ",
+        "name": "名称",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 6
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

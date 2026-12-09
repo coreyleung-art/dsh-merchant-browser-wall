@@ -1,0 +1,199 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tbliZmXf5b8NhLt5",
+  "rev": 3,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 10,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbliZmXf5b8NhLt5-0.ndjson",
+  "record_file_size_bytes": 5642,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbliZmXf5b8NhLt5-0.manifest.json",
+  "columns": {
+    "acctId": {
+      "field_id": "fldbNbqFVn",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 4,
+        "min": 246475746,
+        "max": 288118623,
+        "avg": 272589139.8333333
+      },
+      "example": 280637477
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QIbNSIfss"
+    },
+    "store_id": {
+      "field_id": "fldYdWSKg0",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 2,
+        "max": 13,
+        "avg": 7.5
+      },
+      "example": 2
+    },
+    "wmPoiId": {
+      "field_id": "fld5zBmu6R",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 4,
+        "min": 28964828,
+        "max": 33511480,
+        "avg": 31840671.333333332
+      },
+      "example": 32768686
+    },
+    "发货门店": {
+      "field_id": "flduqqOTDf",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "天河店"
+      ]
+    },
+    "品类": {
+      "field_id": "fldZXRJI6t",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 19
+      },
+      "example": "鲜花"
+    },
+    "地址": {
+      "field_id": "fldSCbJpYk",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 18
+      },
+      "example": "佛山禅城区惠景一街"
+    },
+    "备注": {
+      "field_id": "fldC1acj93",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 82
+      },
+      "example": "账号 mt605290d；2026-06-26 首单"
+    },
+    "数据最后日期": {
+      "field_id": "fld2re0W8R",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 10
+      },
+      "example": "—"
+    },
+    "最后摸查时间": {
+      "field_id": "fldcsJp9xj",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-10-22T11:00:00.000+08:00",
+        "max": "2026-10-22T11:00:00.000+08:00"
+      },
+      "example": "2026-10-22T11:00:00.000+08:00"
+    },
+    "渠道": {
+      "field_id": "fldrxEAYOo",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "美团"
+      ]
+    },
+    "状态": {
+      "field_id": "fld1mz1AwM",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "营业中"
+      ]
+    },
+    "登录态": {
+      "field_id": "fldO2zMcVm",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "已登录"
+      ]
+    },
+    "端口": {
+      "field_id": "fldy0qDcAb",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 9200,
+        "max": 9209,
+        "avg": 9204.5
+      },
+      "example": 9201
+    },
+    "线上店铺名": {
+      "field_id": "fldKliswHX",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 23
+      },
+      "example": "初蘅（天河店）"
+    },
+    "门店名": {
+      "field_id": "fldNM2NiY4",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 10
+      },
+      "example": "江南西店"
+    }
+  }
+}

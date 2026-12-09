@@ -1,0 +1,117 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblHc33haY58gcDk",
+  "rev": 13,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 7,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblHc33haY58gcDk-0.ndjson",
+  "record_file_size_bytes": 2854,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblHc33haY58gcDk-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28PanyK7fPo"
+    },
+    "处置": {
+      "field_id": "fldpgd0tAi",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "修正操作"
+      ]
+    },
+    "实际操作": {
+      "field_id": "fldGBB2xvA",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 25
+      },
+      "example": "工具只2维"
+    },
+    "手册标准": {
+      "field_id": "flddTvaAqU",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 38
+      },
+      "example": "S1树4分支"
+    },
+    "描述": {
+      "field_id": "fldqoekzY1",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 47
+      },
+      "example": "取消率阈值放宽到8%"
+    },
+    "漂移单号": {
+      "field_id": "fldckTRKf9",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 9
+      },
+      "example": "DRIFT-001"
+    },
+    "状态": {
+      "field_id": "fldvf1pNsw",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "已修正"
+      ]
+    },
+    "类型": {
+      "field_id": "fldzAhSLwC",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "阈值偏离"
+      ]
+    },
+    "验证结论": {
+      "field_id": "fldGHb2yWn",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 32
+      },
+      "example": "手册对,工具缺——盲区"
+    }
+  }
+}

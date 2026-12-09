@@ -1,0 +1,9 @@
+[
+  {"name":"指标","type":"text"},
+  {"name":"Base值","type":"number"},
+  {"name":"插件值","type":"number"},
+  {"name":"差异","type":"number"},
+  {"name":"状态","type":"select","multiple":false,"options":[{"name":"一致"},{"name":"stale"},{"name":"冲突"}]},
+  {"name":"核对时间","type":"datetime"},
+  {"name":"备注","type":"text"}
+]

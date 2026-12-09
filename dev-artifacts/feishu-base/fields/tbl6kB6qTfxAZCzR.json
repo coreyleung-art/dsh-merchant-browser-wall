@@ -1,0 +1,157 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fld7exHRS2",
+        "name": "顺序",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldSQhoLE1",
+        "name": "门店",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldIimAu1N",
+        "name": "二级明细",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldfMuHrrZ",
+        "multiple": false,
+        "name": "类型",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "运营位"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "结构轴"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "场景"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "人群"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "自用"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "空间"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "配件"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "低频"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "兜底"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "其他"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldVIHckri",
+        "name": "二级数",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldtGFNzCY",
+        "name": "分类名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldVKm5xtj",
+        "name": "门店ID",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldxgbEgEV",
+        "name": "分类ID",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldmPf1P73",
+        "name": "商品数",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      }
+    ],
+    "total": 9
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

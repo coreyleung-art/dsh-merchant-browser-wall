@@ -1,0 +1,128 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblQVV6qGLOgAEuO",
+  "rev": 8,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 17,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblQVV6qGLOgAEuO-0.ndjson",
+  "record_file_size_bytes": 4128,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblQVV6qGLOgAEuO-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28PVxDUuxs3"
+    },
+    "优先级": {
+      "field_id": "fldNr3Jeom",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "A"
+      ]
+    },
+    "关联问题分类": {
+      "field_id": "fldWKAwSVu",
+      "field_type": "link",
+      "physical_type": "array<struct<id string>>",
+      "stats": {
+        "empty_count": 17,
+        "max_length": 0,
+        "avg_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "巡检项": {
+      "field_id": "fldGOX714u",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 16
+      },
+      "example": "查看评价"
+    },
+    "执行频率": {
+      "field_id": "fldWuiRm6O",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "每日"
+      ]
+    },
+    "触发方式": {
+      "field_id": "fldE1Blwgc",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "手动"
+      ]
+    },
+    "负责人": {
+      "field_id": "fldsJOUFtl",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 14,
+        "max_length": 2
+      },
+      "example": "AI"
+    },
+    "采集器": {
+      "field_id": "fldrPWJok6",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 14,
+        "max_length": 39
+      },
+      "example": "dsh-plugin-daily-dual-verify-inspection"
+    },
+    "项编号": {
+      "field_id": "fld7w5b1qQ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 4
+      },
+      "example": "I01"
+    },
+    "频次": {
+      "field_id": "fldycG6jXZ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 3,
+        "max_length": 6
+      },
+      "example": "③"
+    }
+  }
+}

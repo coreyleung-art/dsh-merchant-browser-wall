@@ -1,0 +1,83 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblI9Ro4yefcam8G",
+  "rev": 85,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 2000,
+  "page_count": 1,
+  "has_more": true,
+  "next_offset": 2000,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblI9Ro4yefcam8G-0.ndjson",
+  "record_file_size_bytes": 446686,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblI9Ro4yefcam8G-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QuFwZNszK"
+    },
+    "件数": {
+      "field_id": "fld8DNpgFl",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 1,
+        "max": 462,
+        "avg": 13.829
+      },
+      "example": 3
+    },
+    "商品名": {
+      "field_id": "fldROOAp08",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 40
+      },
+      "example": "梯形手提袋-单拍不送-鲜花礼物手提袋一个-下单同拍"
+    },
+    "日期": {
+      "field_id": "fldLcsLoWE",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "20261021"
+    },
+    "毛销售额": {
+      "field_id": "fldhRg9xgq",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0.01,
+        "max": 25075,
+        "avg": 634.7955550000001
+      },
+      "example": 1
+    },
+    "门店ID": {
+      "field_id": "fldpWFFqKX",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 1
+      },
+      "example": "2"
+    }
+  }
+}

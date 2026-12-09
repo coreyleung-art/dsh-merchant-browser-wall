@@ -1,0 +1,91 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblpoObs2h1Rm1MT",
+  "rev": 4,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 7,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblpoObs2h1Rm1MT-0.ndjson",
+  "record_file_size_bytes": 2676,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblpoObs2h1Rm1MT-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QMgxKE5z6"
+    },
+    "事故背景": {
+      "field_id": "fldg09IYvv",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 69
+      },
+      "example": "越秀执行+泛化A簇4店"
+    },
+    "插件": {
+      "field_id": "fldslDVY0D",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 32
+      },
+      "example": "dsh-plugin-flight-gate"
+    },
+    "文档": {
+      "field_id": "fldAecCgg1",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 48
+      },
+      "example": "MTM-工作收尾结构门"
+    },
+    "状态": {
+      "field_id": "fldwse45LT",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 1,
+        "max_length": 1,
+        "avg_length": 0.8571428571428571
+      },
+      "example": [
+        "已建立"
+      ]
+    },
+    "约束": {
+      "field_id": "fldJr4qzib",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 154
+      },
+      "example": "策略项/颗粒度/值域三层枚举"
+    },
+    "门名": {
+      "field_id": "fldqlCajXY",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 9
+      },
+      "example": "工作收尾门"
+    }
+  }
+}

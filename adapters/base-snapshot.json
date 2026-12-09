@@ -1,0 +1,30 @@
+{
+  "source": "feishu-base:QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "fetchedAt": "2026-11-09",
+  "tables": 52,
+  "rows": 26719,
+  "emptyTables": ["商品分类归属"],
+  "products": 3631,
+  "structureRows": 151,
+  "latestProductDaily": "20261109",
+  "latestOrderDaily": "20261109",
+  "storeCounts": {
+    "32768686": 542,
+    "30998905": 544,
+    "32908392": 543,
+    "33511480": 520,
+    "31891737": 494,
+    "28964828": 988
+  },
+  "placeholders": 2,
+  "missingPrimitivePlatform": 9,
+  "missingPrimitiveRisk": 9,
+  "primitives": 83,
+  "capabilities": 49,
+  "changes": 361,
+  "drift": 7,
+  "rules": 26,
+  "gates": 7,
+  "errors": 58,
+  "blindSpots": 15
+}

@@ -1,0 +1,5 @@
+{"record_id":"reczz28PUXyTaFOc","关联SOP":[],"关联问题":[],"创建时间":"2026-09-01 00:26:00","参数":"port、inviteId","名称":"报名状态权威核查（enterTime判定）","平台":["跨平台"],"文本":"apply_status_check","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTb5mL","关联SOP":[],"关联问题":[],"创建时间":"2026-08-30 19:06:03","参数":"store、client、product、keyword、direction、limit","名称":"聊天记录库查询","平台":["跨平台"],"文本":"chat_records_query","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTakGQ","关联SOP":[],"关联问题":[],"创建时间":"2026-09-01 05:12:59","参数":"cmd、festival","名称":"节日备货流水线（价格雷达+成本核算+报名核查+款式BOM）","平台":["跨平台"],"文本":"festival_pipeline","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTbF41","关联SOP":[],"关联问题":[],"创建时间":"2026-09-01 06:28:21","参数":"action、params","名称":"rule-judge L1 schema 校验器（动作契约校验）","平台":["跨平台"],"文本":"l1_validate","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTawb8","关联SOP":[],"关联问题":[],"创建时间":"2026-09-01 05:31:22","参数":"action、port","名称":"消息数据登记扫描","平台":["跨平台"],"文本":"message_registry_scan","点价":1,"风险级":["只读"]}

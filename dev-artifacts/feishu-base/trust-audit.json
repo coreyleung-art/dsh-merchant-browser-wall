@@ -1,0 +1,186 @@
+{
+  "tables": 52,
+  "rows": 26719,
+  "emptyTables": [
+    "商品分类归属"
+  ],
+  "primitive": {
+    "total": 83,
+    "blankPrimitive": 0,
+    "missingPlatform": 9,
+    "missingRisk": 9,
+    "duplicatePrimitiveIds": []
+  },
+  "linkIssues": [],
+  "duplicates": {
+    "actionPrimitives": [],
+    "capabilities": [],
+    "changes": [],
+    "products": [],
+    "tagStructure": []
+  },
+  "placeholderRows": [
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28Pb7yhkwbr",
+      "text": "add_node 结构工程门工具化(测试) CHG-008 验证结构工程门写飞书 删除该记录 测试 已登记 实测 feishu-structure"
+    },
+    {
+      "table": "采集器注册表",
+      "recordId": "reczz28QdSEiOzL6",
+      "text": " {}  t test {} COLLECTOR-SPEC-v1 达标 p T1 x"
+    }
+  ],
+  "claims": [
+    {
+      "table": "能力清单",
+      "recordId": "reczz28PVoC5FDb7",
+      "claim": "72条"
+    },
+    {
+      "table": "能力清单",
+      "recordId": "reczz28PVoC5II3U",
+      "claim": "72条"
+    },
+    {
+      "table": "能力清单",
+      "recordId": "reczz28R6wtTjbcP",
+      "claim": "3106"
+    },
+    {
+      "table": "能力清单",
+      "recordId": "reczz28R6wtTjbcP",
+      "claim": "144行"
+    },
+    {
+      "table": "工作流SOP",
+      "recordId": "reczz28R6wl62vbv",
+      "claim": "3105"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28PfjT3dCGK",
+      "claim": "72条"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28PrCxy7666",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28QRTcOFlYp",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28Qknr7azN6",
+      "claim": "3106"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28Qknr7azN6",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28QkuYc5jvB",
+      "claim": "3106"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28QkuYc5jvB",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28QmBK5BgS4",
+      "claim": "3106"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28QqdGeT89U",
+      "claim": "3106"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28QsycXFxFl",
+      "claim": "3106"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28QuJccVvBb",
+      "claim": "3106"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R44b1LxSY",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R5QyNoi1U",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R5Rhtk6zz",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R65WVGumQ",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R6Kms8Vgj",
+      "claim": "24分类"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R6Kms8Vgj",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R6SbEBGeN",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R6YRMqOpD",
+      "claim": "24分类"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R6YRMqOpD",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R6izWhx7W",
+      "claim": "3105"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R6izWhx7W",
+      "claim": "144行"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R6izWhx7W",
+      "claim": "24分类"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R6izWhx7W",
+      "claim": "6店"
+    },
+    {
+      "table": "结构变更登记",
+      "recordId": "reczz28R9HRisyED",
+      "claim": "24分类"
+    }
+  ]
+}

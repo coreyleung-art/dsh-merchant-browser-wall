@@ -1,0 +1,139 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fld2ZkjyV4",
+        "multiple": false,
+        "name": "风险级",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "高"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "低"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "只读"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldFxeB0PS",
+        "name": "参数",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldIWZBp4m",
+        "id": "fldvPpAUUt",
+        "link_table": "tblh8uYL5RI8MHqQ",
+        "name": "关联问题",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldz5jcs51",
+        "name": "名称",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldC44A85q",
+        "id": "fldBMYN70x",
+        "link_table": "tblHpeAjykGQiZ2q",
+        "name": "关联SOP",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fld3r2cUej",
+        "name": "创建时间",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldzUud7JF",
+        "name": "文本",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldZVqFrEU",
+        "name": "点价",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldbABe1cJ",
+        "multiple": false,
+        "name": "平台",
+        "options": [
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "通用"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "跨平台"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "美团"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "京东"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "抖音"
+          }
+        ],
+        "type": "select"
+      }
+    ],
+    "total": 9
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

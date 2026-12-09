@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "rule-1793884709846-vbhu",
+      "name": "L7 shelf rule",
+      "action": "shelf",
+      "value": 1,
+      "conditions": {
+        "sellStatus": 0
+      },
+      "stores": [
+        "mw-21"
+      ],
+      "skus": [
+        47626321250
+      ],
+      "enabled": false,
+      "window": "00:00-23:59",
+      "maxPerDay": 1,
+      "intervalMinutes": 0,
+      "maxItems": 5,
+      "expiresAt": 1794489509846,
+      "createdAt": 1793884709846,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793884779325,
+      "lastStatus": "approved",
+      "lastError": "",
+      "lastApprovalId": "pa-1793884768698-uq923o",
+      "runDate": "2026-11-05",
+      "runCount": 1
+    },
+    {
+      "id": "rule-1793884709778-jgm7",
+      "name": "L7 price rule",
+      "action": "price",
+      "value": 619,
+      "conditions": {
+        "priceBelow": 620
+      },
+      "stores": [
+        "mw-21"
+      ],
+      "skus": [
+        47626321250
+      ],
+      "enabled": false,
+      "window": "00:00-23:59",
+      "maxPerDay": 1,
+      "intervalMinutes": 0,
+      "maxItems": 5,
+      "expiresAt": 1794489509778,
+      "createdAt": 1793884709778,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793884789624,
+      "lastStatus": "approved",
+      "lastError": "",
+      "lastApprovalId": "pa-1793884779371-3qtkwy",
+      "runDate": "2026-11-05",
+      "runCount": 1
+    },
+    {
+      "id": "rule-1793884407783-pzwj",
+      "name": "L7 rate limit test",
+      "action": "stock",
+      "value": 99980,
+      "conditions": {
+        "stockBelow": 100000
+      },
+      "stores": [
+        "mw-21"
+      ],
+      "skus": [
+        47626321250
+      ],
+      "enabled": false,
+      "window": "00:00-23:59",
+      "maxPerDay": 2,
+      "intervalMinutes": 5,
+      "maxItems": 5,
+      "expiresAt": 1794489207783,
+      "createdAt": 1793884407783,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793884421840,
+      "lastStatus": "approved",
+      "lastError": "",
+      "lastApprovalId": "pa-1793884411423-cvtper",
+      "runDate": "2026-11-05",
+      "runCount": 1
+    },
+    {
+      "id": "rule-1793884404155-1fmk",
+      "name": "L7 rate limit test",
+      "action": "stock",
+      "value": 99980,
+      "conditions": {
+        "stockBelow": 100000
+      },
+      "stores": [
+        "mw-21"
+      ],
+      "skus": [
+        47626321250
+      ],
+      "enabled": false,
+      "window": "00:00-23:59",
+      "maxPerDay": 2,
+      "intervalMinutes": 0,
+      "maxItems": 5,
+      "expiresAt": 1794489204155,
+      "createdAt": 1793884404155,
+      "lastRunDate": "",
+      "lastRunAt": 0,
+      "lastStatus": "",
+      "lastError": "",
+      "lastApprovalId": "",
+      "runDate": "",
+      "runCount": 0
+    },
+    {
+      "id": "rule-1793884234492-epme",
+      "name": "L7 continuous test",
+      "action": "stock",
+      "value": 99980,
+      "conditions": {
+        "stockBelow": 100000
+      },
+      "stores": [
+        "mw-21"
+      ],
+      "skus": [
+        47626321250
+      ],
+      "enabled": false,
+      "window": "00:00-23:59",
+      "maxPerDay": 2,
+      "intervalMinutes": 0,
+      "maxItems": 5,
+      "expiresAt": 1794489034492,
+      "createdAt": 1793884234492,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793884359350,
+      "lastStatus": "approved",
+      "lastError": "",
+      "lastApprovalId": "pa-1793884348653-0x1t4m",
+      "runDate": "2026-11-05",
+      "runCount": 2
+    },
+    {
+      "id": "rule-1793883871604-i09y",
+      "name": "L7 low stock test",
+      "action": "stock",
+      "value": 99980,
+      "conditions": {
+        "stockBelow": 100000
+      },
+      "stores": [
+        "mw-21"
+      ],
+      "skus": [
+        47626321250
+      ],
+      "enabled": false,
+      "window": "00:00-23:59",
+      "maxPerDay": 2,
+      "intervalMinutes": 0,
+      "maxItems": 5,
+      "expiresAt": 1794488671604,
+      "createdAt": 1793883871604,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793884021161,
+      "lastStatus": "approved",
+      "lastError": "",
+      "lastApprovalId": "pa-1793884010422-e0vqi4",
+      "runDate": "2026-11-05",
+      "runCount": 1
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldwXT7lW6",
+        "name": "调用原语",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldvOUiSjH",
+        "name": "节点ID",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldnNim87P",
+        "id": "fldMwSUBMd",
+        "link_table": "tblYXtAC37f5urlv",
+        "name": "交叉引用",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldaFzGXim",
+        "name": "判断条件",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "flduxcAGnt",
+        "multiple": false,
+        "name": "节点类型",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "检查"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "处置"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "验证"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "终结"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldYKxp07D",
+        "name": "否分支去",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldTonqtsW",
+        "id": "fldikMD62O",
+        "link_table": "tblHpeAjykGQiZ2q",
+        "name": "关联SOP",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fld5ptJGws",
+        "name": "内容",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldqOlWtE5",
+        "multiple": false,
+        "name": "症状",
+        "options": [
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "S1体验分低"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "S2不动销"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "S3取消率高"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "S4花图不符"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "S5增长下滑"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "S6停业"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "S7差评激增"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "S8配送超时"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "S9曝光低"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "S10到手率低"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "S11退款投诉激增"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "S12商品批量下架"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "S13账号异常登录失效"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "S14库存售罄"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "S15竞品异动"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "S16平台限流降权"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "S17IM客服超时"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "S18系统面板异常"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldnqkXRaP",
+        "name": "是分支去",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 10
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

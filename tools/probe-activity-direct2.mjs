@@ -1,0 +1,23 @@
+const port = process.argv[2]
+const list = await (await fetch(`http://127.0.0.1:${port}/json/list`)).json()
+const page = list.find(item => item.type === 'page' && item.url === 'https://shangoue.meituan.com/') || list.find(item => item.type === 'page' && !item.url.includes('/imworkbench/'))
+const ws = new WebSocket(page.webSocketDebuggerUrl)
+let id = 0
+const pending = new Map()
+const requests = []
+ws.onmessage = event => {
+  const m = JSON.parse(event.data)
+  if (m.id && pending.has(m.id)) { pending.get(m.id)(m); pending.delete(m.id); return }
+  if (m.method === 'Network.requestWillBeSent') {
+    const req = m.params.request || {}
+    if (['POST', 'PUT', 'PATCH'].includes(req.method) && /activity|discount|promotion/i.test(String(req.url || ''))) requests.push({ method: req.method, url: req.url, postData: String(req.postData || '').slice(0, 1000) })
+  }
+}
+await new Promise(resolve => { ws.onopen = resolve })
+const send = (method, params = {}) => new Promise(resolve => { const next = ++id; pending.set(next, resolve); ws.send(JSON.stringify({ id: next, method, params })) })
+await send('Network.enable')
+await send('Page.navigate', { url: 'https://shangoue.meituan.com/marketing/shangou/activity/pc/merchant/myActivity' })
+await new Promise(resolve => setTimeout(resolve, 10000))
+const r = await send('Runtime.evaluate', { expression: '({url:location.href,text:document.body.innerText.slice(-2000)})', returnByValue: true })
+console.log(JSON.stringify({ page: r.result?.result?.value, requests }, null, 2).slice(0, 12000))
+ws.close()

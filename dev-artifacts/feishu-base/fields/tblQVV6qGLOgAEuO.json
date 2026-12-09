@@ -1,0 +1,157 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldE1Blwgc",
+        "multiple": false,
+        "name": "触发方式",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "定时"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "手动"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "事件"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldWuiRm6O",
+        "multiple": false,
+        "name": "执行频率",
+        "options": [
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "每日"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "多时段"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "每周"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "每月"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "事件驱动"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldNr3Jeom",
+        "multiple": false,
+        "name": "优先级",
+        "options": [
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "A"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "B"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "C"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "D"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldrPWJok6",
+        "name": "采集器",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld7w5b1qQ",
+        "name": "项编号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldNFE7zMo",
+        "id": "fldWKAwSVu",
+        "link_table": "tblh8uYL5RI8MHqQ",
+        "name": "关联问题分类",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldycG6jXZ",
+        "name": "频次",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldsJOUFtl",
+        "name": "负责人",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldGOX714u",
+        "name": "巡检项",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 9
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

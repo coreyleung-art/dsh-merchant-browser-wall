@@ -1,0 +1,126 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldtdLDJsU",
+        "name": "截图文件",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldIWi6dA8",
+        "name": "定位方式",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "flddlReVl6",
+        "name": "动作",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldSJdeZ2N",
+        "name": "风险提示",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "flddueGJXS",
+        "name": "步骤号",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldbCEkXED",
+        "name": "预期结果",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "flde2Gizy3",
+        "name": "流程_步骤",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldm8ZxImQ",
+        "multiple": false,
+        "name": "流程",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "改价"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "改开关"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "上架下架"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "保存取消"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "Tab跳转"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldVhrGwS7",
+        "name": "目标对象",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 9
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

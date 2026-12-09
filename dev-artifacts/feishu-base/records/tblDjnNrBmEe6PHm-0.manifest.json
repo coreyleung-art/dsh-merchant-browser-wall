@@ -1,0 +1,111 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblDjnNrBmEe6PHm",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 3,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblDjnNrBmEe6PHm-0.ndjson",
+  "record_file_size_bytes": 961,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblDjnNrBmEe6PHm-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QdmHk9GBE"
+    },
+    "口径": {
+      "field_id": "fldbUHtxnR",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 26
+      },
+      "example": "同上"
+    },
+    "备注": {
+      "field_id": "flda1ENkwj",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 13
+      },
+      "example": "低效有动销19个"
+    },
+    "工作流": {
+      "field_id": "fldhgniU5J",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 14
+      },
+      "example": "product-funnel"
+    },
+    "校验式": {
+      "field_id": "fldXaGhdw2",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 29
+      },
+      "example": "同上"
+    },
+    "版本": {
+      "field_id": "fld0JJM41S",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 17
+      },
+      "example": "COLLECTOR-SPEC-v1"
+    },
+    "生效状态": {
+      "field_id": "fldxbxKNk4",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "生效"
+      ]
+    },
+    "策略标识": {
+      "field_id": "fldGige2Uh",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 17
+      },
+      "example": "ZERO-CLICK"
+    },
+    "阈值": {
+      "field_id": "fldnNGXsop",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 22
+      },
+      "example": "曝光>100 且 点击=0"
+    }
+  }
+}

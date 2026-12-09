@@ -1,0 +1,76 @@
+{
+  "name": "dsh-merchant-browser-wall",
+  "version": "1.0.0",
+  "description": "当班-外卖管理聚合中心：聚合外卖渠道账号、发货物理门店与独立浏览器登录态（每店独立 Chromium 进程），支持多店同时在线、账号/门店信息登记与按平台或发货门店聚合查看。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "wall-core.js",
+    "client.js",
+    "capability-kernel.js",
+    "action-ledger.js",
+    "verification.js",
+    "ux-telemetry-db.js",
+    "adapter/*.js",
+    "adapters/*.js",
+    "adapters/*.json",
+    "tools/*.ps1",
+    "lib/*.js",
+    "lib/*.html",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "docs/*.md",
+    "docs/*.png",
+    "recipes/*.json",
+    "recipes/*.md",
+    "product-db.js",
+    "discount-db.js",
+    "platform-db.js",
+    "model-telemetry.js",
+    "product-field-schema.js"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "license": "MIT",
+  "author": {
+    "name": "coreyleung"
+  },
+  "keywords": [
+    "dsh",
+    "delivery",
+    "meituan",
+    "ecommerce"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coreyleung-art/dsh-merchant-browser-wall.git"
+  },
+  "homepage": "https://github.com/coreyleung-art/dsh-merchant-browser-wall#readme",
+  "bugs": {
+    "url": "https://github.com/coreyleung-art/dsh-merchant-browser-wall/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.5 <0.3.0",
+    "node": ">=20"
+  }
+}

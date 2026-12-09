@@ -1,0 +1,290 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblVl4IEd6T0fjmG",
+  "rev": 282,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 129,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblVl4IEd6T0fjmG-0.ndjson",
+  "record_file_size_bytes": 118738,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblVl4IEd6T0fjmG-0.manifest.json",
+  "columns": {
+    "pcode": {
+      "field_id": "fld80hqDeF",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 20
+      },
+      "example": "MH4XP6"
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QfOuon9qz"
+    },
+    "ring原文": {
+      "field_id": "fld815YfpV",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 23
+      },
+      "example": "较前7日50%"
+    },
+    "ring语义": {
+      "field_id": "fldl3Legb9",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 5
+      },
+      "example": "相对百分比"
+    },
+    "runId": {
+      "field_id": "fldm40eetB",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 20
+      },
+      "example": "RUN-20261023-S4-15D"
+    },
+    "spuId": {
+      "field_id": "fldjOVz93y",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 10,
+        "max_length": 11
+      },
+      "example": "26460387804"
+    },
+    "下滑率": {
+      "field_id": "fldZBZuIUL",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 7,
+        "min": 25,
+        "max": 90,
+        "avg": 54.426393442622945
+      },
+      "example": 25
+    },
+    "主表件数": {
+      "field_id": "fldZo403w8",
+      "field_type": "lookup",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 6
+      },
+      "example": "1.00"
+    },
+    "主表价格": {
+      "field_id": "fldh0ajPS5",
+      "field_type": "lookup",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 7
+      },
+      "example": "8.00"
+    },
+    "主表商品名": {
+      "field_id": "fldUOBFQmh",
+      "field_type": "lookup",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 10,
+        "max_length": 45
+      },
+      "example": "追忆缅怀-9朵黄白菊花祭奠悼念逝者清明节中元节扫墓鲜花祭祀花束"
+    },
+    "主表图片": {
+      "field_id": "fldmDrRHcW",
+      "field_type": "lookup",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 10,
+        "max_length": 98
+      },
+      "example": "http://p0.meituan.net/sgopen/bed940751ce9a93192890f81c37b529b70679.jpg@800h_800w_1e"
+    },
+    "周期天数": {
+      "field_id": "fldlt9fouR",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 7,
+        "max": 30,
+        "avg": 20.86046511627907
+      },
+      "example": 7
+    },
+    "唯一键": {
+      "field_id": "fldvYenuyZ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 41
+      },
+      "example": "20261023_s4_MH4Z732_15"
+    },
+    "商品名": {
+      "field_id": "fldb3cvprE",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 45
+      },
+      "example": "甜心kitty-33朵曼塔玫瑰心形kt猫礼物送女友闺蜜生日鲜花配送上门"
+    },
+    "备注": {
+      "field_id": "fldrlU8qwA",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 25
+      },
+      "example": "7天 ring=25% dir=down"
+    },
+    "对比曝光": {
+      "field_id": "fldLxFuBAi",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 129
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "对比点击": {
+      "field_id": "fldydjjewK",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 129
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "对比销量": {
+      "field_id": "fldeeVndHq",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 129
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "当前销量": {
+      "field_id": "fld8uDiZwo",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 1,
+        "max": 7341,
+        "avg": 109.47286821705427
+      },
+      "example": 8
+    },
+    "日期": {
+      "field_id": "fldQOv9T2X",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 10
+      },
+      "example": "2026-10-23"
+    },
+    "曝光人数": {
+      "field_id": "fldXZO990N",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 117,
+        "max": 28696,
+        "avg": 2370.5503875968993
+      },
+      "example": 760
+    },
+    "档位": {
+      "field_id": "fldQrviUcv",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "无下滑"
+      ]
+    },
+    "点击人数": {
+      "field_id": "fldJpcDX9G",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 6,
+        "max": 2920,
+        "avg": 170.15503875968992
+      },
+      "example": 6
+    },
+    "点击率": {
+      "field_id": "fldXbH0ZHz",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 1.954,
+        "max": 13.115,
+        "avg": 6.336325581395352
+      },
+      "example": 10
+    },
+    "门店ID": {
+      "field_id": "fld4O2Sqf3",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "32768686"
+    },
+    "门店名": {
+      "field_id": "fldzgzXEl5",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 7
+      },
+      "example": "初蘅守白"
+    }
+  }
+}

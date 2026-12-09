@@ -1,0 +1,366 @@
+﻿[
+    {
+        "id":  "tblavylPPLnrTrQv",
+        "name":  "MCP 动作原语库",
+        "rows":  83,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblavylPPLnrTrQv.json"
+    },
+    {
+        "id":  "tblpVLOwjC7LLS79",
+        "name":  "能力清单",
+        "rows":  49,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblpVLOwjC7LLS79.json"
+    },
+    {
+        "id":  "tblYuurfRI24PGGn",
+        "name":  "店铺管理",
+        "rows":  10,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblYuurfRI24PGGn.json"
+    },
+    {
+        "id":  "tblh8uYL5RI8MHqQ",
+        "name":  "问题分类",
+        "rows":  10,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblh8uYL5RI8MHqQ.json"
+    },
+    {
+        "id":  "tbl414cqZN3IKefw",
+        "name":  "经营策略",
+        "rows":  17,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl414cqZN3IKefw.json"
+    },
+    {
+        "id":  "tblQVV6qGLOgAEuO",
+        "name":  "巡检任务",
+        "rows":  17,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblQVV6qGLOgAEuO.json"
+    },
+    {
+        "id":  "tblY0epnCbFM34bj",
+        "name":  "巡检执行记录",
+        "rows":  17,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblY0epnCbFM34bj.json"
+    },
+    {
+        "id":  "tblK7QCRrloe7X98",
+        "name":  "决策待办",
+        "rows":  13,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblK7QCRrloe7X98.json"
+    },
+    {
+        "id":  "tblLN5SSaMevVLpR",
+        "name":  "结论日志",
+        "rows":  13,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblLN5SSaMevVLpR.json"
+    },
+    {
+        "id":  "tblHpeAjykGQiZ2q",
+        "name":  "工作流SOP",
+        "rows":  17,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblHpeAjykGQiZ2q.json"
+    },
+    {
+        "id":  "tblYXtAC37f5urlv",
+        "name":  "诊断节点",
+        "rows":  164,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblYXtAC37f5urlv.json"
+    },
+    {
+        "id":  "tblkLOz6bgRme5yn",
+        "name":  "症状索引",
+        "rows":  18,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblkLOz6bgRme5yn.json"
+    },
+    {
+        "id":  "tbl61KznGLFGdljS",
+        "name":  "放行判断",
+        "rows":  5,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl61KznGLFGdljS.json"
+    },
+    {
+        "id":  "tblZLf3lnT3No3oY",
+        "name":  "经营场景",
+        "rows":  8,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblZLf3lnT3No3oY.json"
+    },
+    {
+        "id":  "tblOopg3W8VNwCcH",
+        "name":  "日常节奏",
+        "rows":  11,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblOopg3W8VNwCcH.json"
+    },
+    {
+        "id":  "tbl76mZmbo3D1OYX",
+        "name":  "结构变更登记",
+        "rows":  361,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl76mZmbo3D1OYX.json"
+    },
+    {
+        "id":  "tblHc33haY58gcDk",
+        "name":  "漂移监控",
+        "rows":  7,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblHc33haY58gcDk.json"
+    },
+    {
+        "id":  "tblxWAe6dBSKWnsU",
+        "name":  "目录地图",
+        "rows":  105,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblxWAe6dBSKWnsU.json"
+    },
+    {
+        "id":  "tblbLc86MzwwoOzw",
+        "name":  "规则手册",
+        "rows":  26,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblbLc86MzwwoOzw.json"
+    },
+    {
+        "id":  "tblKs6Ahyj5juVjf",
+        "name":  "错题本",
+        "rows":  58,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblKs6Ahyj5juVjf.json"
+    },
+    {
+        "id":  "tblDJZ4U4koBhSbU",
+        "name":  "盲区登记",
+        "rows":  15,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblDJZ4U4koBhSbU.json"
+    },
+    {
+        "id":  "tbltyCfdmBqXYVNm",
+        "name":  "巡检结果",
+        "rows":  90,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbltyCfdmBqXYVNm.json"
+    },
+    {
+        "id":  "tblcgHradT6jS0rb",
+        "name":  "每日经营结论",
+        "rows":  24,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblcgHradT6jS0rb.json"
+    },
+    {
+        "id":  "tbldtOJVRn9oDr0A",
+        "name":  "门店id链路",
+        "rows":  10,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbldtOJVRn9oDr0A.json"
+    },
+    {
+        "id":  "tblDtkwlfzFXosSS",
+        "name":  "10月新品商品",
+        "rows":  9,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblDtkwlfzFXosSS.json"
+    },
+    {
+        "id":  "tbliZmXf5b8NhLt5",
+        "name":  "门店档案",
+        "rows":  10,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbliZmXf5b8NhLt5.json"
+    },
+    {
+        "id":  "tblpoObs2h1Rm1MT",
+        "name":  "工程门",
+        "rows":  7,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblpoObs2h1Rm1MT.json"
+    },
+    {
+        "id":  "tblzo1UvfK8UDpsg",
+        "name":  "商品编辑字段登记",
+        "rows":  64,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblzo1UvfK8UDpsg.json"
+    },
+    {
+        "id":  "tblEXBt2BQPxTyCP",
+        "name":  "商品编辑页视觉档案",
+        "rows":  31,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblEXBt2BQPxTyCP.json"
+    },
+    {
+        "id":  "tblUJCkmbMnP1LcV",
+        "name":  "商品编辑页操作流程",
+        "rows":  22,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblUJCkmbMnP1LcV.json"
+    },
+    {
+        "id":  "tblykp2gQPaQsG0E",
+        "name":  "采集器注册表",
+        "rows":  13,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblykp2gQPaQsG0E.json"
+    },
+    {
+        "id":  "tblDjnNrBmEe6PHm",
+        "name":  "采集策略表",
+        "rows":  3,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblDjnNrBmEe6PHm.json"
+    },
+    {
+        "id":  "tblTtvE4KXepfKy2",
+        "name":  "采集执行记录",
+        "rows":  1,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblTtvE4KXepfKy2.json"
+    },
+    {
+        "id":  "tbl50phqwemRrAXd",
+        "name":  "工作流聚合",
+        "rows":  22,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl50phqwemRrAXd.json"
+    },
+    {
+        "id":  "tblcufTuMvSxkz5y",
+        "name":  "取数锚点表",
+        "rows":  7,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblcufTuMvSxkz5y.json"
+    },
+    {
+        "id":  "tblAcyUnsKSJGfOd",
+        "name":  "低效曝光明细",
+        "rows":  101,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblAcyUnsKSJGfOd.json"
+    },
+    {
+        "id":  "tblveQW9tr4sLKCJ",
+        "name":  "低效曝光汇总",
+        "rows":  1,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblveQW9tr4sLKCJ.json"
+    },
+    {
+        "id":  "tblVl4IEd6T0fjmG",
+        "name":  "成交下滑明细",
+        "rows":  129,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblVl4IEd6T0fjmG.json"
+    },
+    {
+        "id":  "tbl0D5Shg4BcNRq3",
+        "name":  "成交下滑汇总",
+        "rows":  1,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl0D5Shg4BcNRq3.json"
+    },
+    {
+        "id":  "tblTmmYLRcQwvpCF",
+        "name":  "高曝光零成交",
+        "rows":  46,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblTmmYLRcQwvpCF.json"
+    },
+    {
+        "id":  "tbl4BBTmft6czkgy",
+        "name":  "补单建议",
+        "rows":  49,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl4BBTmft6czkgy.json"
+    },
+    {
+        "id":  "tblvKu3WM8PUyK0r",
+        "name":  "两级维度下滑",
+        "rows":  104,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblvKu3WM8PUyK0r.json"
+    },
+    {
+        "id":  "tbl8OFpH1oINjG8z",
+        "name":  "全量商品主表",
+        "rows":  3105,
+        "pages":  2,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl8OFpH1oINjG8z.json"
+    },
+    {
+        "id":  "tbl5zCCtZu2zHGsX",
+        "name":  "订单日汇总",
+        "rows":  809,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl5zCCtZu2zHGsX.json"
+    },
+    {
+        "id":  "tblI9Ro4yefcam8G",
+        "name":  "商品日销汇总",
+        "rows":  16803,
+        "pages":  9,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblI9Ro4yefcam8G.json"
+    },
+    {
+        "id":  "tbl7V4RGcVYrMoty",
+        "name":  "商品大类",
+        "rows":  198,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl7V4RGcVYrMoty.json"
+    },
+    {
+        "id":  "tbldIVx1MXWgpzXb",
+        "name":  "商品大类清单",
+        "rows":  198,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbldIVx1MXWgpzXb.json"
+    },
+    {
+        "id":  "tblYtKqFNnM3kIMQ",
+        "name":  "订单明细-2026Q4",
+        "rows":  2501,
+        "pages":  2,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblYtKqFNnM3kIMQ.json"
+    },
+    {
+        "id":  "tblccSXx7ZtovBXW",
+        "name":  "未分类建议",
+        "rows":  379,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblccSXx7ZtovBXW.json"
+    },
+    {
+        "id":  "tbl6kB6qTfxAZCzR",
+        "name":  "商品分类结构",
+        "rows":  144,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl6kB6qTfxAZCzR.json"
+    },
+    {
+        "id":  "tbl5EMpLHB7sl47v",
+        "name":  "商品分类归属",
+        "rows":  0,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tbl5EMpLHB7sl47v.json"
+    },
+    {
+        "id":  "tblxXyUHv1yaHuWq",
+        "name":  "巡检结果-双兜底",
+        "rows":  814,
+        "pages":  1,
+        "fields":  "merchant-browser-wall\\dev-artifacts\\feishu-base\\fields\\tblxXyUHv1yaHuWq.json"
+    }
+]

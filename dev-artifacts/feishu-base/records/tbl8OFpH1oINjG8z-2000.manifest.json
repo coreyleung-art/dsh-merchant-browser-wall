@@ -1,0 +1,243 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tbl8OFpH1oINjG8z",
+  "rev": 3574,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "offset": 2000,
+  "requested_limit": 2000,
+  "records_count": 1105,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl8OFpH1oINjG8z-2000.ndjson",
+  "record_file_size_bytes": 758009,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl8OFpH1oINjG8z-2000.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28Qn91fHMtC"
+    },
+    "spuId": {
+      "field_id": "fldh3n9HBX",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 11
+      },
+      "example": "26461531447"
+    },
+    "主分类": {
+      "field_id": "fldLzINOhi",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "配饰资材"
+    },
+    "件数": {
+      "field_id": "fldI9AtnXs",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 1048,
+        "min": 0.02,
+        "max": 182,
+        "avg": 10.917368421052629
+      },
+      "example": 1
+    },
+    "价格": {
+      "field_id": "fld8bOMgT6",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0.01,
+        "max": 22228,
+        "avg": 678.8218642533936
+      },
+      "example": 7
+    },
+    "全部场景分类": {
+      "field_id": "fldqocX3Oe",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 44
+      },
+      "example": "配饰资材"
+    },
+    "单位类型": {
+      "field_id": "fldaFoVAFm",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 26,
+        "max_length": 19
+      },
+      "example": "普通"
+    },
+    "售卖状态": {
+      "field_id": "fldJaFxlHR",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 1,
+        "avg": 0.5294117647058824
+      },
+      "example": 1
+    },
+    "商品名": {
+      "field_id": "fldktl3FrB",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 45
+      },
+      "example": "136"
+    },
+    "图片": {
+      "field_id": "fldwq63S9A",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 98
+      },
+      "example": "http://p0.meituan.net/sgopen/66e92d451499d1bdb43d8d6db214c38f98462.jpg@800h_800w_1e"
+    },
+    "库存": {
+      "field_id": "fldWvls5tE",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 9999998,
+        "avg": 155915.40904977376
+      },
+      "example": 8
+    },
+    "支数": {
+      "field_id": "fldrnxQy0O",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 796,
+        "min": 1,
+        "max": 999,
+        "avg": 129.36245954692558
+      },
+      "example": 3
+    },
+    "月售": {
+      "field_id": "fldSDoLhvb",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 4146,
+        "avg": 4.627149321266969
+      },
+      "example": 0
+    },
+    "朵数": {
+      "field_id": "fldS4LY4Ws",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 914,
+        "max_length": 4
+      },
+      "example": "99朵"
+    },
+    "标签": {
+      "field_id": "fldpZBADXa",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "999"
+    },
+    "活动价": {
+      "field_id": "fldq7VKfvA",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 1105
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "端口": {
+      "field_id": "fldiw118xh",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 4
+      },
+      "example": "9204"
+    },
+    "色系": {
+      "field_id": "fldfeoDvcs",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 67,
+        "max_length": 7
+      },
+      "example": "多巴胺【活力】"
+    },
+    "花材": {
+      "field_id": "fldowUiI93",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 136,
+        "max_length": 7
+      },
+      "example": "玫瑰【经典】"
+    },
+    "销量状态": {
+      "field_id": "fldgi0Sf1Y",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "零销量"
+      ]
+    },
+    "门店ID": {
+      "field_id": "fldxmHImJB",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "33511480"
+    }
+  }
+}

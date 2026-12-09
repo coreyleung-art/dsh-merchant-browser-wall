@@ -1,0 +1,144 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldpgd0tAi",
+        "multiple": false,
+        "name": "处置",
+        "options": [
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "修正操作"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "修正手册"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "纳入递归循环"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldGBB2xvA",
+        "name": "实际操作",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldzAhSLwC",
+        "multiple": false,
+        "name": "类型",
+        "options": [
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "阈值偏离"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "流程偏离"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "数据源偏离"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "结论偏离"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "判断标准偏离"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldvf1pNsw",
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "待验证"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "已验证"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "已修正"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldqoekzY1",
+        "name": "描述",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldckTRKf9",
+        "name": "漂移单号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "flddTvaAqU",
+        "name": "手册标准",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldGHb2yWn",
+        "name": "验证结论",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 8
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

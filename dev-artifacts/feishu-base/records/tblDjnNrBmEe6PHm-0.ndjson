@@ -1,0 +1,3 @@
+{"record_id":"reczz28QdmHk9GBE","口径":"商品级点击率=点击人数÷曝光人数（商品级无进店率列）","备注":"严格口径，仅1个","工作流":"product-funnel","校验式":"count=total_reported 且 销量合计对齐","版本":"COLLECTOR-SPEC-v1","生效状态":["生效"],"策略标识":"INEFF-EXPO-STRICT","阈值":"曝光>100 且 月售>0 且 点击率<1%"}
+{"record_id":"reczz28QdmHkAm6q","口径":"同上","备注":"低效有动销19个","工作流":"product-funnel","校验式":"同上","版本":"COLLECTOR-SPEC-v1","生效状态":["生效"],"策略标识":"INEFF-EXPO-LOOSE","阈值":"曝光>100 且 月售>0 且 点击率<3%"}
+{"record_id":"reczz28QdmHkAAYU","口径":"同上（月售必0，不被月售>0挡）","备注":"有曝光零成交5个，最该优化","工作流":"product-funnel","校验式":"同上","版本":"COLLECTOR-SPEC-v1","生效状态":["生效"],"策略标识":"ZERO-CLICK","阈值":"曝光>100 且 点击=0"}

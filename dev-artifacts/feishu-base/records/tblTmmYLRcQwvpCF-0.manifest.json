@@ -1,0 +1,196 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblTmmYLRcQwvpCF",
+  "rev": 68,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 46,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblTmmYLRcQwvpCF-0.ndjson",
+  "record_file_size_bytes": 31938,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblTmmYLRcQwvpCF-0.manifest.json",
+  "columns": {
+    "pcode": {
+      "field_id": "fldue6AR0Q",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 20
+      },
+      "example": "MH4Z708"
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28Qfpj0pm0I"
+    },
+    "spuId": {
+      "field_id": "fldfW8MBPR",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "max_length": 11
+      },
+      "example": "26461334952"
+    },
+    "主表件数": {
+      "field_id": "fld3nmv7nL",
+      "field_type": "lookup",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 4
+      },
+      "example": "1.00"
+    },
+    "主表价格": {
+      "field_id": "fldI4okYfv",
+      "field_type": "lookup",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 7
+      },
+      "example": "195.00"
+    },
+    "主表商品名": {
+      "field_id": "fldCBXC6bB",
+      "field_type": "lookup",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "max_length": 45
+      },
+      "example": "炙热的心-红玫瑰混搭新娘手捧花一束婚纱摄影婚礼订婚领证用花鲜花配送"
+    },
+    "主表图片": {
+      "field_id": "fldrUcTWia",
+      "field_type": "lookup",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 2,
+        "max_length": 96
+      },
+      "example": "http://p1.meituan.net/sgopen/8453e2ef62f02ecc01425de819af332686313.jpg@800h_800w_1e"
+    },
+    "原因": {
+      "field_id": "fldWUxM8Pu",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 21
+      },
+      "example": "30天曝光>100但0点击"
+    },
+    "周期": {
+      "field_id": "fldYxJLGzV",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 3
+      },
+      "example": "7天"
+    },
+    "商品名": {
+      "field_id": "fldpT4S1Lq",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 45
+      },
+      "example": "向日葵混搭香槟玫瑰花束送男生毕业礼物鲜花送同学送老师花店送花上门"
+    },
+    "建议": {
+      "field_id": "fldgvZLj5z",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 2
+      },
+      "example": "补单"
+    },
+    "数据依据": {
+      "field_id": "fld58HlRLD",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 22
+      },
+      "example": "7天曝光177/点击0/销量0"
+    },
+    "曝光人数": {
+      "field_id": "fld6LV0tIb",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 102,
+        "max": 457,
+        "avg": 153.04347826086956
+      },
+      "example": 151
+    },
+    "点击人数": {
+      "field_id": "fldQoVYB9N",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 0,
+        "avg": 0
+      },
+      "example": 0
+    },
+    "点击率": {
+      "field_id": "fldk6v1uar",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 0,
+        "avg": 0
+      },
+      "example": 0
+    },
+    "销量": {
+      "field_id": "fldnNBrRWt",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 0,
+        "avg": 0
+      },
+      "example": 0
+    },
+    "门店ID": {
+      "field_id": "fld28rejA9",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "32768686"
+    }
+  }
+}

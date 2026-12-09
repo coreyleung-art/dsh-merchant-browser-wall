@@ -1,0 +1,141 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldK9GkhGz",
+        "name": "对应工具",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldngftMH9",
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "已落地"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "文档中"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "待工具化"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldAcK4AjV",
+        "name": "能力名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldk3EGBna",
+        "multiple": false,
+        "name": "层级",
+        "options": [
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "策略"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "观察"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "操作"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "判断"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "评估"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldlbL5aDf",
+        "multiple": false,
+        "name": "类型",
+        "options": [
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "框架"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "模型"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "数据源"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "动作"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "铁律"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "规则"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldgLsHlPQ",
+        "name": "内容",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 6
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

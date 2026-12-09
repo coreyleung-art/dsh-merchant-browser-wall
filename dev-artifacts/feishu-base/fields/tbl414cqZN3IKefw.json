@@ -1,0 +1,105 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldEHr81HJ",
+        "name": "适用平台",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldEwOzys2",
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "生效"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "待验证"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "已废弃"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldUAht7dK",
+        "name": "要点",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldZxQCRVg",
+        "name": "策略名称",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fld55b6uXh",
+        "id": "fldef6nGzc",
+        "link_table": "tblYuurfRI24PGGn",
+        "name": "关联店铺",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldnj3jszp",
+        "multiple": false,
+        "name": "类型",
+        "options": [
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "分店策略"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "通用原则"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "铁律"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "不可判"
+          }
+        ],
+        "type": "select"
+      }
+    ],
+    "total": 6
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

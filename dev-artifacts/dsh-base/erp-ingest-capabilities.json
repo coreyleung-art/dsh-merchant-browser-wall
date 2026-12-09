@@ -1,0 +1,40 @@
+{
+  "create_records": [
+    {
+      "能力ID": "erp.sales_ingest.preview",
+      "能力名": "ERP 销售导入 dry-run",
+      "平台": "erp",
+      "类型": ["read"],
+      "风险": ["low"],
+      "实现状态": ["implemented"],
+      "可执行": true,
+      "验证状态": ["dry-run"],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": "新 sales-ingest 契约；1 单 2 行 preview 实测通过；零写入"
+    },
+    {
+      "能力ID": "erp.sales_ingest.apply",
+      "能力名": "ERP 销售导入",
+      "平台": "erp",
+      "类型": ["write"],
+      "风险": ["high"],
+      "实现状态": ["implemented"],
+      "可执行": true,
+      "验证状态": ["pending"],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": "必须 confirm=true；使用已保存 ERP 管理员凭据；真实导入尚未执行"
+    },
+    {
+      "能力ID": "erp.sales_ingest.revoke",
+      "能力名": "ERP 导入批次撤销",
+      "平台": "erp",
+      "类型": ["write"],
+      "风险": ["high"],
+      "实现状态": ["implemented"],
+      "可执行": true,
+      "验证状态": ["pending"],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": "revoke-preview + revoke；必须 confirm=true"
+    }
+  ]
+}

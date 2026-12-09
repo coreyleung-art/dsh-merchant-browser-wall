@@ -1,0 +1,2285 @@
+{
+  "schemaVersion": 1,
+  "kind": "dangban-read-primitive-catalog",
+  "generatedAt": "2026-11-05T04:50:53.340Z",
+  "source": {
+    "repo": "meituan-multi",
+    "commit": "unknown",
+    "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+    "contractSource": "app.db.capabilities (enabled=1)",
+    "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+  },
+  "counts": {
+    "total": 70,
+    "read": 36,
+    "excludedWrite": 34,
+    "byKind": {
+      "ui-note": 1,
+      "unknown": 4,
+      "module": 22,
+      "engine": 4,
+      "page": 4,
+      "platform-api": 1
+    },
+    "byReadiness": {
+      "needs-sniff": 1,
+      "not-a-recipe": 8,
+      "needs-module-port": 22,
+      "needs-entry": 4,
+      "direct-api": 1
+    },
+    "byPlatform": {
+      "meituan": 29,
+      "any": 7
+    }
+  },
+  "primitives": [
+    {
+      "id": "activity_query",
+      "name": "营销活动查询 [执行侧:老登]",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "ui-note",
+      "readiness": "needs-sniff",
+      "entry": {
+        "url": "https://shangoue.meituan.com/marketing/shangou/pc/marketingEntry/inviteList",
+        "menuPath": [],
+        "uiNote": "商家首页「报名活动」按钮跳转（非 #/page/activity——那个403是走错路由）",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "storeId": {
+          "type": "number",
+          "desc": "店铺id",
+          "required": true
+        },
+        "status": {
+          "type": "string",
+          "desc": "待报名/已报名/不可报名",
+          "required": false
+        }
+      },
+      "describes": "待报名/已报名/不可报名 + 活动ID/名称/时间/商品UPC/门店",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "apply_status_check",
+      "name": "报名状态权威核查（enterTime判定）",
+      "platform": "any",
+      "risk": "read",
+      "kind": "unknown",
+      "readiness": "not-a-recipe",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "port": {
+          "type": "number",
+          "desc": "Chrome窗口端口（默认9205示例门店）",
+          "required": true
+        },
+        "inviteId": {
+          "type": "number",
+          "desc": "活动ID",
+          "required": true
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 1
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "bill_deduction_detail",
+      "name": "账单扣项分项（扣点构成唯一来源）",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/bill-reconcile.js",
+      "fn": "billDeductions",
+      "engine": "",
+      "action": "",
+      "params": {
+        "date": {
+          "type": "string",
+          "description": "账单日期 YYYY-MM-DD"
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [
+          "https://shangoue.meituan.com/"
+        ],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/bill-reconcile.js",
+        "bytes": 14950
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "bill_reconcile",
+      "name": "账单对账查询（商家实收唯一来源）",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/bill-reconcile.js",
+      "fn": "billLedger",
+      "engine": "",
+      "action": "",
+      "params": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "ledger",
+            "list",
+            "daily",
+            "deductions"
+          ],
+          "default": "ledger"
+        },
+        "date": {
+          "type": "string",
+          "description": "账单日期 YYYY-MM-DD（注意 T 日只能看到 T-3 的账单，账期 3 天）"
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [
+          "https://shangoue.meituan.com/"
+        ],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/bill-reconcile.js",
+        "bytes": 14950
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "chat_records_query",
+      "name": "聊天记录库查询",
+      "platform": "any",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "query({store, client, product, keyword, direction, limit})",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/chat-records.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "store": {
+          "type": "string",
+          "desc": "门店名过滤",
+          "required": false
+        },
+        "client": {
+          "type": "string",
+          "desc": "客户关键词",
+          "required": false
+        },
+        "product": {
+          "type": "string",
+          "desc": "商品名关键词",
+          "required": false
+        },
+        "keyword": {
+          "type": "string",
+          "desc": "消息内容关键词",
+          "required": false
+        },
+        "direction": {
+          "type": "string",
+          "desc": "customer/merchant",
+          "required": false
+        },
+        "limit": {
+          "type": "number",
+          "desc": "返回条数（默认50）",
+          "required": false
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/chat-records.js",
+        "bytes": 5732
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "circle_discount",
+      "name": "商圈折扣对比",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "engine",
+      "readiness": "not-a-recipe",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "待实现",
+      "action": "抓同商圈竞品折扣，对比本店折扣",
+      "params": {
+        "storeId": {
+          "type": "number",
+          "desc": "店铺ID"
+        }
+      },
+      "describes": "巡检#12 商品活动折扣·商圈调研",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "customer_need_classify",
+      "name": "客户诉求分类",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/insight-primitives.js",
+      "fn": "customer_need_classify",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "客户消息→诉求分类（下单/实拍/售后等，基于comm.db）",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/insight-primitives.js",
+        "bytes": 4995
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "desk_status",
+      "name": "桌态状态",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "GET /api/desk/status",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/api-primitives.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "面板/桌态监控状态",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [
+          "/api/im/overdue",
+          "/api/im/timeout",
+          "/api/im/backlog",
+          "/api/im/session/handle",
+          "/api/im/send",
+          "/api/desk/status",
+          "/api/alerts/handle-all",
+          "/api/mosaic/refresh-all",
+          "/api/review/daily",
+          "/api/review/period",
+          "/api/review",
+          "/api/review/all"
+        ],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/api-primitives.js",
+        "bytes": 3952
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "export_products",
+      "name": "商品导出(下载全部)",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "page",
+      "readiness": "needs-entry",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "keyword": {
+          "type": "string",
+          "desc": "筛选关键词（可选）"
+        },
+        "status": {
+          "type": "string",
+          "desc": "状态：全部/售卖中/已下架/草稿箱/回收站"
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "download_started",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "festival_pipeline",
+      "name": "节日备货流水线（价格雷达+成本核算+报名核查+款式BOM）",
+      "platform": "any",
+      "risk": "read",
+      "kind": "unknown",
+      "readiness": "not-a-recipe",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "cmd": {
+          "type": "string",
+          "desc": "radar/cost/bom/check/plan/selfcheck",
+          "required": true
+        },
+        "festival": {
+          "type": "string",
+          "desc": "节日名（plan用）",
+          "required": false
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "fulfillment_duration",
+      "name": "配送履约时长查询",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "engine",
+      "readiness": "not-a-recipe",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "dsh-plugin-diagnosis / scripts/score-diagnose.js",
+      "action": "fulfillment_duration",
+      "params": {
+        "storeId": {
+          "type": "number",
+          "desc": "店铺ID"
+        },
+        "days": {
+          "type": "number",
+          "desc": "统计窗口天数，默认30"
+        }
+      },
+      "describes": "巡检#4 观察履约",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "im_backlog",
+      "name": "IM积压会话",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "GET /api/im/backlog",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/api-primitives.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "待处理会话积压列表",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [
+          "/api/im/overdue",
+          "/api/im/timeout",
+          "/api/im/backlog",
+          "/api/im/session/handle",
+          "/api/im/send",
+          "/api/desk/status",
+          "/api/alerts/handle-all",
+          "/api/mosaic/refresh-all",
+          "/api/review/daily",
+          "/api/review/period",
+          "/api/review",
+          "/api/review/all"
+        ],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/api-primitives.js",
+        "bytes": 3952
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "im_overdue",
+      "name": "IM超时监控",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "GET /api/im/overdue",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/api-primitives.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "超时未回复会话提审（minutes/storeId过滤）",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [
+          "/api/im/overdue",
+          "/api/im/timeout",
+          "/api/im/backlog",
+          "/api/im/session/handle",
+          "/api/im/send",
+          "/api/desk/status",
+          "/api/alerts/handle-all",
+          "/api/mosaic/refresh-all",
+          "/api/review/daily",
+          "/api/review/period",
+          "/api/review",
+          "/api/review/all"
+        ],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/api-primitives.js",
+        "bytes": 3952
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "im_timeout",
+      "name": "IM回复时效统计",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "GET /api/im/timeout",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/api-primitives.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "回复时效统计（分钟窗口/秒级阈值）",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [
+          "/api/im/overdue",
+          "/api/im/timeout",
+          "/api/im/backlog",
+          "/api/im/session/handle",
+          "/api/im/send",
+          "/api/desk/status",
+          "/api/alerts/handle-all",
+          "/api/mosaic/refresh-all",
+          "/api/review/daily",
+          "/api/review/period",
+          "/api/review",
+          "/api/review/all"
+        ],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/api-primitives.js",
+        "bytes": 3952
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "income_reconcile",
+      "name": "双口径到手率对照",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/income-reconcile.js",
+      "fn": "compareBillVsRevenue",
+      "engine": "",
+      "action": "",
+      "params": {
+        "billCumulative": {
+          "type": "number"
+        },
+        "customerPaid": {
+          "type": "number"
+        },
+        "revenueDeducted": {
+          "type": "number"
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/income-reconcile.js",
+        "bytes": 2687
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "l1_validate",
+      "name": "rule-judge L1 schema 校验器（动作契约校验）",
+      "platform": "any",
+      "risk": "read",
+      "kind": "unknown",
+      "readiness": "not-a-recipe",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "action": {
+          "type": "string",
+          "desc": "原语动作名（59项）",
+          "required": true
+        },
+        "params": {
+          "type": "object",
+          "desc": "参数对象",
+          "required": false
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "message_registry_scan",
+      "name": "消息数据登记扫描",
+      "platform": "any",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "scan() / refresh() / render(r)",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/message-registry.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "action": {
+          "type": "string",
+          "desc": "scan/refresh/render/notice",
+          "required": false
+        },
+        "port": {
+          "type": "number",
+          "desc": "notice 落库用的店铺端口",
+          "required": false
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/message-registry.js",
+        "bytes": 5187
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "mosaic_refresh",
+      "name": "聚合数据刷新",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "POST /api/mosaic/refresh-all",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/api-primitives.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "多店聚合数据刷新",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [
+          "/api/im/overdue",
+          "/api/im/timeout",
+          "/api/im/backlog",
+          "/api/im/session/handle",
+          "/api/im/send",
+          "/api/desk/status",
+          "/api/alerts/handle-all",
+          "/api/mosaic/refresh-all",
+          "/api/review/daily",
+          "/api/review/period",
+          "/api/review",
+          "/api/review/all"
+        ],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/api-primitives.js",
+        "bytes": 3952
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "navigate",
+      "name": "页面跳转",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "page",
+      "readiness": "needs-entry",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "url": {
+          "type": "string",
+          "desc": "目标地址（可用配置里的 order_url / 商品页等）",
+          "required": true
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "order_frequency",
+      "name": "进单频率查询（超时告警）",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "engine",
+      "readiness": "not-a-recipe",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "待实现",
+      "action": "查 order_sales 最近 order_time，算与当前时间差，超阈值告警",
+      "params": {
+        "storeId": {
+          "type": "number",
+          "desc": "店铺ID"
+        },
+        "thresholdMinutes": {
+          "type": "number",
+          "desc": "超时阈值分钟，默认60"
+        }
+      },
+      "describes": "巡检#13 超1小时未进单反向提醒",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "platform_notice_extract",
+      "name": "平台消息中心提取",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "extract({port}) / extractAll({ports})",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/platform-notice.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "storeId": {
+          "type": "number",
+          "desc": "店铺id",
+          "required": true
+        }
+      },
+      "describes": "导航须用根URL（shangoue.meituan.com/）等20s微应用加载；实测示例门店",
+      "moduleHints": {
+        "endpoints": [
+          "https://shangoue.meituan.com/"
+        ],
+        "apiPaths": [],
+        "selectors": [
+          "[...document.querySelectorAll('[class*=roo-drawer]",
+          "[class*=drawer]",
+          "[...drawer.querySelectorAll('[class*=tab]",
+          "[class*=nav-item]",
+          "[class*=category]",
+          "[...d.querySelectorAll('[class*=tab]"
+        ],
+        "pagination": [],
+        "moduleFile": "lib/platform-notice.js",
+        "bytes": 8863
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "price_analysis",
+      "name": "价格策略分析（锚定/大促抬价/SKU/时间维度）",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/price-analysis.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "action": "discountLadder|skuLadder|hourlyDisc|weekdayDisc|weekdayHourly|storeCompare|dailyRange",
+        "start": "YYYYMMDD",
+        "end": "YYYYMMDD",
+        "keyword": "商品关键词"
+      },
+      "describes": "价格策略测算：日常竞争价/大促抬价阶梯/SKU级/小时周几维度",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/price-analysis.js",
+        "bytes": 9690
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "product_list_query",
+      "name": "商品列表查询",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "platform-api",
+      "readiness": "direct-api",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "商品列表页（只读）",
+        "drawer": ""
+      },
+      "api": {
+        "path": "reuse/sc/product/retail/r/searchListPageNew",
+        "method": "POST",
+        "bodyTemplate": "wmPoiId={poiId}&needTag=1&needCount=1&needCombinationSpu=2&brandId=0&tagId=0&searchWord={searchWord}&state={state}&saleStatus=0&limitSale=0&noStockAutoClear=-1&stockState=0&minMonthSale=-1&maxMonthSale=-1&sellState=0&minPrice=-1&maxPrice=-1&productProblem=0&tabStatus=0&sortType=0&pageSize={pageSize}&pageNum={pageNum}&productProblems="
+      },
+      "module": "",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "storeId": {
+          "type": "number",
+          "desc": "店铺id",
+          "required": true
+        },
+        "state": {
+          "type": "number",
+          "desc": "0=全部 1=售卖中 3=已下架",
+          "required": false
+        },
+        "searchWord": {
+          "type": "string",
+          "desc": "商品名/品牌/条码/货号关键词",
+          "required": false
+        },
+        "pageSize": {
+          "type": "number",
+          "desc": "每页数 默认50",
+          "required": false
+        },
+        "pageNum": {
+          "type": "number",
+          "desc": "页码",
+          "required": false
+        }
+      },
+      "describes": "示例门店实测 2026-08-28",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 1
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "product_traffic_detail",
+      "name": "商品级曝光明细采集",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/product-traffic-detail.js",
+      "fn": "scrapeProductTraffic",
+      "engine": "",
+      "action": "",
+      "params": {
+        "period": "昨日|近7日|近30日(默认昨日)",
+        "maxPages": "number(默认60)",
+        "write": "boolean"
+      },
+      "describes": "商品分析→全部商品分析→商品明细tab→分页抓全→每商品 曝光人数/下单人数/转化率/销量/补贴。★ 为什么需要它：现有 lib/traffic.js 的 fetchProductPage 只有门店级总览（动销商品数/动销率），拿不到单商品曝光；商品明细 tab 才有 曝光人数 列。",
+      "moduleHints": {
+        "endpoints": [
+          "https://shangoue.meituan.com/"
+        ],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [
+          "maxPages"
+        ],
+        "moduleFile": "lib/product-traffic-detail.js",
+        "bytes": 15406
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "promo_batch_plan",
+      "name": "大促联动批量计划",
+      "platform": "any",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "promoPlan({festival, date, topN}) / suggestRestock({date, threshold})",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/promo-batch.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "festival": {
+          "type": "string",
+          "desc": "节日名（七夕/母亲节/520等）",
+          "required": false
+        },
+        "date": {
+          "type": "string",
+          "desc": "日期 YYYYMMDD",
+          "required": false
+        },
+        "topN": {
+          "type": "number",
+          "desc": "返回Top N（默认10）",
+          "required": false
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/promo-batch.js",
+        "bytes": 3975
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "promo_rehearsal",
+      "name": "大促节奏预演",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/insight-primitives.js",
+      "fn": "promo_rehearsal",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "日期段→折扣率阶梯（大促抬价预演）",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/insight-primitives.js",
+        "bytes": 4995
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "query_discounts",
+      "name": "查询折扣活动列表",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "page",
+      "readiness": "needs-entry",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "manual",
+        "positive": 0,
+        "reverse": 1
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "query_orders",
+      "name": "查询待处理订单",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "page",
+      "readiness": "needs-entry",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 1
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "reply_template_recommend",
+      "name": "话术模板推荐",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/insight-primitives.js",
+      "fn": "reply_template_recommend",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "场景→话术模板（返图/下单确认/开场等TOP10）",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/insight-primitives.js",
+        "bytes": 4995
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "resource_check",
+      "name": "资源监控（并发决策依据）",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/resource-monitor.js",
+      "fn": "suggestConcurrency",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/resource-monitor.js",
+        "bytes": 9357
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "return_photos_extract",
+      "name": "客服返图提取+反馈登记",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "extractStorePhotos({storeName, limit, outDir})",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/return-photos.js",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "storeName": {
+          "type": "string",
+          "desc": "店铺名（store表准确名）",
+          "required": true
+        },
+        "limit": {
+          "type": "number",
+          "desc": "处理会话上限（默认200）",
+          "required": false
+        },
+        "outDir": {
+          "type": "string",
+          "desc": "输出目录（默认 ~/dsh-collab/learning/return-photos/images）",
+          "required": false
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [
+          "https://shangoue.meituan.com/"
+        ],
+        "apiPaths": [],
+        "selectors": [
+          "[...document.querySelectorAll('[class*=sessionListItemContainer]",
+          "[...document.querySelectorAll('[class*=image-message]"
+        ],
+        "pagination": [],
+        "moduleFile": "lib/return-photos.js",
+        "bytes": 20585
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "review_query",
+      "name": "评价查询",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/api-primitives.js",
+      "fn": "review_query",
+      "engine": "",
+      "action": "",
+      "params": {
+        "storeId": 2,
+        "mode": "all|daily|period|single",
+        "days": 7
+      },
+      "describes": "评价查询（全部/日/期/单店，含中评）",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [
+          "/api/im/overdue",
+          "/api/im/timeout",
+          "/api/im/backlog",
+          "/api/im/session/handle",
+          "/api/im/send",
+          "/api/desk/status",
+          "/api/alerts/handle-all",
+          "/api/mosaic/refresh-all",
+          "/api/review/daily",
+          "/api/review/period",
+          "/api/review",
+          "/api/review/all"
+        ],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/api-primitives.js",
+        "bytes": 3952
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 1
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "review_scrape",
+      "name": "评价抓取（DOM法·含回复状态）",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/review-scrape.js",
+      "fn": "scrapeReviews",
+      "engine": "",
+      "action": "",
+      "params": {
+        "period": "昨日|近7天|近30天(默认近7天)",
+        "maxPages": "number(默认8)",
+        "write": "boolean(是否入库)"
+      },
+      "describes": "评价明细页→切时间范围→分页抓全→解析总分/花材品质/配送/日期/商品/正文/回复状态→可入 reviews 表。★ 为什么需要它：/api/review 系列 4 个端点（review/review/all/review/daily/review/period）实测全部超时 （curl 25s 无响应，HTTP 000），走内部 API 那条路拿不到数据；DOM 法实测 12.5s 抓到 12/12 条。",
+      "moduleHints": {
+        "endpoints": [
+          "https://shangoue.meituan.com/page/customer"
+        ],
+        "apiPaths": [],
+        "selectors": [
+          "[aria-label=\"Next\"]"
+        ],
+        "pagination": [
+          "pageSize",
+          "maxPages"
+        ],
+        "moduleFile": "lib/review-scrape.js",
+        "bytes": 13412
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "store_health_card",
+      "name": "门店健康度卡",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "module",
+      "readiness": "needs-module-port",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "lib/insight-primitives.js",
+      "fn": "store_health_card",
+      "engine": "",
+      "action": "",
+      "params": {},
+      "describes": "四维健康度（商品/价格/补贴/折扣）一键报告",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "lib/insight-primitives.js",
+        "bytes": 4995
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "module-logic-not-extracted",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "verify_registry",
+      "name": "全原语状态判定器（verify+反向用例自检）",
+      "platform": "any",
+      "risk": "read",
+      "kind": "unknown",
+      "readiness": "not-a-recipe",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "",
+      "action": "",
+      "params": {
+        "cmd": {
+          "type": "string",
+          "desc": "selfcheck/report/check <key>",
+          "required": false
+        }
+      },
+      "describes": "",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 2
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    },
+    {
+      "id": "violation_list",
+      "name": "违规列表查询",
+      "platform": "meituan",
+      "risk": "read",
+      "kind": "engine",
+      "readiness": "not-a-recipe",
+      "entry": {
+        "url": "",
+        "menuPath": [],
+        "uiNote": "",
+        "drawer": ""
+      },
+      "api": {
+        "path": "",
+        "method": "",
+        "bodyTemplate": ""
+      },
+      "module": "",
+      "fn": "",
+      "engine": "dsh-plugin-violation / scripts/violation-locate.js",
+      "action": "violation_list",
+      "params": {
+        "storeId": {
+          "type": "number",
+          "desc": "店铺ID"
+        }
+      },
+      "describes": "巡检#2 检查违规",
+      "moduleHints": {
+        "endpoints": [],
+        "apiPaths": [],
+        "selectors": [],
+        "pagination": [],
+        "moduleFile": "",
+        "bytes": 0
+      },
+      "verify": {
+        "selector": "",
+        "expect": "",
+        "positive": 0,
+        "reverse": 0
+      },
+      "gaps": [
+        "missing-entry-url",
+        "missing-menu-path",
+        "missing-api-path",
+        "missing-positive-case",
+        "missing-reverse-case"
+      ],
+      "source": {
+        "repo": "meituan-multi",
+        "commit": "unknown",
+        "contractGeneratedAt": "2026-10-28T08:19:23.297Z",
+        "contractSource": "app.db.capabilities (enabled=1)",
+        "sourceSha256": "e9bc9bd058df96f1045e5445793551e2c2b65e58790e7bbfd2b39385bd0f4175"
+      }
+    }
+  ]
+}

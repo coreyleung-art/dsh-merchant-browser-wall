@@ -1,0 +1,399 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldiAtVYzd",
+        "name": "日期",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fldChIVkHq",
+        "name": "采集时点",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fldxjBe9IP",
+        "name": "结果值",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "id": "fldKp3skI6",
+        "name": "异常标记",
+        "type": "checkbox"
+      },
+      {
+        "default_value": null,
+        "id": "fld2rLHy13",
+        "name": "时效起点",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fldbhdl2BQ",
+        "name": "覆盖率",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldJX1Z3fw",
+        "name": "数据源",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldlLtDLlx",
+        "name": "结果摘要",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldix0JRzH",
+        "name": "版本",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld1q0Ijj6",
+        "name": "批次号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldAUBgTfM",
+        "multiple": false,
+        "name": "单位",
+        "options": [
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "条"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "元"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "分钟"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "个"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "行"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "单"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "%"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "—"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldACJcnf1",
+        "name": "关联待办",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldr5NPBbC",
+        "multiple": false,
+        "name": "严重程度",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "P0"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "P1"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "P2"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "—"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldEEscRi7",
+        "name": "唯一键",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld3tBwlpX",
+        "name": "明细",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldfx2gMCt",
+        "name": "判断依据",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldoSeXU19",
+        "name": "采集器ID",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldKpPgUbA",
+        "name": "项编号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldfc8bJsk",
+        "name": "关联巡检任务",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldYpXj79B",
+        "multiple": false,
+        "name": "比较方向",
+        "options": [
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "越少越好"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "越多越好"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "区间内为好"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "仅记录"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldInCpf4P",
+        "name": "结果编号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld55ed1fD",
+        "name": "关联店铺",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldyuFFj22",
+        "multiple": false,
+        "name": "四态",
+        "options": [
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "正常"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "超阈值"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "采集失败"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "不可判"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "人工"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldxOnMdOn",
+        "name": "动作时效",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldMnzR1kR",
+        "name": "剩余小时",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldg3bewIf",
+        "name": "建议动作",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldDVvGwpl",
+        "multiple": false,
+        "name": "保鲜判定",
+        "options": [
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "新鲜"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "临期"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "过期"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "无数据"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld8QcqCTV",
+        "name": "指标名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 28
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

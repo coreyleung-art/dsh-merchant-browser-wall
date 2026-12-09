@@ -1,0 +1,127 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tbl76mZmbo3D1OYX",
+  "rev": 355,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 361,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl76mZmbo3D1OYX-0.ndjson",
+  "record_file_size_bytes": 204339,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl76mZmbo3D1OYX-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28Pangu4rMO"
+    },
+    "动作类型": {
+      "field_id": "fldmIzCrPB",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "fix_bug"
+      ]
+    },
+    "变更内容": {
+      "field_id": "fldWFNgTtx",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 675
+      },
+      "example": "数据口径陷阱5条→9条"
+    },
+    "变更单号": {
+      "field_id": "fld4UvryN6",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 7
+      },
+      "example": "CHG-001"
+    },
+    "变更原因": {
+      "field_id": "fldo3rrDcL",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 48
+      },
+      "example": "推进R1冒烟"
+    },
+    "回滚点": {
+      "field_id": "fld19ODUfT",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 30
+      },
+      "example": "无"
+    },
+    "爆炸半径": {
+      "field_id": "fldXxzjaqg",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 23
+      },
+      "example": "测试"
+    },
+    "状态": {
+      "field_id": "fldK40XBfq",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "已验证"
+      ]
+    },
+    "证据": {
+      "field_id": "fldF1cXTma",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 61
+      },
+      "example": "实测"
+    },
+    "通道": {
+      "field_id": "fldqflo7oK",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "capability"
+      ]
+    }
+  }
+}

@@ -1,0 +1,128 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldIlqqeEJ",
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "生效"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "待核"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "失效"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld94fKPPz",
+        "multiple": false,
+        "name": "渠道",
+        "options": [
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "meituan"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "jd"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "douyin"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldI74PJ5H",
+        "name": "数据源",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldWTcBbt7",
+        "name": "storeId",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldiJ7z6wB",
+        "name": "线上账号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldqddOESn",
+        "name": "wmPoiId",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldSWZvTih",
+        "name": "物理门店",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldvg5Ze6P",
+        "name": "端口",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldWPpEaCk",
+        "name": "shippingId",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 9
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

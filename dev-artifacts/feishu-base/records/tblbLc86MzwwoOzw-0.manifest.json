@@ -1,0 +1,94 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblbLc86MzwwoOzw",
+  "rev": 6,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 26,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblbLc86MzwwoOzw-0.ndjson",
+  "record_file_size_bytes": 7663,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblbLc86MzwwoOzw-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28PjmjNjttc"
+    },
+    "关联工具": {
+      "field_id": "fldQ4HppE1",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 109
+      },
+      "example": "manual"
+    },
+    "内容": {
+      "field_id": "fld5klwOec",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 427
+      },
+      "example": "识别上限还是期望"
+    },
+    "名称": {
+      "field_id": "fldlmaz6vQ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 26
+      },
+      "example": "放行门(MEL)"
+    },
+    "层级": {
+      "field_id": "fldanXAzw6",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "门G"
+      ]
+    },
+    "状态": {
+      "field_id": "fld7PAkoQ3",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "生效"
+      ]
+    },
+    "规则编号": {
+      "field_id": "fldSK048K8",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 5
+      },
+      "example": "R1"
+    }
+  }
+}

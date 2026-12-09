@@ -1,0 +1,97 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblpVLOwjC7LLS79",
+  "rev": 15,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 49,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblpVLOwjC7LLS79-0.ndjson",
+  "record_file_size_bytes": 14781,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblpVLOwjC7LLS79-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28PVoC5I5Bu"
+    },
+    "内容": {
+      "field_id": "fldgLsHlPQ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 220
+      },
+      "example": "IM客服会话"
+    },
+    "对应工具": {
+      "field_id": "fldK9GkhGz",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 8,
+        "max_length": 110
+      },
+      "example": "curl"
+    },
+    "层级": {
+      "field_id": "fldk3EGBna",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 8,
+        "max_length": 1,
+        "avg_length": 0.8367346938775511
+      },
+      "example": [
+        "策略"
+      ]
+    },
+    "状态": {
+      "field_id": "fldngftMH9",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 4,
+        "max_length": 1,
+        "avg_length": 0.9183673469387755
+      },
+      "example": [
+        "已落地"
+      ]
+    },
+    "类型": {
+      "field_id": "fldlbL5aDf",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 4,
+        "max_length": 1,
+        "avg_length": 0.9183673469387755
+      },
+      "example": [
+        "框架"
+      ]
+    },
+    "能力名": {
+      "field_id": "fldAcK4AjV",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 28
+      },
+      "example": "知识库"
+    }
+  }
+}

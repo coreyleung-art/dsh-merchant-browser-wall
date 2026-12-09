@@ -1,0 +1,70 @@
+{
+  "create_records": [
+    {
+      "日期": "2026-11-08T21:00:00+08:00",
+      "插件": "merchant-browser-wall",
+      "能力ID": "product.list",
+      "路径": "/product/db/skus",
+      "结果": [
+        "通过"
+      ],
+      "证据": "5 rows / HTTP 200",
+      "备注": "只读"
+    },
+    {
+      "日期": "2026-11-08T21:00:00+08:00",
+      "插件": "merchant-browser-wall",
+      "能力ID": "product.tags",
+      "路径": "/product/tags/tree",
+      "结果": [
+        "通过"
+      ],
+      "证据": "45 tags / HTTP 200",
+      "备注": "只读"
+    },
+    {
+      "日期": "2026-11-08T21:00:00+08:00",
+      "插件": "merchant-browser-wall",
+      "能力ID": "category.tree",
+      "路径": "/product/category/tree",
+      "结果": [
+        "通过"
+      ],
+      "证据": "427 nodes / HTTP 200",
+      "备注": "只读"
+    },
+    {
+      "日期": "2026-11-08T21:00:00+08:00",
+      "插件": "merchant-browser-wall",
+      "能力ID": "product.price.write",
+      "路径": "/product/writes/dry-run",
+      "结果": [
+        "通过"
+      ],
+      "证据": "pending then reject / no platform write",
+      "备注": "dry-run only"
+    },
+    {
+      "日期": "2026-11-08T21:00:00+08:00",
+      "插件": "merchant-browser-wall",
+      "能力ID": "product.tag.write",
+      "路径": "/product/tags/:id/approve",
+      "结果": [
+        "通过"
+      ],
+      "证据": "add + remove verified, readback restored",
+      "备注": "real test on mw-11"
+    },
+    {
+      "日期": "2026-11-08T21:00:00+08:00",
+      "插件": "merchant-browser-wall",
+      "能力ID": "product.category.write",
+      "路径": "/product/category/:id/approve",
+      "结果": [
+        "通过"
+      ],
+      "证据": "mw-21 category 200001483 -> 400000748 -> 200001483",
+      "备注": "real test restored"
+    }
+  ]
+}

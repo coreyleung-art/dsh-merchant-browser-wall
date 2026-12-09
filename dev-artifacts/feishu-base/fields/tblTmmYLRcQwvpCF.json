@@ -1,0 +1,221 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fld3nmv7nL",
+        "name": "主表件数",
+        "select": "件数",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "default_value": null,
+        "id": "fldQoVYB9N",
+        "name": "点击人数",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fld28rejA9",
+        "name": "门店ID",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldpT4S1Lq",
+        "name": "商品名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fldrUcTWia",
+        "name": "主表图片",
+        "select": "图片",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "default_value": null,
+        "id": "fldWUxM8Pu",
+        "name": "原因",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fldI4okYfv",
+        "name": "主表价格",
+        "select": "价格",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fldCBXC6bB",
+        "name": "主表商品名",
+        "select": "商品名",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "default_value": null,
+        "id": "fld58HlRLD",
+        "name": "数据依据",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld6LV0tIb",
+        "name": "曝光人数",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldnNBrRWt",
+        "name": "销量",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldgvZLj5z",
+        "name": "建议",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldYxJLGzV",
+        "name": "周期",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldk6v1uar",
+        "name": "点击率",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldfW8MBPR",
+        "name": "spuId",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldue6AR0Q",
+        "name": "pcode",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 16
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

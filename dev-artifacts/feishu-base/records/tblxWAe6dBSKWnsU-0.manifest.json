@@ -1,0 +1,120 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblxWAe6dBSKWnsU",
+  "rev": 13,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 105,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblxWAe6dBSKWnsU-0.ndjson",
+  "record_file_size_bytes": 27400,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblxWAe6dBSKWnsU-0.manifest.json",
+  "columns": {
+    "URL": {
+      "field_id": "fldeL5u98F",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 17,
+        "max_length": 185
+      },
+      "example": "/tscc/my/app"
+    },
+    "dataKey": {
+      "field_id": "fldsv1w7Rt",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 17,
+        "max_length": 25
+      },
+      "example": "state=0"
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28PiGzQP5yw"
+    },
+    "实测状态": {
+      "field_id": "fldZKlsdwz",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "已实测"
+      ]
+    },
+    "层级": {
+      "field_id": "fldFQz4aYQ",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "一级"
+      ]
+    },
+    "承载方式": {
+      "field_id": "fldAA6S29B",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "内部"
+      ]
+    },
+    "父菜单": {
+      "field_id": "fldeLERVIP",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 17,
+        "max_length": 7
+      },
+      "example": "商品管理"
+    },
+    "菜单名": {
+      "field_id": "fldycATkLt",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 9
+      },
+      "example": "全部"
+    },
+    "跳转类型": {
+      "field_id": "fldFsvkAIp",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "跳转"
+      ]
+    }
+  }
+}

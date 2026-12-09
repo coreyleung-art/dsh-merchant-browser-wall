@@ -1,0 +1,242 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldbUkaOEn",
+        "multiple": false,
+        "name": "裁决",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "一致"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "不一致"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "仅DOM可信"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "仅视觉可信"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "两通道皆失败"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "无数据"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "无页面"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld3WRhxzU",
+        "name": "结果编号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldT8SAe4g",
+        "name": "视觉耗时ms",
+        "style": {
+          "percentage": false,
+          "precision": 0,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldIwzV7Qh",
+        "name": "数据源",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld40cucfL",
+        "name": "采集时点",
+        "style": {
+          "format": "yyyy/MM/dd HH:mm"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fldi6QEMIH",
+        "name": "批次号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldYYddEg9",
+        "name": "关联店铺",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldEwOuGs3",
+        "name": "明细",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldSOK1cgS",
+        "name": "分组",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldc135hc9",
+        "name": "共识值",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "id": "fldxeWowyc",
+        "name": "异常标记",
+        "type": "checkbox"
+      },
+      {
+        "default_value": null,
+        "id": "fldT1td83H",
+        "name": "截图路径",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldVOLXLRC",
+        "name": "DOM原值",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "flddrCxtJs",
+        "name": "项名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "flddRkjmuK",
+        "multiple": false,
+        "name": "严重程度",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "P0"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "P1"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "P2"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "—"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldbEQKN8u",
+        "name": "项别名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldqvByFzx",
+        "name": "视觉原值",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld50fD46q",
+        "name": "唯一键",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldGoLLslZ",
+        "name": "日期",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "datetime"
+      }
+    ],
+    "total": 19
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

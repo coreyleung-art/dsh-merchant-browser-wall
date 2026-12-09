@@ -1,0 +1,127 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tbl6kB6qTfxAZCzR",
+  "rev": 2,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 144,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl6kB6qTfxAZCzR-0.ndjson",
+  "record_file_size_bytes": 35318,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl6kB6qTfxAZCzR-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28R6dvTkAae"
+    },
+    "二级数": {
+      "field_id": "fldVIHckri",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 8,
+        "avg": 0.875
+      },
+      "example": 0
+    },
+    "二级明细": {
+      "field_id": "fldIimAu1N",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 120,
+        "max_length": 108
+      },
+      "example": "法式风入秋四件套(6)"
+    },
+    "分类ID": {
+      "field_id": "fldxgbEgEV",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 10
+      },
+      "example": "1775576632"
+    },
+    "分类名": {
+      "field_id": "fldtGFNzCY",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "未分类"
+    },
+    "商品数": {
+      "field_id": "fldmPf1P73",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 833,
+        "avg": 87.77777777777777
+      },
+      "example": 5
+    },
+    "类型": {
+      "field_id": "fldfMuHrrZ",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "场景"
+      ]
+    },
+    "门店": {
+      "field_id": "fldSQhoLE1",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 10
+      },
+      "example": "守白鲜花"
+    },
+    "门店ID": {
+      "field_id": "fldVKm5xtj",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "28964828"
+    },
+    "顺序": {
+      "field_id": "fld7exHRS2",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 1,
+        "max": 24,
+        "avg": 12.5
+      },
+      "example": 1
+    }
+  }
+}

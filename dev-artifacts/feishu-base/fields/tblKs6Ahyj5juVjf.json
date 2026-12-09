@@ -1,0 +1,174 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldsbNypw4",
+        "multiple": false,
+        "name": "错误机制",
+        "options": [
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "观测≠结论"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "推测当完结"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "检索面不足"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "能算出≠被验证"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "普遍当常态"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "张冠李戴"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "口径混淆"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "参数≠落点"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "环境坑"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld7sgKamk",
+        "name": "错题描述",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldFFd5UmK",
+        "multiple": false,
+        "name": "错题类型",
+        "options": [
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "猜结论"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "口径陷阱"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "映射错"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "技术踩坑"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "其他"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldHBaZqlq",
+        "name": "正确做法",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld9OEtm3s",
+        "name": "错题编号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldPS2Lb82",
+        "multiple": false,
+        "name": "是否已沉淀",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "已沉淀"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "未沉淀"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "部分沉淀"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldP60aP2T",
+        "name": "触发场景",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld6wYnjPl",
+        "name": "来源轮次",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 8
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

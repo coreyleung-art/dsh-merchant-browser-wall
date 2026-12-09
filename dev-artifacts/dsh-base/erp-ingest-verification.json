@@ -1,0 +1,13 @@
+{
+  "create_records": [
+    {
+      "日期": "2026-11-09T15:20:00+08:00",
+      "插件": "merchant-browser-wall",
+      "能力ID": "erp.sales_ingest.preview",
+      "路径": "POST /merchant-wall/api/erp/sales-ingest/preview",
+      "结果": ["通过"],
+      "证据": "store-fs / 1 order / 2 lines / amount=300 / consistent=true",
+      "备注": "新 sales-ingest 契约 dry-run，零写入"
+    }
+  ]
+}

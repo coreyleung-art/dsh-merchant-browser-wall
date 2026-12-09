@@ -1,0 +1,433 @@
+{
+  "totalTables": 52,
+  "totalRows": 26719,
+  "emptyTables": [
+    "商品分类归属"
+  ],
+  "actionPrimitives": {
+    "total": 83,
+    "risk": {
+      "只读": 37,
+      "低": 25,
+      "高": 12,
+      "": 9
+    },
+    "platform": {
+      "跨平台": 7,
+      "美团": 67,
+      "": 9
+    },
+    "writeNames": [
+      "接单",
+      "告警处理",
+      "改价",
+      "单店串行 Chrome 会话（用完即关·缓存保留）",
+      "关店（休息中）",
+      "改活动折扣",
+      "报表/财务导出",
+      "门店财务明细导出（商家实收口径）",
+      "客服消息发送",
+      "IM会话处理",
+      "IM工作台窗口修复",
+      "商品导入(Excel批量新建)",
+      "商家版主页面巡检修复",
+      "商品下架",
+      "商品上架",
+      "开店（营业中）",
+      "批量下架 [执行侧:老登]",
+      "批量修改库存 [执行侧:老登]",
+      "批量上架 [执行侧:老登]",
+      "商品销售订单数据导出",
+      "拒单",
+      "售后回复（退款/投诉）",
+      "评价回复",
+      "报表导出·售后订单数据",
+      "报表导出·配送费用数据",
+      "报表导出·评价数据",
+      "报表导出·商品分类销售",
+      "报表导出·商品销售",
+      "报表导出·问题订单数据",
+      "报表导出·门店成交明细",
+      "报表导出·门店财务明细",
+      "报表导出·门店流量明细(旧)",
+      "报表导出·商品数据",
+      "报表导出·流量渠道明细(新)",
+      "报表导出·流量明细(新)",
+      "窗口精确定位与置前",
+      "创建折扣活动"
+    ]
+  },
+  "capabilities": {
+    "total": 49,
+    "status": {
+      "已落地": 34,
+      "文档中": 6,
+      "待工具化": 5,
+      "": 4
+    },
+    "layer": {
+      "策略": 8,
+      "观察": 12,
+      "操作": 15,
+      "判断": 3,
+      "评估": 3,
+      "": 8
+    },
+    "type": {
+      "框架": 13,
+      "铁律": 3,
+      "数据源": 9,
+      "动作": 16,
+      "模型": 4,
+      "": 4
+    }
+  },
+  "structures": {
+    "total": 361,
+    "action": {
+      "add_node": 309,
+      "change_threshold": 1,
+      "fix_conflict": 1,
+      "fix_bug": 16,
+      "migrate": 34
+    },
+    "status": {
+      "已验证": 325,
+      "已执行": 2,
+      "已登记": 34
+    },
+    "channel": {
+      "feishu-structure": 82,
+      "capability": 6,
+      "manual-plugin": 5,
+      "relearn-plugin": 268
+    },
+    "recent": [
+      {
+        "id": "CHG-398",
+        "action": [
+          "add_node"
+        ],
+        "status": [
+          "已验证"
+        ],
+        "content": "「10月新品」合并进「新品推荐」(6店):两个新品槽位重复,统一为一个。6店分类数25→24,留2个一级位余量。同时修正此前误删:我曾把10月新品当旧分类残留删除,用户指出是月度运营位不可删,已重建后又按用户指示合并。教训:0商品分类不等于"
+      },
+      {
+        "id": "CHG-399",
+        "action": [
+          "add_node"
+        ],
+        "status": [
+          "已验证"
+        ],
+        "content": "飞书归总商品分类体系:①新建「商品分类结构」表(tbl6kB6qTfxAZCzR,144行=6店×24分类),字段:分类名/门店/门店ID/顺序/类型/商品数/二级数/二级明细/分类ID ②全量商品主表(tbl8OFpH1oINjG8z)新"
+      },
+      {
+        "id": "CHG-400",
+        "action": [
+          "add_node"
+        ],
+        "status": [
+          "已验证"
+        ],
+        "content": "分类一致性检查门建成+6店审查:①按R006十项建dsh-plugin-category-consistency-gate,三层期望(L1 taxonomy.json 24分类+deprecated+exclusivePairs / L2 "
+      },
+      {
+        "id": "CHG-401",
+        "action": [
+          "add_node"
+        ],
+        "status": [
+          "已验证"
+        ],
+        "content": "商品新建两条工作流打通+插件化:①核心原理=模板复制改造(读现有商品完整uniProductVo 51字段,只改wmPoiId/name/price/tagList,走uniPreValidate→uniSaveOrUpdate) ②四个技"
+      },
+      {
+        "id": "CHG-402",
+        "action": [
+          "add_node"
+        ],
+        "status": [
+          "已验证"
+        ],
+        "content": "视觉先行门建成(lean4前置门):①三步法=截图→视觉读布局→写档案,产出archive/<key>.json含截图路径/元素视觉坐标(1194个等)/区域分带(y聚类)/API清单/traps坑记录/三步法标记 ②六个lean4约束:A"
+      },
+      {
+        "id": "CHG-403",
+        "action": [
+          "add_node"
+        ],
+        "status": [
+          "已验证"
+        ],
+        "content": "视觉档案库补全完成(72个档案/43可用/29豁免):①4个失败页全部修好—根因全是URL错不是iframe:report-analysis缺内层hash#/business/order-list路径根本不存在(应/page/orderbu"
+      },
+      {
+        "id": "CHG-404",
+        "action": [
+          "add_node"
+        ],
+        "status": [
+          "已验证"
+        ],
+        "content": "视觉先行门加假ok防护:①错误页指纹检测detectErrorPage(bodtText+title命中10种模式:NoSuchKey/OSS XML错误/403/404/当前页面出错啦/系统出bug/页面不存在/网络异常/权限不足/登录失"
+      },
+      {
+        "id": "CHG-405",
+        "action": [
+          "add_node"
+        ],
+        "status": [
+          "已验证"
+        ],
+        "content": "商品更新工作流打通+插件补全(扫描沉淀):①核心发现:新建vs更新tagList结构完全不同—新建需完整结构(含tagPath/idPath/tagSort/nodePath共20+字段,body~90KB),更新需极简结构({tag:{t"
+      }
+    ]
+  },
+  "drift": [
+    {
+      "id": "DRIFT-001",
+      "type": [
+        "阈值偏离"
+      ],
+      "status": [
+        "已修正"
+      ],
+      "description": "取消率阈值放宽到8%"
+    },
+    {
+      "id": "DRIFT-002",
+      "type": [
+        "判断标准偏离"
+      ],
+      "status": [
+        "已修正"
+      ],
+      "description": "token失效猜登录态过期"
+    },
+    {
+      "id": "DRIFT-003",
+      "type": [
+        "结论偏离"
+      ],
+      "status": [
+        "已修正"
+      ],
+      "description": "Chrome掉线说成账号异常"
+    },
+    {
+      "id": "DRIFT-004",
+      "type": [
+        "流程偏离"
+      ],
+      "status": [
+        "已验证"
+      ],
+      "description": "诊断工具只执行S1树2维(履约+取消率),手册要求4维(+花图+差评)"
+    },
+    {
+      "id": "DRIFT-005",
+      "type": [
+        "流程偏离"
+      ],
+      "status": [
+        "已验证"
+      ],
+      "description": "守白0单:score-diagnose输出履约None+判定空,没走S2不动销树的经济账不可判"
+    },
+    {
+      "id": "DRIFT-006",
+      "type": [
+        "流程偏离"
+      ],
+      "status": [
+        "已验证"
+      ],
+      "description": "诊断工具score-diagnose只覆盖2症状(S8履约+S3取消率),手册18症状"
+    },
+    {
+      "id": "DRIFT-007",
+      "type": [
+        "判断标准偏离"
+      ],
+      "status": [
+        "已验证"
+      ],
+      "description": "S17 IM积压阈值未定义:4店都有积压(58~839),但阈值和pending语义未确认"
+    }
+  ],
+  "gates": [
+    {
+      "name": "工作收尾门",
+      "plugin": "dsh-plugin-cleanup-gate",
+      "status": [
+        "已建立"
+      ]
+    },
+    {
+      "name": "飞行轮次门",
+      "plugin": "dsh-plugin-flight-gate",
+      "status": [
+        "已建立"
+      ]
+    },
+    {
+      "name": "策略结构门",
+      "plugin": "dsh-plugin-strategy-gate",
+      "status": [
+        "已建立"
+      ]
+    },
+    {
+      "name": "门店信息查找门",
+      "plugin": "dsh-plugin-store-info-gate",
+      "status": [
+        "已建立"
+      ]
+    },
+    {
+      "name": "无常驻铁律",
+      "plugin": "（架构原则，纳入 cleanup-gate 约束）",
+      "status": [
+        "已建立"
+      ]
+    },
+    {
+      "name": "无常驻占用门",
+      "plugin": "dsh-plugin-no-resident-gate",
+      "status": [
+        "已建立"
+      ]
+    },
+    {
+      "name": "商品分类操作结构门",
+      "plugin": "product-category-crud-primitives",
+      "status": []
+    }
+  ],
+  "rules": {
+    "total": 26,
+    "layer": {
+      "整改规则R": 6,
+      "纪律D": 13,
+      "门G": 7
+    },
+    "status": {
+      "生效": 26
+    },
+    "names": [
+      "R1 症状树整改标准(18症状154节点)",
+      "R2 场景整改标准(8场景)",
+      "R3 节奏整改标准(11节点)",
+      "R4 数据源整改标准",
+      "R5 工具整改标准(原语库71+能力清单23+30+插件)",
+      "R6 通用要求:四要素完整(判据/动作/验证/放行)",
+      "D1 结构工程门(变更登记+漂移监控)",
+      "D2 不猜结论(走查实证)",
+      "D3 建前考古(复用已有)",
+      "D4 阈值是优化分界非达标线",
+      "D5 n=2不给结论",
+      "D6 数据口径陷阱(10条)",
+      "D7 上限≠期望",
+      "D8 信息价值=能否改变行动",
+      "D9 外部记忆优先",
+      "G1 命名门(PSTD N1-N8)",
+      "G2 R006十项(R1-R10)",
+      "G3 结构变更门",
+      "G4 漂移监控门",
+      "G5 约束门(白名单+负例矩阵+lean4-check)",
+      "G6 Schema门(枚举校验)",
+      "G7 放行门(MEL)",
+      "D-逆操作 逆向动作对照纪律（43动作/18可逆）",
+      "D-18 数据陷阱五条",
+      "D-19 技术陷阱七条",
+      "D10 巡检必须双通道（同一事实两条独立通道）"
+    ]
+  },
+  "errors": {
+    "total": 58,
+    "type": {
+      "猜结论": 18,
+      "技术踩坑": 17,
+      "口径陷阱": 16,
+      "映射错": 5,
+      "其他": 2
+    },
+    "mechanism": {
+      "观测≠结论": 7,
+      "推测当完结": 3,
+      "张冠李戴": 3,
+      "普遍当常态": 3,
+      "检索面不足": 7,
+      "能算出≠被验证": 6,
+      "环境坑": 13,
+      "参数≠落点": 5,
+      "口径混淆": 11
+    },
+    "sediment": {
+      "未沉淀": 20,
+      "部分沉淀": 8,
+      "已沉淀": 30
+    }
+  },
+  "blindSpots": {
+    "total": 15,
+    "type": {
+      "数据源缺口": 12,
+      "判断标准缺口": 3
+    },
+    "status": {
+      "待补": 10,
+      "已补": 5
+    }
+  },
+  "diagnosis": {
+    "nodes": 164,
+    "symptoms": 18,
+    "scenarios": 8,
+    "rhythm": 11,
+    "sop": 17
+  },
+  "inspection": {
+    "tasks": 17,
+    "results": 90,
+    "fourState": {
+      "正常": 21,
+      "超阈值": 12,
+      "人工": 54,
+      "不可判": 3
+    },
+    "dualRows": 814,
+    "dualVerdict": {
+      "一致": 692,
+      "仅DOM可信": 73,
+      "不一致": 14,
+      "两通道皆失败": 18,
+      "仅视觉可信": 7,
+      "无数据": 10
+    }
+  },
+  "category": {
+    "structureRows": 144,
+    "assignmentRows": 0,
+    "uncategorizedSuggestions": 379,
+    "structureTypes": {
+      "运营位": 18,
+      "结构轴": 18,
+      "场景": 42,
+      "人群": 6,
+      "自用": 18,
+      "空间": 24,
+      "配件": 6,
+      "低频": 6,
+      "兜底": 6
+    }
+  },
+  "volumes": {
+    "products": 3105,
+    "productDaily": 16803,
+    "orderDaily": 809,
+    "orderDetail": 2501
+  }
+}

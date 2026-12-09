@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "plans": [
+    {
+      "id": "plan-1793883713163-j4i7",
+      "name": "L6 shelf timer",
+      "action": "shelf",
+      "value": 1,
+      "items": [
+        {
+          "storeId": "mw-21",
+          "skuId": 47626321250
+        }
+      ],
+      "dailyAt": "21:01",
+      "enabled": false,
+      "autoRetry": true,
+      "retryLimit": 1,
+      "startStores": true,
+      "expiresAt": 1794488513163,
+      "createdAt": 1793883713163,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793883747914,
+      "lastStatus": "approved",
+      "lastError": "",
+      "lastApprovalId": "pa-1793883735781-95up7i",
+      "lastAttempts": 1,
+      "runningAt": 0
+    },
+    {
+      "id": "plan-1793883713127-jzxl",
+      "name": "L6 price timer",
+      "action": "price",
+      "value": 619,
+      "items": [
+        {
+          "storeId": "mw-21",
+          "skuId": 47626321250
+        }
+      ],
+      "dailyAt": "21:01",
+      "enabled": false,
+      "autoRetry": true,
+      "retryLimit": 1,
+      "startStores": true,
+      "expiresAt": 1794488513127,
+      "createdAt": 1793883713127,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793883760263,
+      "lastStatus": "approved",
+      "lastError": "",
+      "lastApprovalId": "pa-1793883747928-vdm6ag",
+      "lastAttempts": 1,
+      "runningAt": 0
+    },
+    {
+      "id": "plan-1793883491814-1cwi",
+      "name": "L6 restart recovery",
+      "action": "stock",
+      "value": 99980,
+      "items": [
+        {
+          "storeId": "mw-21",
+          "skuId": 47626321250
+        }
+      ],
+      "dailyAt": "20:59",
+      "enabled": false,
+      "autoRetry": false,
+      "retryLimit": 1,
+      "startStores": true,
+      "expiresAt": 1794488291814,
+      "createdAt": 1793883491814,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793883571917,
+      "lastStatus": "approved",
+      "lastError": "",
+      "lastApprovalId": "pa-1793883555740-e5u3mr",
+      "lastAttempts": 1,
+      "runningAt": 0
+    },
+    {
+      "id": "plan-1793883441792-1aoc",
+      "name": "L6 retry test",
+      "action": "price",
+      "value": 618.999,
+      "items": [
+        {
+          "storeId": "mw-21",
+          "skuId": 47626321250
+        }
+      ],
+      "dailyAt": "23:59",
+      "enabled": false,
+      "autoRetry": true,
+      "retryLimit": 1,
+      "startStores": false,
+      "expiresAt": 1794488241792,
+      "createdAt": 1793883441792,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793883484939,
+      "lastStatus": "rolled_back",
+      "lastError": "存在失败项",
+      "lastApprovalId": "pa-1793883466155-ijiafv",
+      "lastAttempts": 2,
+      "runningAt": 0
+    },
+    {
+      "id": "plan-1793883212712-sjeo",
+      "name": "kill plan test",
+      "action": "stock",
+      "value": 99980,
+      "items": [
+        {
+          "storeId": "mw-21",
+          "skuId": 47626321250
+        }
+      ],
+      "dailyAt": "21:53",
+      "enabled": false,
+      "autoRetry": false,
+      "retryLimit": 1,
+      "expiresAt": 1794488012712,
+      "createdAt": 1793883212712,
+      "lastRunDate": "",
+      "lastRunAt": 0,
+      "lastStatus": "",
+      "lastError": "",
+      "lastApprovalId": "",
+      "lastAttempts": 0
+    },
+    {
+      "id": "plan-1793883212642-5y07",
+      "name": "expired plan test",
+      "action": "stock",
+      "value": 99980,
+      "items": [
+        {
+          "storeId": "mw-21",
+          "skuId": 47626321250
+        }
+      ],
+      "dailyAt": "21:53",
+      "enabled": false,
+      "autoRetry": false,
+      "retryLimit": 1,
+      "expiresAt": 1,
+      "createdAt": 1793883212642,
+      "lastRunDate": "",
+      "lastRunAt": 0,
+      "lastStatus": "",
+      "lastError": "",
+      "lastApprovalId": "",
+      "lastAttempts": 0,
+      "status": "expired"
+    },
+    {
+      "id": "plan-1793883123688-cwvz",
+      "name": "L6 timer test",
+      "action": "stock",
+      "value": 99980,
+      "items": [
+        {
+          "storeId": "mw-21",
+          "skuId": 47626321250
+        }
+      ],
+      "dailyAt": "20:52",
+      "enabled": false,
+      "autoRetry": true,
+      "retryLimit": 1,
+      "expiresAt": 1794487923688,
+      "createdAt": 1793883123688,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793883188483,
+      "lastStatus": "approved",
+      "lastError": "",
+      "lastApprovalId": "pa-1793883176567-aku2cs",
+      "lastAttempts": 1
+    },
+    {
+      "id": "plan-1793882549898-okyz",
+      "name": "L6 stock plan test",
+      "action": "stock",
+      "value": 99980,
+      "items": [
+        {
+          "storeId": "mw-21",
+          "skuId": 47626321250
+        }
+      ],
+      "dailyAt": "02:00",
+      "enabled": false,
+      "expiresAt": 1794487349898,
+      "createdAt": 1793882549898,
+      "lastRunDate": "2026-11-05",
+      "lastRunAt": 1793882565329,
+      "lastStatus": "approved",
+      "lastError": "",
+      "lastApprovalId": "pa-1793882551283-ku5sr2"
+    }
+  ]
+}

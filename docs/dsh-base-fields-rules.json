@@ -1,0 +1,8 @@
+[
+  {"name":"规则ID","type":"text"},
+  {"name":"名称","type":"text"},
+  {"name":"层级","type":"select","multiple":false,"options":[{"name":"整改规则R"},{"name":"纪律D"},{"name":"门G"}]},
+  {"name":"内容","type":"text"},
+  {"name":"状态","type":"select","multiple":false,"options":[{"name":"生效"},{"name":"待补"}]},
+  {"name":"来源","type":"text"}
+]

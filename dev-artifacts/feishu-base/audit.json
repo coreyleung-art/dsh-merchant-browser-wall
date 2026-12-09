@@ -1,0 +1,6532 @@
+{
+  "tables": [
+    {
+      "id": "tblavylPPLnrTrQv",
+      "name": "MCP 动作原语库",
+      "rows": 83,
+      "fields": [
+        {
+          "name": "风险级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "高",
+            "低",
+            "只读"
+          ]
+        },
+        {
+          "name": "参数",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联问题",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "名称",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联SOP",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "创建时间",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "文本",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "点价",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "平台",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "通用",
+            "跨平台",
+            "美团",
+            "京东",
+            "抖音"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PUXyTaFOc",
+          "关联SOP": [],
+          "关联问题": [],
+          "创建时间": "2026-09-01 00:26:00",
+          "参数": "port、inviteId",
+          "名称": "报名状态权威核查（enterTime判定）",
+          "平台": [
+            "跨平台"
+          ],
+          "文本": "apply_status_check",
+          "点价": 1,
+          "风险级": [
+            "只读"
+          ]
+        },
+        {
+          "record_id": "reczz28PUXyTb5mL",
+          "关联SOP": [],
+          "关联问题": [],
+          "创建时间": "2026-08-30 19:06:03",
+          "参数": "store、client、product、keyword、direction、limit",
+          "名称": "聊天记录库查询",
+          "平台": [
+            "跨平台"
+          ],
+          "文本": "chat_records_query",
+          "点价": 1,
+          "风险级": [
+            "只读"
+          ]
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PUXyTaFOc",
+        "关联SOP": [],
+        "关联问题": [],
+        "创建时间": "2026-09-01 00:26:00",
+        "参数": "port、inviteId",
+        "名称": "报名状态权威核查（enterTime判定）",
+        "平台": [
+          "跨平台"
+        ],
+        "文本": "apply_status_check",
+        "点价": 1,
+        "风险级": [
+          "只读"
+        ]
+      }
+    },
+    {
+      "id": "tblpVLOwjC7LLS79",
+      "name": "能力清单",
+      "rows": 49,
+      "fields": [
+        {
+          "name": "对应工具",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已落地",
+            "文档中",
+            "待工具化"
+          ]
+        },
+        {
+          "name": "能力名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "层级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "策略",
+            "观察",
+            "操作",
+            "判断",
+            "评估"
+          ]
+        },
+        {
+          "name": "类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "框架",
+            "模型",
+            "数据源",
+            "动作",
+            "铁律",
+            "规则"
+          ]
+        },
+        {
+          "name": "内容",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PVoC5I5Bu",
+          "内容": "①qty=朵数②销量列=朵数③价格=朵单价④reply_status≠评价未回复⑤delivery_duration去分秒字⑥实收率≠到手率⑦近30天有单≠历史有单⑧conversion_rate口径不明⑨字段空≠无数据⑩IS NOT NULL≠有内容(空字符串陷阱)",
+          "对应工具": "score-diagnose.js dataTraps",
+          "层级": [
+            "策略"
+          ],
+          "状态": [
+            "已落地"
+          ],
+          "类型": [
+            "框架"
+          ],
+          "能力名": "数据口径陷阱10条"
+        },
+        {
+          "record_id": "reczz28PVoC5F4yj",
+          "内容": "配送履约/商品质量/服务/取消率+违规处罚，逐维给表现+扣分判断",
+          "对应工具": "dsh-plugin-diagnosis",
+          "层级": [
+            "策略"
+          ],
+          "状态": [
+            "已落地"
+          ],
+          "类型": [
+            "框架"
+          ],
+          "能力名": "评分诊断四维法"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PVoC5I5Bu",
+        "内容": "①qty=朵数②销量列=朵数③价格=朵单价④reply_status≠评价未回复⑤delivery_duration去分秒字⑥实收率≠到手率⑦近30天有单≠历史有单⑧conversion_rate口径不明⑨字段空≠无数据⑩IS NOT NULL≠有内容(空字符串陷阱)",
+        "对应工具": "score-diagnose.js dataTraps",
+        "层级": [
+          "策略"
+        ],
+        "状态": [
+          "已落地"
+        ],
+        "类型": [
+          "框架"
+        ],
+        "能力名": "数据口径陷阱10条"
+      }
+    },
+    {
+      "id": "tblYuurfRI24PGGn",
+      "name": "店铺管理",
+      "rows": 10,
+      "fields": [
+        {
+          "name": "体验分",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "顾客端评分",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "关联结论",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "增长状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "下滑",
+            "持平",
+            "增长"
+          ]
+        },
+        {
+          "name": "店名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联策略",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "营业状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "营业中",
+            "停业",
+            "关店"
+          ]
+        },
+        {
+          "name": "动销状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "不动销",
+            "低动销",
+            "正常动销",
+            "高动销"
+          ]
+        },
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "平台",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "美团",
+            "京东",
+            "抖音"
+          ]
+        },
+        {
+          "name": "店铺ID",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "关联决策",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "采集状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "采集中",
+            "停采"
+          ]
+        },
+        {
+          "name": "品牌",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "守白",
+            "初蘅",
+            "江南西",
+            "客村·越秀",
+            "佛山禅城",
+            "体育东",
+            "觅趣"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PVucnNPYF",
+          "体验分": null,
+          "关联决策": [],
+          "关联策略": [
+            {
+              "id": "reczz28PVx47UQNg"
+            }
+          ],
+          "关联结论": [],
+          "动销状态": [],
+          "品牌": [],
+          "增长状态": [],
+          "备注": null,
+          "平台": [
+            "美团"
+          ],
+          "店名": "天河3号店-初蘅天河",
+          "店铺ID": 2,
+          "营业状态": [],
+          "采集状态": [
+            "采集中"
+          ],
+          "顾客端评分": null
+        },
+        {
+          "record_id": "reczz28PVucnOdwE",
+          "体验分": null,
+          "关联决策": [],
+          "关联策略": [
+            {
+              "id": "reczz28PVx47UgCr"
+            }
+          ],
+          "关联结论": [],
+          "动销状态": [],
+          "品牌": [],
+          "增长状态": [],
+          "备注": "停业中",
+          "平台": [
+            "美团"
+          ],
+          "店名": "天河店2号-体育东",
+          "店铺ID": 3,
+          "营业状态": [],
+          "采集状态": [
+            "采集中"
+          ],
+          "顾客端评分": null
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PVucnNPYF",
+        "体验分": null,
+        "关联决策": [],
+        "关联策略": [
+          {
+            "id": "reczz28PVx47UQNg"
+          }
+        ],
+        "关联结论": [],
+        "动销状态": [],
+        "品牌": [],
+        "增长状态": [],
+        "备注": null,
+        "平台": [
+          "美团"
+        ],
+        "店名": "天河3号店-初蘅天河",
+        "店铺ID": 2,
+        "营业状态": [],
+        "采集状态": [
+          "采集中"
+        ],
+        "顾客端评分": null
+      }
+    },
+    {
+      "id": "tblh8uYL5RI8MHqQ",
+      "name": "问题分类",
+      "rows": 10,
+      "fields": [
+        {
+          "name": "关联巡检任务",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "关联处理原语",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "问题名称",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "大类",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "违规",
+            "售后",
+            "商品",
+            "流量",
+            "经营",
+            "系统"
+          ]
+        },
+        {
+          "name": "严重程度",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "高",
+            "中",
+            "低"
+          ]
+        },
+        {
+          "name": "判定标准",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PVwtbzK3s",
+          "严重程度": [
+            "高"
+          ],
+          "关联处理原语": [],
+          "关联巡检任务": [],
+          "判定标准": "平台处罚：引导线下退货/售后虚假/花图不符/大促管控",
+          "大类": [
+            "违规"
+          ],
+          "问题名称": "违规"
+        },
+        {
+          "record_id": "reczz28PVwtc18nD",
+          "严重程度": [
+            "中"
+          ],
+          "关联处理原语": [],
+          "关联巡检任务": [],
+          "判定标准": "退款/退货/投诉",
+          "大类": [
+            "售后"
+          ],
+          "问题名称": "售后"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PVwtbzK3s",
+        "严重程度": [
+          "高"
+        ],
+        "关联处理原语": [],
+        "关联巡检任务": [],
+        "判定标准": "平台处罚：引导线下退货/售后虚假/花图不符/大促管控",
+        "大类": [
+          "违规"
+        ],
+        "问题名称": "违规"
+      }
+    },
+    {
+      "id": "tbl414cqZN3IKefw",
+      "name": "经营策略",
+      "rows": 17,
+      "fields": [
+        {
+          "name": "适用平台",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "生效",
+            "待验证",
+            "已废弃"
+          ]
+        },
+        {
+          "name": "要点",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "策略名称",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联店铺",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "分店策略",
+            "通用原则",
+            "铁律",
+            "不可判"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PVx47WqL2",
+          "关联店铺": [
+            {
+              "id": "reczz28PVucnQBtn"
+            }
+          ],
+          "状态": [
+            "待验证"
+          ],
+          "策略名称": "不救",
+          "类型": [
+            "分店策略"
+          ],
+          "要点": "不动销，补单每单净亏60-90元，救活经济性不可判（缺有分后自然单量）",
+          "适用平台": "美团"
+        },
+        {
+          "record_id": "reczz28PVx47Whxp",
+          "关联店铺": [
+            {
+              "id": "reczz28PVucnPNNH"
+            }
+          ],
+          "状态": [
+            "待验证"
+          ],
+          "策略名称": "提分",
+          "类型": [
+            "分店策略"
+          ],
+          "要点": "提入店率到17%年收益上限20万（上限非期望，机制不自洽）",
+          "适用平台": "美团"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PVx47WqL2",
+        "关联店铺": [
+          {
+            "id": "reczz28PVucnQBtn"
+          }
+        ],
+        "状态": [
+          "待验证"
+        ],
+        "策略名称": "不救",
+        "类型": [
+          "分店策略"
+        ],
+        "要点": "不动销，补单每单净亏60-90元，救活经济性不可判（缺有分后自然单量）",
+        "适用平台": "美团"
+      }
+    },
+    {
+      "id": "tblQVV6qGLOgAEuO",
+      "name": "巡检任务",
+      "rows": 17,
+      "fields": [
+        {
+          "name": "触发方式",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "定时",
+            "手动",
+            "事件"
+          ]
+        },
+        {
+          "name": "执行频率",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "每日",
+            "多时段",
+            "每周",
+            "每月",
+            "事件驱动"
+          ]
+        },
+        {
+          "name": "优先级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "name": "采集器",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "项编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联问题分类",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "频次",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "负责人",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "巡检项",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PVxDUuxs3",
+          "优先级": [
+            "A"
+          ],
+          "关联问题分类": [],
+          "巡检项": "汇报差评情况",
+          "执行频率": [
+            "每日"
+          ],
+          "触发方式": [
+            "手动"
+          ],
+          "负责人": null,
+          "采集器": null,
+          "项编号": "I01",
+          "频次": "①每日"
+        },
+        {
+          "record_id": "reczz28PVxDUts8K",
+          "优先级": [
+            "B"
+          ],
+          "关联问题分类": [],
+          "巡检项": "检查有无违规",
+          "执行频率": [
+            "每日"
+          ],
+          "触发方式": [
+            "定时"
+          ],
+          "负责人": null,
+          "采集器": null,
+          "项编号": "I02",
+          "频次": "①每日"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PVxDUuxs3",
+        "优先级": [
+          "A"
+        ],
+        "关联问题分类": [],
+        "巡检项": "汇报差评情况",
+        "执行频率": [
+          "每日"
+        ],
+        "触发方式": [
+          "手动"
+        ],
+        "负责人": null,
+        "采集器": null,
+        "项编号": "I01",
+        "频次": "①每日"
+      }
+    },
+    {
+      "id": "tblY0epnCbFM34bj",
+      "name": "巡检执行记录",
+      "rows": 17,
+      "fields": [
+        {
+          "name": "处理状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "待处理",
+            "处理中",
+            "已解决"
+          ]
+        },
+        {
+          "name": "发现时间",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "解决时间",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "记录编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "严重程度",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "高",
+            "中",
+            "低"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PW5gx8lDn",
+          "严重程度": [
+            "中"
+          ],
+          "发现时间": "2026-10-20T08:30:00.000+08:00",
+          "处理状态": [
+            "待处理"
+          ],
+          "解决时间": null,
+          "记录编号": "JX-20261020-001"
+        },
+        {
+          "record_id": "reczz28PrKeXvT9u",
+          "严重程度": [
+            "中"
+          ],
+          "发现时间": "2026-10-21T00:00:00.000+08:00",
+          "处理状态": [
+            "待处理"
+          ],
+          "解决时间": null,
+          "记录编号": "INS-1021-01"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PW5gx8lDn",
+        "严重程度": [
+          "中"
+        ],
+        "发现时间": "2026-10-20T08:30:00.000+08:00",
+        "处理状态": [
+          "待处理"
+        ],
+        "解决时间": null,
+        "记录编号": "JX-20261020-001"
+      }
+    },
+    {
+      "id": "tblK7QCRrloe7X98",
+      "name": "决策待办",
+      "rows": 13,
+      "fields": [
+        {
+          "name": "建议依据",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "建议动作",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "MEL判定",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "NO-GO",
+            "GO带条件",
+            "GO带观察"
+          ]
+        },
+        {
+          "name": "风险级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "高",
+            "低",
+            "只读"
+          ]
+        },
+        {
+          "name": "截止时间",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "关联结论",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "待办标题",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联店铺",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "待拍板",
+            "已批准",
+            "已拒绝",
+            "已执行"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "MEL判定": [],
+          "record_id": "reczz28PW66DRBGL",
+          "关联店铺": [],
+          "关联结论": [],
+          "建议依据": "近30日取消率7.5%（>5%阈值），决策型占73.5%（买错买贵），与花图不符同源",
+          "建议动作": "补商品详情降取消率（花材规格/尺寸/价格明细）",
+          "待办标题": "江南西取消率偏高7.5%",
+          "截止时间": null,
+          "状态": [
+            "待拍板"
+          ],
+          "风险级": [
+            "低"
+          ]
+        },
+        {
+          "MEL判定": [
+            "NO-GO"
+          ],
+          "record_id": "reczz28QwthU1gUK",
+          "关联店铺": [],
+          "关联结论": [],
+          "建议依据": "violations count=4 阈值0",
+          "建议动作": "走 S13 违规 诊断树（manual_diagnose_tree），定位根因",
+          "待办标题": "违规数超阈值 · 初蘅天河",
+          "截止时间": null,
+          "状态": [
+            "待拍板"
+          ],
+          "风险级": [
+            "高"
+          ]
+        }
+      ],
+      "firstRow": {
+        "MEL判定": [],
+        "record_id": "reczz28PW66DRBGL",
+        "关联店铺": [],
+        "关联结论": [],
+        "建议依据": "近30日取消率7.5%（>5%阈值），决策型占73.5%（买错买贵），与花图不符同源",
+        "建议动作": "补商品详情降取消率（花材规格/尺寸/价格明细）",
+        "待办标题": "江南西取消率偏高7.5%",
+        "截止时间": null,
+        "状态": [
+          "待拍板"
+        ],
+        "风险级": [
+          "低"
+        ]
+      }
+    },
+    {
+      "id": "tblLN5SSaMevVLpR",
+      "name": "结论日志",
+      "rows": 13,
+      "fields": [
+        {
+          "name": "日期",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "有效期",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "置信度",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "事实",
+            "不变量",
+            "上限",
+            "推断",
+            "不可判"
+          ]
+        },
+        {
+          "name": "结论内容",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "结论编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "依赖口径",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联店铺",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "关联决策",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "是否入策略",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "是",
+            "否"
+          ]
+        },
+        {
+          "name": "验证结果",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已验证",
+            "未验证",
+            "部分验证"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PW6T5UEXy",
+          "依赖口径": "order_sales近30日取消订单/总单",
+          "关联决策": [],
+          "关联店铺": [],
+          "日期": "2026-10-20T00:00:00.000+08:00",
+          "是否入策略": [
+            "否"
+          ],
+          "有效期": "30天",
+          "结论内容": "江南西取消率7.5%偏高，主因决策型（买错买贵23单），与花图不符同源",
+          "结论编号": "JL-20261020-001",
+          "置信度": [
+            "事实"
+          ],
+          "验证结果": []
+        },
+        {
+          "record_id": "reczz28PjsWW0qTd",
+          "依赖口径": "数据口径陷阱10条",
+          "关联决策": [],
+          "关联店铺": [],
+          "日期": null,
+          "是否入策略": [
+            "否"
+          ],
+          "有效期": null,
+          "结论内容": "商圈同行数据在营销分析可采集(营业总额31009元/订单126单/ROI70.94%)",
+          "结论编号": "CL-001",
+          "置信度": [
+            "事实"
+          ],
+          "验证结果": [
+            "已验证"
+          ]
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PW6T5UEXy",
+        "依赖口径": "order_sales近30日取消订单/总单",
+        "关联决策": [],
+        "关联店铺": [],
+        "日期": "2026-10-20T00:00:00.000+08:00",
+        "是否入策略": [
+          "否"
+        ],
+        "有效期": "30天",
+        "结论内容": "江南西取消率7.5%偏高，主因决策型（买错买贵23单），与花图不符同源",
+        "结论编号": "JL-20261020-001",
+        "置信度": [
+          "事实"
+        ],
+        "验证结果": []
+      }
+    },
+    {
+      "id": "tblHpeAjykGQiZ2q",
+      "name": "工作流SOP",
+      "rows": 17,
+      "fields": [
+        {
+          "name": "调用原语",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "巡检",
+            "策略"
+          ]
+        },
+        {
+          "name": "工作流标识",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "步骤分解",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "正常流程",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联原语",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "异常流程",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "任务名称",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联处置",
+          "type": "link",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PWE62HucW",
+          "任务名称": "检查有无违规",
+          "关联原语": [],
+          "关联处置": [
+            {
+              "id": "reczz28PWbEMROjc"
+            },
+            {
+              "id": "reczz28PWddt0ifX"
+            },
+            {
+              "id": "reczz28PWddt0k6b"
+            },
+            {
+              "id": "reczz28PWddt0tt3"
+            },
+            {
+              "id": "reczz28PX0Md5oz2"
+            },
+            {
+              "id": "reczz28PX1EPydKO"
+            }
+          ],
+          "工作流标识": null,
+          "异常流程": "红线违规(引导线下/售后虚假)→立即告警→写决策待办(建议动作=申诉,风险级=高,截止=48h)；无数据(平台异常/未登录)→标记「采集失败」→重试或人工介入；API超时→标记「超时」→降级为T+1日报",
+          "正常流程": "无新增违规→记录「正常」进巡检执行记录(处理状态=已解决)→结束；有新增非红线违规→记录「观察」→进巡检执行记录(待处理)",
+          "步骤分解": "①调violation_list查违规列表→②violation_diff对比基线出新增→③判断是否红线→④按结果分流",
+          "类型": [
+            "巡检"
+          ],
+          "调用原语": "①violation_list(violation插件/read)→②violation_diff(待工具化,暂手动)→③判断框架(违规红线判定)"
+        },
+        {
+          "record_id": "reczz28PWEmoETku",
+          "任务名称": "汇报差评情况",
+          "关联原语": [],
+          "关联处置": [],
+          "工作流标识": null,
+          "异常流程": "采集失败→重试；差评激增(单日>5条)→升级告警+写决策待办",
+          "正常流程": "有差评→分类汇总→按分类汇报(含原文+需回复标记)；无差评→记录正常",
+          "步骤分解": "①review_scrape采差评→②customer_need_classify分类(商品品质/花图/配送/包装/客服)→③汇总差评",
+          "类型": [
+            "巡检"
+          ],
+          "调用原语": "review_scrape(read) / customer_need_classify(read)"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PWE62HucW",
+        "任务名称": "检查有无违规",
+        "关联原语": [],
+        "关联处置": [
+          {
+            "id": "reczz28PWbEMROjc"
+          },
+          {
+            "id": "reczz28PWddt0ifX"
+          },
+          {
+            "id": "reczz28PWddt0k6b"
+          },
+          {
+            "id": "reczz28PWddt0tt3"
+          },
+          {
+            "id": "reczz28PX0Md5oz2"
+          },
+          {
+            "id": "reczz28PX1EPydKO"
+          }
+        ],
+        "工作流标识": null,
+        "异常流程": "红线违规(引导线下/售后虚假)→立即告警→写决策待办(建议动作=申诉,风险级=高,截止=48h)；无数据(平台异常/未登录)→标记「采集失败」→重试或人工介入；API超时→标记「超时」→降级为T+1日报",
+        "正常流程": "无新增违规→记录「正常」进巡检执行记录(处理状态=已解决)→结束；有新增非红线违规→记录「观察」→进巡检执行记录(待处理)",
+        "步骤分解": "①调violation_list查违规列表→②violation_diff对比基线出新增→③判断是否红线→④按结果分流",
+        "类型": [
+          "巡检"
+        ],
+        "调用原语": "①violation_list(violation插件/read)→②violation_diff(待工具化,暂手动)→③判断框架(违规红线判定)"
+      }
+    },
+    {
+      "id": "tblYXtAC37f5urlv",
+      "name": "诊断节点",
+      "rows": 164,
+      "fields": [
+        {
+          "name": "调用原语",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "节点ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "交叉引用",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "判断条件",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "节点类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "检查",
+            "处置",
+            "验证",
+            "终结"
+          ]
+        },
+        {
+          "name": "否分支去",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联SOP",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "内容",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "症状",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "S1体验分低",
+            "S2不动销",
+            "S3取消率高",
+            "S4花图不符",
+            "S5增长下滑",
+            "S6停业",
+            "S7差评激增",
+            "S8配送超时",
+            "S9曝光低",
+            "S10到手率低",
+            "S11退款投诉激增",
+            "S12商品批量下架",
+            "S13账号异常登录失效",
+            "S14库存售罄",
+            "S15竞品异动",
+            "S16平台限流降权",
+            "S17IM客服超时",
+            "S18系统面板异常"
+          ]
+        },
+        {
+          "name": "是分支去",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PWbEMPZks",
+          "交叉引用": [],
+          "关联SOP": [],
+          "内容": "查花图不符违规",
+          "判断条件": "有花图不符违规?",
+          "否分支去": "S1-2",
+          "是分支去": "S1-1A",
+          "症状": [
+            "S1体验分低"
+          ],
+          "节点ID": "S1-1",
+          "节点类型": [
+            "检查"
+          ],
+          "调用原语": "violation_list"
+        },
+        {
+          "record_id": "reczz28PWbEMROjc",
+          "交叉引用": [],
+          "关联SOP": [
+            {
+              "id": "reczz28PWE62HucW"
+            }
+          ],
+          "内容": "修花图:实拍图替换,无法匹配则下架",
+          "判断条件": null,
+          "否分支去": null,
+          "是分支去": "S1-1V",
+          "症状": [
+            "S1体验分低"
+          ],
+          "节点ID": "S1-1A",
+          "节点类型": [
+            "处置"
+          ],
+          "调用原语": "off_shelf+实拍替换"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PWbEMPZks",
+        "交叉引用": [],
+        "关联SOP": [],
+        "内容": "查花图不符违规",
+        "判断条件": "有花图不符违规?",
+        "否分支去": "S1-2",
+        "是分支去": "S1-1A",
+        "症状": [
+          "S1体验分低"
+        ],
+        "节点ID": "S1-1",
+        "节点类型": [
+          "检查"
+        ],
+        "调用原语": "violation_list"
+      }
+    },
+    {
+      "id": "tblkLOz6bgRme5yn",
+      "name": "症状索引",
+      "rows": 18,
+      "fields": [
+        {
+          "name": "症状码",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联场景",
+          "type": "link",
+          "multiple": false
+        },
+        {
+          "name": "症状名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "定义阈值",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "数据源",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "经营域",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "商品域",
+            "履约域",
+            "流量域",
+            "服务域",
+            "经营域",
+            "售后域",
+            "供给域",
+            "竞争域",
+            "平台域",
+            "系统域"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PWdBzqQgT",
+          "关联场景": [
+            {
+              "id": "reczz28PXGN6mmex"
+            }
+          ],
+          "定义阈值": "平台体验分<60或暂无",
+          "数据源": "体验分+经营诊断diagnose表(权威评分:综合分/服务履约/营销活动,综合分≠体验分)",
+          "症状名": "体验分低",
+          "症状码": "S1",
+          "经营域": [
+            "经营域"
+          ]
+        },
+        {
+          "record_id": "reczz28PWdBzpwZQ",
+          "关联场景": [
+            {
+              "id": "reczz28PXGN6krOh"
+            },
+            {
+              "id": "reczz28PXGN6mmex"
+            }
+          ],
+          "定义阈值": "15/30天窗口0单",
+          "数据源": "order_sales+经营诊断diagnose表(权威评分:基础运营84/服务履约60等)",
+          "症状名": "不动销",
+          "症状码": "S2",
+          "经营域": [
+            "商品域"
+          ]
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PWdBzqQgT",
+        "关联场景": [
+          {
+            "id": "reczz28PXGN6mmex"
+          }
+        ],
+        "定义阈值": "平台体验分<60或暂无",
+        "数据源": "体验分+经营诊断diagnose表(权威评分:综合分/服务履约/营销活动,综合分≠体验分)",
+        "症状名": "体验分低",
+        "症状码": "S1",
+        "经营域": [
+          "经营域"
+        ]
+      }
+    },
+    {
+      "id": "tbl61KznGLFGdljS",
+      "name": "放行判断",
+      "rows": 5,
+      "fields": [
+        {
+          "name": "MEL判定",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "GO继续",
+            "GO带条件",
+            "NO-GO停业"
+          ]
+        },
+        {
+          "name": "附加条件",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "整改时限",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "诊断结果",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "MEL判定": [
+            "NO-GO停业"
+          ],
+          "record_id": "reczz28PWdE54j4u",
+          "整改时限": "48h",
+          "诊断结果": "红线违规(引导线下/售后虚假)",
+          "附加条件": "申诉或下架违规品"
+        },
+        {
+          "MEL判定": [
+            "GO带条件"
+          ],
+          "record_id": "reczz28PWdE55FJq",
+          "整改时限": "7天",
+          "诊断结果": "花图不符(可定位)",
+          "附加条件": "替换实拍图"
+        }
+      ],
+      "firstRow": {
+        "MEL判定": [
+          "NO-GO停业"
+        ],
+        "record_id": "reczz28PWdE54j4u",
+        "整改时限": "48h",
+        "诊断结果": "红线违规(引导线下/售后虚假)",
+        "附加条件": "申诉或下架违规品"
+      }
+    },
+    {
+      "id": "tblZLf3lnT3No3oY",
+      "name": "经营场景",
+      "rows": 8,
+      "fields": [
+        {
+          "name": "预防动作",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "异常处置",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "场景名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "场景类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "节日大促",
+            "平台大促",
+            "生命周期",
+            "天气",
+            "舆情"
+          ]
+        },
+        {
+          "name": "时间窗口",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "易发症状",
+          "type": "link",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PXGN6lg85",
+          "场景名": "节日大促",
+          "场景类型": [
+            "节日大促"
+          ],
+          "异常处置": "售罄→补货/下架防超卖；配送超时→加运力；取消激增→补详情",
+          "时间窗口": "节前1周~节后1天",
+          "易发症状": [
+            {
+              "id": "reczz28PX1kvHGoi"
+            },
+            {
+              "id": "reczz28PWdBzqrRS"
+            },
+            {
+              "id": "reczz28PWdBzqWFS"
+            }
+          ],
+          "预防动作": "备货2.5-3倍平时(教师节实测309单vs平时100单)+节日提价+加运力+提前上架节日款"
+        },
+        {
+          "record_id": "reczz28PXGN6lPyr",
+          "场景名": "平台大促",
+          "场景类型": [
+            "平台大促"
+          ],
+          "异常处置": "到手率低→查补贴/扣点；曝光低→提推广出价",
+          "时间窗口": "618/双11/补贴日",
+          "易发症状": [
+            {
+              "id": "reczz28PWdBzqZRg"
+            },
+            {
+              "id": "reczz28PWdBzqD5k"
+            }
+          ],
+          "预防动作": "活动设置+价格策略+库存充足(★深折扣是常态:实收率26.7-32.8%,商家贴67-73%)"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PXGN6lg85",
+        "场景名": "节日大促",
+        "场景类型": [
+          "节日大促"
+        ],
+        "异常处置": "售罄→补货/下架防超卖；配送超时→加运力；取消激增→补详情",
+        "时间窗口": "节前1周~节后1天",
+        "易发症状": [
+          {
+            "id": "reczz28PX1kvHGoi"
+          },
+          {
+            "id": "reczz28PWdBzqrRS"
+          },
+          {
+            "id": "reczz28PWdBzqWFS"
+          }
+        ],
+        "预防动作": "备货2.5-3倍平时(教师节实测309单vs平时100单)+节日提价+加运力+提前上架节日款"
+      }
+    },
+    {
+      "id": "tblOopg3W8VNwCcH",
+      "name": "日常节奏",
+      "rows": 11,
+      "fields": [
+        {
+          "name": "节奏节点",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "周期",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "每日",
+            "每周",
+            "每月"
+          ]
+        },
+        {
+          "name": "时段",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "动作内容",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "调用原语",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "正常流程",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "异常流程",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PXPSXNLS0",
+          "动作内容": "触发巡检提醒",
+          "周期": [
+            "每日"
+          ],
+          "异常流程": "workflow失效→手动触发",
+          "时段": "08:30",
+          "正常流程": "提醒到位→开始每日循环",
+          "节奏节点": "每日-定时巡检",
+          "调用原语": "TimerTrigger workflow"
+        },
+        {
+          "record_id": "reczz28PXPSXOR8t",
+          "动作内容": "采各店信号(违规/履约/取消/评价/曝光)",
+          "周期": [
+            "每日"
+          ],
+          "异常流程": "数据缺失→标采集失败→重试或降级T+1",
+          "时段": "08:30-09:00",
+          "正常流程": "信号齐全→进判断",
+          "节奏节点": "每日-观察信号",
+          "调用原语": "score_diagnose/violation_list"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PXPSXNLS0",
+        "动作内容": "触发巡检提醒",
+        "周期": [
+          "每日"
+        ],
+        "异常流程": "workflow失效→手动触发",
+        "时段": "08:30",
+        "正常流程": "提醒到位→开始每日循环",
+        "节奏节点": "每日-定时巡检",
+        "调用原语": "TimerTrigger workflow"
+      }
+    },
+    {
+      "id": "tbl76mZmbo3D1OYX",
+      "name": "结构变更登记",
+      "rows": 361,
+      "fields": [
+        {
+          "name": "动作类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "add_node",
+            "change_threshold",
+            "fix_conflict",
+            "fix_bug",
+            "migrate",
+            "other"
+          ]
+        },
+        {
+          "name": "变更单号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已登记",
+            "已执行",
+            "已验证"
+          ]
+        },
+        {
+          "name": "爆炸半径",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "证据",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "变更内容",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "回滚点",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "变更原因",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "通道",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "feishu-structure",
+            "manual-plugin",
+            "relearn-plugin",
+            "document",
+            "capability"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28Pangu4rMO",
+          "动作类型": [
+            "add_node"
+          ],
+          "变更内容": "S13 加 token 失效判断标准(S13-5/5A/5B)",
+          "变更单号": "CHG-001",
+          "变更原因": "递归学习发现token失效无判断标准,补「先拉起Chrome验证登录态」",
+          "回滚点": "删除 S13-5/5A/5B 三节点",
+          "爆炸半径": "仅S13诊断树",
+          "状态": [
+            "已验证"
+          ],
+          "证据": "第40轮:用户指出「猜登录态过期」无依据",
+          "通道": [
+            "feishu-structure"
+          ]
+        },
+        {
+          "record_id": "reczz28Pangu8IOC",
+          "动作类型": [
+            "change_threshold"
+          ],
+          "变更内容": "S3 取消率阈值 5%→恢复>5%即诊断",
+          "变更单号": "CHG-002",
+          "变更原因": "用户纠正:阈值是优化分界非达标线,越少越好不放宽",
+          "回滚点": "阈值改回原值",
+          "爆炸半径": "S3症状+阈值精调汇总文档",
+          "状态": [
+            "已验证"
+          ],
+          "证据": "4店取消率5.9-8.0%是常态但正说明要优化",
+          "通道": [
+            "feishu-structure"
+          ]
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28Pangu4rMO",
+        "动作类型": [
+          "add_node"
+        ],
+        "变更内容": "S13 加 token 失效判断标准(S13-5/5A/5B)",
+        "变更单号": "CHG-001",
+        "变更原因": "递归学习发现token失效无判断标准,补「先拉起Chrome验证登录态」",
+        "回滚点": "删除 S13-5/5A/5B 三节点",
+        "爆炸半径": "仅S13诊断树",
+        "状态": [
+          "已验证"
+        ],
+        "证据": "第40轮:用户指出「猜登录态过期」无依据",
+        "通道": [
+          "feishu-structure"
+        ]
+      }
+    },
+    {
+      "id": "tblHc33haY58gcDk",
+      "name": "漂移监控",
+      "rows": 7,
+      "fields": [
+        {
+          "name": "处置",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "修正操作",
+            "修正手册",
+            "纳入递归循环"
+          ]
+        },
+        {
+          "name": "实际操作",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "阈值偏离",
+            "流程偏离",
+            "数据源偏离",
+            "结论偏离",
+            "判断标准偏离"
+          ]
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "待验证",
+            "已验证",
+            "已修正"
+          ]
+        },
+        {
+          "name": "描述",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "漂移单号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "手册标准",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "验证结论",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PanyK7fPo",
+          "处置": [
+            "修正操作"
+          ],
+          "实际操作": "4店全超5%→判定5%是常态→放宽到8%",
+          "手册标准": "取消率越少越好,5%即诊断优化",
+          "描述": "取消率阈值放宽到8%",
+          "漂移单号": "DRIFT-001",
+          "状态": [
+            "已修正"
+          ],
+          "类型": [
+            "阈值偏离"
+          ],
+          "验证结论": "操作错:把普遍偏高误读成可接受,违反「优化分界非达标线」"
+        },
+        {
+          "record_id": "reczz28PanyK9SE7",
+          "处置": [
+            "修正操作"
+          ],
+          "实际操作": "猜「登录态过期」就标记blocked完结",
+          "手册标准": "按诊断树排查:先拉起Chrome验证登录态",
+          "描述": "token失效猜登录态过期",
+          "漂移单号": "DRIFT-002",
+          "状态": [
+            "已修正"
+          ],
+          "类型": [
+            "判断标准偏离"
+          ],
+          "验证结论": "操作错:没按树排查,把状态A(进程掉线)猜成原因B(登录失效)"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PanyK7fPo",
+        "处置": [
+          "修正操作"
+        ],
+        "实际操作": "4店全超5%→判定5%是常态→放宽到8%",
+        "手册标准": "取消率越少越好,5%即诊断优化",
+        "描述": "取消率阈值放宽到8%",
+        "漂移单号": "DRIFT-001",
+        "状态": [
+          "已修正"
+        ],
+        "类型": [
+          "阈值偏离"
+        ],
+        "验证结论": "操作错:把普遍偏高误读成可接受,违反「优化分界非达标线」"
+      }
+    },
+    {
+      "id": "tblxWAe6dBSKWnsU",
+      "name": "目录地图",
+      "rows": 105,
+      "fields": [
+        {
+          "name": "承载方式",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "内部",
+            "iframe",
+            "新窗",
+            "待验证"
+          ]
+        },
+        {
+          "name": "父菜单",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "URL",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "菜单名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "dataKey",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "跳转类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "跳转",
+            "展开",
+            "外部"
+          ]
+        },
+        {
+          "name": "层级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "一级",
+            "二级"
+          ]
+        },
+        {
+          "name": "实测状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已实测",
+            "待验证"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "URL": null,
+          "dataKey": null,
+          "record_id": "reczz28PiGzQP5yw",
+          "实测状态": [
+            "已实测"
+          ],
+          "层级": [
+            "一级"
+          ],
+          "承载方式": [
+            "内部"
+          ],
+          "父菜单": null,
+          "菜单名": "商家首页",
+          "跳转类型": [
+            "跳转"
+          ]
+        },
+        {
+          "URL": null,
+          "dataKey": null,
+          "record_id": "reczz28PiGzQSKvL",
+          "实测状态": [
+            "已实测"
+          ],
+          "层级": [
+            "一级"
+          ],
+          "承载方式": [
+            "待验证"
+          ],
+          "父菜单": null,
+          "菜单名": "商品管理",
+          "跳转类型": [
+            "展开"
+          ]
+        }
+      ],
+      "firstRow": {
+        "URL": null,
+        "dataKey": null,
+        "record_id": "reczz28PiGzQP5yw",
+        "实测状态": [
+          "已实测"
+        ],
+        "层级": [
+          "一级"
+        ],
+        "承载方式": [
+          "内部"
+        ],
+        "父菜单": null,
+        "菜单名": "商家首页",
+        "跳转类型": [
+          "跳转"
+        ]
+      }
+    },
+    {
+      "id": "tblbLc86MzwwoOzw",
+      "name": "规则手册",
+      "rows": 26,
+      "fields": [
+        {
+          "name": "内容",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联工具",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "生效",
+            "待补"
+          ]
+        },
+        {
+          "name": "规则编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "层级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "整改规则R",
+            "纪律D",
+            "门G"
+          ]
+        },
+        {
+          "name": "名称",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PjmjNjttc",
+          "关联工具": "manual_diagnose_tree",
+          "内容": "症状编码唯一/四要素齐全/判据可机器判定/处置挂原语带验证",
+          "名称": "症状树整改标准(18症状154节点)",
+          "层级": [
+            "整改规则R"
+          ],
+          "状态": [
+            "生效"
+          ],
+          "规则编号": "R1"
+        },
+        {
+          "record_id": "reczz28PjmjNiBXc",
+          "关联工具": "manual_scene_query",
+          "内容": "三件套齐全(易发症状/预防动作/异常处置)+数值化",
+          "名称": "场景整改标准(8场景)",
+          "层级": [
+            "整改规则R"
+          ],
+          "状态": [
+            "生效"
+          ],
+          "规则编号": "R2"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PjmjNjttc",
+        "关联工具": "manual_diagnose_tree",
+        "内容": "症状编码唯一/四要素齐全/判据可机器判定/处置挂原语带验证",
+        "名称": "症状树整改标准(18症状154节点)",
+        "层级": [
+          "整改规则R"
+        ],
+        "状态": [
+          "生效"
+        ],
+        "规则编号": "R1"
+      }
+    },
+    {
+      "id": "tblKs6Ahyj5juVjf",
+      "name": "错题本",
+      "rows": 58,
+      "fields": [
+        {
+          "name": "错误机制",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "观测≠结论",
+            "推测当完结",
+            "检索面不足",
+            "能算出≠被验证",
+            "普遍当常态",
+            "张冠李戴",
+            "口径混淆",
+            "参数≠落点",
+            "环境坑"
+          ]
+        },
+        {
+          "name": "错题描述",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "错题类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "猜结论",
+            "口径陷阱",
+            "映射错",
+            "技术踩坑",
+            "其他"
+          ]
+        },
+        {
+          "name": "正确做法",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "错题编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "是否已沉淀",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已沉淀",
+            "未沉淀",
+            "部分沉淀"
+          ]
+        },
+        {
+          "name": "触发场景",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "来源轮次",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28Pjnw7qhQD",
+          "是否已沉淀": [
+            "未沉淀"
+          ],
+          "来源轮次": "结论审查G1·第12轮",
+          "正确做法": "curl端口→拉起Chrome→看能否进后台",
+          "触发场景": "遇到Chrome掉线时",
+          "错误机制": [
+            "观测≠结论"
+          ],
+          "错题描述": "G1 Chrome掉线→账号异常/登录失效(端口不通≠登录态失效)",
+          "错题类型": [
+            "猜结论"
+          ],
+          "错题编号": "WB-001"
+        },
+        {
+          "record_id": "reczz28Pjnw7mqeR",
+          "是否已沉淀": [
+            "未沉淀"
+          ],
+          "来源轮次": "结论审查G2·第22轮",
+          "正确做法": "拉起Chrome验证登录态→token失效=平台变化",
+          "触发场景": "遇到token失效时",
+          "错误机制": [
+            "推测当完结"
+          ],
+          "错题描述": "G2 token失效→登录态过期(用猜测完结问题)",
+          "错题类型": [
+            "猜结论"
+          ],
+          "错题编号": "WB-002"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28Pjnw7qhQD",
+        "是否已沉淀": [
+          "未沉淀"
+        ],
+        "来源轮次": "结论审查G1·第12轮",
+        "正确做法": "curl端口→拉起Chrome→看能否进后台",
+        "触发场景": "遇到Chrome掉线时",
+        "错误机制": [
+          "观测≠结论"
+        ],
+        "错题描述": "G1 Chrome掉线→账号异常/登录失效(端口不通≠登录态失效)",
+        "错题类型": [
+          "猜结论"
+        ],
+        "错题编号": "WB-001"
+      }
+    },
+    {
+      "id": "tblDJZ4U4koBhSbU",
+      "name": "盲区登记",
+      "rows": 15,
+      "fields": [
+        {
+          "name": "盲区描述",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "缺口",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "建议补法",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "待补",
+            "已补",
+            "已验"
+          ]
+        },
+        {
+          "name": "来源",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "盲区编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "盲区类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "判断标准缺口",
+            "症状缺口",
+            "场景缺口",
+            "数据源缺口"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PjoSm0DhI",
+          "建议补法": "写 scrape-product-list 采集在售清单",
+          "来源": "症状树S14",
+          "状态": [
+            "待补"
+          ],
+          "盲区描述": "S14在售清单无采集脚本",
+          "盲区类型": [
+            "数据源缺口"
+          ],
+          "盲区编号": "AR-001",
+          "缺口": "改价/库存/下架报错需在售清单,无自动化采集"
+        },
+        {
+          "record_id": "reczz28PjoSlyU6r",
+          "建议补法": "采集退款统计页",
+          "来源": "症状树S4",
+          "状态": [
+            "待补"
+          ],
+          "盲区描述": "S4退款退货统计无数据源",
+          "盲区类型": [
+            "数据源缺口"
+          ],
+          "盲区编号": "AR-002",
+          "缺口": "退款率/退款原因无自动化采集"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PjoSm0DhI",
+        "建议补法": "写 scrape-product-list 采集在售清单",
+        "来源": "症状树S14",
+        "状态": [
+          "待补"
+        ],
+        "盲区描述": "S14在售清单无采集脚本",
+        "盲区类型": [
+          "数据源缺口"
+        ],
+        "盲区编号": "AR-001",
+        "缺口": "改价/库存/下架报错需在售清单,无自动化采集"
+      }
+    },
+    {
+      "id": "tbltyCfdmBqXYVNm",
+      "name": "巡检结果",
+      "rows": 90,
+      "fields": [
+        {
+          "name": "日期",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "采集时点",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "结果值",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "异常标记",
+          "type": "checkbox",
+          "multiple": false
+        },
+        {
+          "name": "时效起点",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "覆盖率",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "数据源",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "结果摘要",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "版本",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "批次号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "单位",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "条",
+            "元",
+            "分钟",
+            "个",
+            "行",
+            "单",
+            "%",
+            "—"
+          ]
+        },
+        {
+          "name": "关联待办",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "严重程度",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "P0",
+            "P1",
+            "P2",
+            "—"
+          ]
+        },
+        {
+          "name": "唯一键",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "明细",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "判断依据",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "采集器ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "项编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联巡检任务",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "比较方向",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "越少越好",
+            "越多越好",
+            "区间内为好",
+            "仅记录"
+          ]
+        },
+        {
+          "name": "结果编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联店铺",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "四态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "正常",
+            "超阈值",
+            "采集失败",
+            "不可判",
+            "人工"
+          ]
+        },
+        {
+          "name": "动作时效",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "剩余小时",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "建议动作",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "保鲜判定",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "新鲜",
+            "临期",
+            "过期",
+            "无数据"
+          ]
+        },
+        {
+          "name": "指标名",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PsiCnguuK",
+          "严重程度": [
+            "—"
+          ],
+          "保鲜判定": [
+            "新鲜"
+          ],
+          "关联巡检任务": "I01",
+          "关联店铺": "初蘅天河",
+          "关联待办": null,
+          "判断依据": "reviews.stars<=3 count=2 阈值3",
+          "剩余小时": null,
+          "动作时效": null,
+          "单位": [
+            "条"
+          ],
+          "唯一键": "20261021_2_I01",
+          "四态": [
+            "正常"
+          ],
+          "建议动作": "非超阈值，无需归因",
+          "异常标记": false,
+          "批次号": "BATCH-20261021-0915",
+          "指标名": "差评数",
+          "数据源": "巡检采集",
+          "日期": "2026-10-21T00:00:00.000+08:00",
+          "时效起点": null,
+          "明细": "{\"分类\":\"舆情\",\"症状\":[],\"说明\":\"差评数超阈值 → 走 S7 差评激增诊断树\"}",
+          "比较方向": [
+            "越少越好"
+          ],
+          "版本": null,
+          "结果值": 2,
+          "结果摘要": "差评2条",
+          "结果编号": "R-20261021-2-I01",
+          "覆盖率": null,
+          "采集器ID": null,
+          "采集时点": null,
+          "项编号": "I01"
+        },
+        {
+          "record_id": "reczz28PsiCnjVgY",
+          "严重程度": [
+            "P1"
+          ],
+          "保鲜判定": [
+            "新鲜"
+          ],
+          "关联巡检任务": "I02",
+          "关联店铺": "初蘅天河",
+          "关联待办": null,
+          "判断依据": "violations count=4 阈值0",
+          "剩余小时": null,
+          "动作时效": null,
+          "单位": [
+            "条"
+          ],
+          "唯一键": "20261021_2_I02",
+          "四态": [
+            "超阈值"
+          ],
+          "建议动作": "走 S13 违规 诊断树（manual_diagnose_tree），定位根因",
+          "异常标记": false,
+          "批次号": "BATCH-20261021-0915",
+          "指标名": "违规数",
+          "数据源": "巡检采集",
+          "日期": "2026-10-21T00:00:00.000+08:00",
+          "时效起点": null,
+          "明细": "{\"分类\":\"合规\",\"症状\":[\"S13 违规\"],\"说明\":\"违规数超阈值 → 走 S13 违规诊断\"}",
+          "比较方向": [
+            "越少越好"
+          ],
+          "版本": null,
+          "结果值": 4,
+          "结果摘要": "违规4条",
+          "结果编号": "R-20261021-2-I02",
+          "覆盖率": null,
+          "采集器ID": null,
+          "采集时点": null,
+          "项编号": "I02"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PsiCnguuK",
+        "严重程度": [
+          "—"
+        ],
+        "保鲜判定": [
+          "新鲜"
+        ],
+        "关联巡检任务": "I01",
+        "关联店铺": "初蘅天河",
+        "关联待办": null,
+        "判断依据": "reviews.stars<=3 count=2 阈值3",
+        "剩余小时": null,
+        "动作时效": null,
+        "单位": [
+          "条"
+        ],
+        "唯一键": "20261021_2_I01",
+        "四态": [
+          "正常"
+        ],
+        "建议动作": "非超阈值，无需归因",
+        "异常标记": false,
+        "批次号": "BATCH-20261021-0915",
+        "指标名": "差评数",
+        "数据源": "巡检采集",
+        "日期": "2026-10-21T00:00:00.000+08:00",
+        "时效起点": null,
+        "明细": "{\"分类\":\"舆情\",\"症状\":[],\"说明\":\"差评数超阈值 → 走 S7 差评激增诊断树\"}",
+        "比较方向": [
+          "越少越好"
+        ],
+        "版本": null,
+        "结果值": 2,
+        "结果摘要": "差评2条",
+        "结果编号": "R-20261021-2-I01",
+        "覆盖率": null,
+        "采集器ID": null,
+        "采集时点": null,
+        "项编号": "I01"
+      }
+    },
+    {
+      "id": "tblcgHradT6jS0rb",
+      "name": "每日经营结论",
+      "rows": 24,
+      "fields": [
+        {
+          "name": "异常项数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "日期",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "写入时间",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "置信度",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "事实",
+            "推断",
+            "不可判"
+          ]
+        },
+        {
+          "name": "保鲜状态",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "结论编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "一句话结论",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "超时动作数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "关联店铺",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "时效状态",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28Psju9dlur",
+          "一句话结论": "初蘅天河今日体检正常，14 项无异常",
+          "保鲜状态": null,
+          "关联店铺": "初蘅天河",
+          "写入时间": null,
+          "异常项数": 0,
+          "日期": "2026-10-21T00:00:00.000+08:00",
+          "时效状态": null,
+          "结论编号": "JY-20261021-初蘅天河",
+          "置信度": [
+            "不可判"
+          ],
+          "超时动作数": 0
+        },
+        {
+          "record_id": "reczz28Psju9dpxo",
+          "一句话结论": "江南西今日体检正常，14 项无异常",
+          "保鲜状态": null,
+          "关联店铺": "江南西",
+          "写入时间": null,
+          "异常项数": 0,
+          "日期": "2026-10-21T00:00:00.000+08:00",
+          "时效状态": null,
+          "结论编号": "JY-20261021-江南西",
+          "置信度": [
+            "不可判"
+          ],
+          "超时动作数": 0
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28Psju9dlur",
+        "一句话结论": "初蘅天河今日体检正常，14 项无异常",
+        "保鲜状态": null,
+        "关联店铺": "初蘅天河",
+        "写入时间": null,
+        "异常项数": 0,
+        "日期": "2026-10-21T00:00:00.000+08:00",
+        "时效状态": null,
+        "结论编号": "JY-20261021-初蘅天河",
+        "置信度": [
+          "不可判"
+        ],
+        "超时动作数": 0
+      }
+    },
+    {
+      "id": "tbldtOJVRn9oDr0A",
+      "name": "门店id链路",
+      "rows": 10,
+      "fields": [
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "生效",
+            "待核",
+            "失效"
+          ]
+        },
+        {
+          "name": "渠道",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "meituan",
+            "jd",
+            "douyin"
+          ]
+        },
+        {
+          "name": "数据源",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "storeId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "线上账号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "wmPoiId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "物理门店",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "端口",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "shippingId",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28PxVOF0uyg",
+          "shippingId": "1",
+          "storeId": "2",
+          "wmPoiId": "32768686",
+          "数据源": "目录地图实测",
+          "渠道": [
+            "meituan"
+          ],
+          "物理门店": "天河店",
+          "状态": [
+            "生效"
+          ],
+          "端口": "9201",
+          "线上账号": "初蘅天河"
+        },
+        {
+          "record_id": "reczz28PxVOEzofN",
+          "shippingId": "1",
+          "storeId": "3",
+          "wmPoiId": null,
+          "数据源": "待核",
+          "渠道": [
+            "meituan"
+          ],
+          "物理门店": "天河店",
+          "状态": [
+            "待核"
+          ],
+          "端口": "9202",
+          "线上账号": "体育东"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28PxVOF0uyg",
+        "shippingId": "1",
+        "storeId": "2",
+        "wmPoiId": "32768686",
+        "数据源": "目录地图实测",
+        "渠道": [
+          "meituan"
+        ],
+        "物理门店": "天河店",
+        "状态": [
+          "生效"
+        ],
+        "端口": "9201",
+        "线上账号": "初蘅天河"
+      }
+    },
+    {
+      "id": "tblDtkwlfzFXosSS",
+      "name": "10月新品商品",
+      "rows": 9,
+      "fields": [
+        {
+          "name": "原价",
+          "type": "formula",
+          "multiple": false
+        },
+        {
+          "name": "预估低位成本（花材资产+配送）",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "低位毛利",
+          "type": "formula",
+          "multiple": false
+        },
+        {
+          "name": "店铺",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "预估到手",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "低位毛利率",
+          "type": "formula",
+          "multiple": false
+        },
+        {
+          "name": "所属分类",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "商品图片",
+          "type": "attachment",
+          "multiple": false
+        },
+        {
+          "name": "店内码",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "可上架日期",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "出品尺寸要求",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "XS",
+            "S",
+            "M",
+            "L"
+          ]
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已下架",
+            "售卖中",
+            "已售罄"
+          ]
+        },
+        {
+          "name": "高位毛利率",
+          "type": "formula",
+          "multiple": false
+        },
+        {
+          "name": "高位毛利",
+          "type": "formula",
+          "multiple": false
+        },
+        {
+          "name": "预估高位成本（花材资材+配送）",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28Pz3ouzdz7",
+          "低位毛利": "65.84",
+          "低位毛利率": "0.557966102",
+          "出品尺寸要求": [
+            "M"
+          ],
+          "原价": "472",
+          "可上架日期": "2026-10-22T00:00:00.000+08:00",
+          "商品名称": "【紫黛】紫玫瑰蝴蝶兰混搭花束送女友送闺蜜生日惊喜鲜花速递同城配送花店送花上门",
+          "商品图片": [
+            {
+              "file_token": "HUxZbwt38ouUVCxMkGicoPZKnuf",
+              "name": "product_1.png",
+              "size": 562988
+            },
+            {
+              "file_token": "Fh4lbpwGkonZnrxufEncj8dZnff",
+              "name": "product_hd_1.jpg",
+              "size": 160824
+            }
+          ],
+          "店内码": "a2026101217008",
+          "店铺": "越秀账号(客村店/越秀店)",
+          "所属分类": "10月新品",
+          "状态": [
+            "已下架"
+          ],
+          "预估低位成本（花材资产+配送）": 38,
+          "预估到手": 118,
+          "预估高位成本（花材资材+配送）": 50,
+          "高位毛利": "53.84",
+          "高位毛利率": "0.456271186"
+        },
+        {
+          "record_id": "reczz28Pz3ouyTQI",
+          "低位毛利": "55.6",
+          "低位毛利率": "0.463333333",
+          "出品尺寸要求": [
+            "M"
+          ],
+          "原价": "480",
+          "可上架日期": "2026-10-22T00:00:00.000+08:00",
+          "商品名称": "【一见倾心】仙子之吻混搭甜美花束送女友送闺蜜生日惊喜鲜花速递同城配送花店送花上门",
+          "商品图片": [
+            {
+              "file_token": "IHWUbbOcro2tTixAVJXcND3anEe",
+              "name": "product_2.png",
+              "size": 424083
+            },
+            {
+              "file_token": "DnXRbrxZoogzPUx58MqcdDVmn2r",
+              "name": "product_hd_2.jpg",
+              "size": 119838
+            }
+          ],
+          "店内码": "a2026101217005",
+          "店铺": "越秀账号(客村店/越秀店)",
+          "所属分类": "10月新品",
+          "状态": [
+            "已下架"
+          ],
+          "预估低位成本（花材资产+配送）": 50,
+          "预估到手": 120,
+          "预估高位成本（花材资材+配送）": 80,
+          "高位毛利": "25.6",
+          "高位毛利率": "0.213333333"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28Pz3ouzdz7",
+        "低位毛利": "65.84",
+        "低位毛利率": "0.557966102",
+        "出品尺寸要求": [
+          "M"
+        ],
+        "原价": "472",
+        "可上架日期": "2026-10-22T00:00:00.000+08:00",
+        "商品名称": "【紫黛】紫玫瑰蝴蝶兰混搭花束送女友送闺蜜生日惊喜鲜花速递同城配送花店送花上门",
+        "商品图片": [
+          {
+            "file_token": "HUxZbwt38ouUVCxMkGicoPZKnuf",
+            "name": "product_1.png",
+            "size": 562988
+          },
+          {
+            "file_token": "Fh4lbpwGkonZnrxufEncj8dZnff",
+            "name": "product_hd_1.jpg",
+            "size": 160824
+          }
+        ],
+        "店内码": "a2026101217008",
+        "店铺": "越秀账号(客村店/越秀店)",
+        "所属分类": "10月新品",
+        "状态": [
+          "已下架"
+        ],
+        "预估低位成本（花材资产+配送）": 38,
+        "预估到手": 118,
+        "预估高位成本（花材资材+配送）": 50,
+        "高位毛利": "53.84",
+        "高位毛利率": "0.456271186"
+      }
+    },
+    {
+      "id": "tbliZmXf5b8NhLt5",
+      "name": "门店档案",
+      "rows": 10,
+      "fields": [
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "营业中",
+            "停业",
+            "断更",
+            "已停用"
+          ]
+        },
+        {
+          "name": "品类",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "登录态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已登录",
+            "未登录",
+            "未运行",
+            "未核验"
+          ]
+        },
+        {
+          "name": "渠道",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "美团",
+            "京东",
+            "抖音",
+            "淘宝",
+            "快手"
+          ]
+        },
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "地址",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "发货门店",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "天河店",
+            "客村店",
+            "佛山禅城店",
+            "越秀店",
+            "江南西店"
+          ]
+        },
+        {
+          "name": "store_id",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "端口",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "线上店铺名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "wmPoiId",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "acctId",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "最后摸查时间",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "数据最后日期",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "acctId": 280637477,
+          "record_id": "reczz28QIbNSIfss",
+          "store_id": 2,
+          "wmPoiId": 32768686,
+          "发货门店": [
+            "天河店"
+          ],
+          "品类": "鲜花蛋糕（xianhuadangao）",
+          "地址": "广州市天河区六运五街27号102室",
+          "备注": "账号 mt979453b；2026-10-22 实测：首页显示营业中、IM 在线；订单数据截至 20261021",
+          "数据最后日期": "2026-10-21",
+          "最后摸查时间": "2026-10-22T11:00:00.000+08:00",
+          "渠道": [
+            "美团"
+          ],
+          "状态": [
+            "营业中"
+          ],
+          "登录态": [
+            "已登录"
+          ],
+          "端口": 9201,
+          "线上店铺名": "初蘅（天河店）",
+          "门店名": "天河3号店-初蘅天河"
+        },
+        {
+          "acctId": 272513364,
+          "record_id": "reczz28QIbNSGi1n",
+          "store_id": 3,
+          "wmPoiId": 31891737,
+          "发货门店": [
+            "天河店"
+          ],
+          "品类": "鲜花蛋糕（xianhuadangao）",
+          "地址": "广州市天河区六运五街27号102室",
+          "备注": "账号 mt349202tb；营业中（用户确认开店）；7/31后断更待恢复采集",
+          "数据最后日期": "2026-07-31",
+          "最后摸查时间": "2026-10-22T11:00:00.000+08:00",
+          "渠道": [
+            "美团"
+          ],
+          "状态": [
+            "营业中"
+          ],
+          "登录态": [
+            "已登录"
+          ],
+          "端口": 9202,
+          "线上店铺名": "花千束（天河店.轻奢花礼）",
+          "门店名": "天河店2号-体育东"
+        }
+      ],
+      "firstRow": {
+        "acctId": 280637477,
+        "record_id": "reczz28QIbNSIfss",
+        "store_id": 2,
+        "wmPoiId": 32768686,
+        "发货门店": [
+          "天河店"
+        ],
+        "品类": "鲜花蛋糕（xianhuadangao）",
+        "地址": "广州市天河区六运五街27号102室",
+        "备注": "账号 mt979453b；2026-10-22 实测：首页显示营业中、IM 在线；订单数据截至 20261021",
+        "数据最后日期": "2026-10-21",
+        "最后摸查时间": "2026-10-22T11:00:00.000+08:00",
+        "渠道": [
+          "美团"
+        ],
+        "状态": [
+          "营业中"
+        ],
+        "登录态": [
+          "已登录"
+        ],
+        "端口": 9201,
+        "线上店铺名": "初蘅（天河店）",
+        "门店名": "天河3号店-初蘅天河"
+      }
+    },
+    {
+      "id": "tblpoObs2h1Rm1MT",
+      "name": "工程门",
+      "rows": 7,
+      "fields": [
+        {
+          "name": "事故背景",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "文档",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已建立",
+            "待接入"
+          ]
+        },
+        {
+          "name": "门名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "插件",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "约束",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QMgxKE5z6",
+          "事故背景": "残留脚本占store2 CDP导致天河初蘅被控固定页面",
+          "插件": "dsh-plugin-cleanup-gate",
+          "文档": "MTM-工作收尾结构门",
+          "状态": [
+            "已建立"
+          ],
+          "约束": "收尾必杀残留+释放CDP+恢复页面，漏收尾→GATE_CLEANUP_INCOMPLETE",
+          "门名": "工作收尾门"
+        },
+        {
+          "record_id": "reczz28QMgxKD40x",
+          "事故背景": "越秀执行+泛化A簇4店",
+          "插件": "dsh-plugin-flight-gate",
+          "文档": "MTM-飞行手册规则手册",
+          "状态": [
+            "已建立"
+          ],
+          "约束": "register缺objective/plan/verify→GATE_MISSING_FIELD",
+          "门名": "飞行轮次门"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QMgxKE5z6",
+        "事故背景": "残留脚本占store2 CDP导致天河初蘅被控固定页面",
+        "插件": "dsh-plugin-cleanup-gate",
+        "文档": "MTM-工作收尾结构门",
+        "状态": [
+          "已建立"
+        ],
+        "约束": "收尾必杀残留+释放CDP+恢复页面，漏收尾→GATE_CLEANUP_INCOMPLETE",
+        "门名": "工作收尾门"
+      }
+    },
+    {
+      "id": "tblzo1UvfK8UDpsg",
+      "name": "商品编辑字段登记",
+      "rows": 64,
+      "fields": [
+        {
+          "name": "DOM 选择器",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "走查状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已实测",
+            "不可判",
+            "未走查"
+          ]
+        },
+        {
+          "name": "字段名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "模块",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "读取方式",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "API 字段名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "Tab",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "基础详情",
+            "售卖信息",
+            "售卖规则",
+            "售后保障"
+          ]
+        },
+        {
+          "name": "输入方式",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "input",
+            "select",
+            "radio",
+            "checkbox",
+            "switch",
+            "upload",
+            "textarea",
+            "table",
+            "readonly",
+            "group"
+          ]
+        },
+        {
+          "name": "登记键",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "validatorKey",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "当前值示例",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "字段类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "文本",
+            "数字",
+            "多行文本",
+            "单选",
+            "多选",
+            "开关",
+            "图片",
+            "视频",
+            "表格",
+            "只读",
+            "分组"
+          ]
+        },
+        {
+          "name": "是否必填",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "是",
+            "否"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "API 字段名": "name",
+          "DOM 选择器": "#name input.roo-input",
+          "Tab": [
+            "基础详情"
+          ],
+          "record_id": "reczz28QRjDYmLHr",
+          "validatorKey": null,
+          "备注": "上限 45 字，建议 8–45 汉字，禁特殊字符与表情",
+          "字段名": "商品名称",
+          "字段类型": [
+            "文本"
+          ],
+          "当前值示例": "38/45",
+          "是否必填": [
+            "是"
+          ],
+          "模块": "基础详情",
+          "登记键": "基础详情/基础详情/商品名称",
+          "读取方式": "input.value",
+          "走查状态": [
+            "已实测"
+          ],
+          "输入方式": [
+            "input"
+          ]
+        },
+        {
+          "API 字段名": "category",
+          "DOM 选择器": "#category input.roo-input",
+          "Tab": [
+            "基础详情"
+          ],
+          "record_id": "reczz28QRjDYle6m",
+          "validatorKey": null,
+          "备注": "categoryId 200001483",
+          "字段名": "商品类目",
+          "字段类型": [
+            "单选"
+          ],
+          "当前值示例": "花卉园艺 > 礼品花 > 礼品鲜花",
+          "是否必填": [
+            "是"
+          ],
+          "模块": "基础详情",
+          "登记键": "基础详情/基础详情/商品类目",
+          "读取方式": "input.value（级联选择，需展开弹层改）",
+          "走查状态": [
+            "已实测"
+          ],
+          "输入方式": [
+            "input"
+          ]
+        }
+      ],
+      "firstRow": {
+        "API 字段名": "name",
+        "DOM 选择器": "#name input.roo-input",
+        "Tab": [
+          "基础详情"
+        ],
+        "record_id": "reczz28QRjDYmLHr",
+        "validatorKey": null,
+        "备注": "上限 45 字，建议 8–45 汉字，禁特殊字符与表情",
+        "字段名": "商品名称",
+        "字段类型": [
+          "文本"
+        ],
+        "当前值示例": "38/45",
+        "是否必填": [
+          "是"
+        ],
+        "模块": "基础详情",
+        "登记键": "基础详情/基础详情/商品名称",
+        "读取方式": "input.value",
+        "走查状态": [
+          "已实测"
+        ],
+        "输入方式": [
+          "input"
+        ]
+      }
+    },
+    {
+      "id": "tblEXBt2BQPxTyCP",
+      "name": "商品编辑页视觉档案",
+      "rows": 31,
+      "fields": [
+        {
+          "name": "视觉特征",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "截图文件",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "选择器",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "名称",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "控件形态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "输入框",
+            "单选组",
+            "开关",
+            "表格",
+            "上传区",
+            "按钮",
+            "下拉",
+            "多行文本",
+            "只读文本"
+          ]
+        },
+        {
+          "name": "层级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "页面",
+            "模块",
+            "字段",
+            "开关",
+            "按钮"
+          ]
+        },
+        {
+          "name": "Tab",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "基础详情",
+            "售卖信息",
+            "售卖规则",
+            "售后保障",
+            "页面级"
+          ]
+        },
+        {
+          "name": "当前状态",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "截图",
+          "type": "attachment",
+          "multiple": false
+        },
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "Tab": [
+            "页面级"
+          ],
+          "record_id": "reczz28QSHC6ja4a",
+          "名称": "顶部 Tab 锚点栏",
+          "备注": "点击=页内锚点滚动，非面板切换；hash: #basicDetail/#sellInfo/#sellRule/#afterSale",
+          "层级": [
+            "页面"
+          ],
+          "当前状态": "基础详情 选中",
+          "截图": [
+            {
+              "file_token": "OfKvb1fknoGxC1xXzVJcQY8znqe",
+              "name": "T-顶部Tab栏.png",
+              "size": 8495
+            },
+            {
+              "file_token": "YeChb5mk3oxsyIxd6doc3UOcnhn",
+              "name": "T-顶部Tab栏.png",
+              "size": 8495
+            }
+          ],
+          "截图文件": "T-顶部Tab栏.png",
+          "控件形态": [
+            "按钮"
+          ],
+          "编号": "P-01",
+          "视觉特征": "横向 4 项，选中项下方黄色下划线；滚动时吸顶",
+          "选择器": "[class*=tab-text]（4 个，文字匹配）"
+        },
+        {
+          "Tab": [
+            "页面级"
+          ],
+          "record_id": "reczz28QSHC6mCeq",
+          "名称": "底部固定操作栏",
+          "备注": "保存商品 x≈1330 主操作；取消 x≈1256",
+          "层级": [
+            "页面"
+          ],
+          "当前状态": "—",
+          "截图": [
+            {
+              "file_token": "Bgl7b9Ol1oaBINxhHe8cN9o7nKg",
+              "name": "T-底部操作栏.png",
+              "size": 13159
+            },
+            {
+              "file_token": "KgmBbpVW3oGlA6x6qdic6AXHn9b",
+              "name": "T-底部操作栏.png",
+              "size": 13159
+            }
+          ],
+          "截图文件": "T-底部操作栏.png",
+          "控件形态": [
+            "按钮"
+          ],
+          "编号": "P-02",
+          "视觉特征": "左起「顾客端规格预览」白底描边 → 右「取消」白底 → 最右「保存商品」黑底主色",
+          "选择器": "按文字：保存商品 / 取消 / 顾客端规格预览"
+        }
+      ],
+      "firstRow": {
+        "Tab": [
+          "页面级"
+        ],
+        "record_id": "reczz28QSHC6ja4a",
+        "名称": "顶部 Tab 锚点栏",
+        "备注": "点击=页内锚点滚动，非面板切换；hash: #basicDetail/#sellInfo/#sellRule/#afterSale",
+        "层级": [
+          "页面"
+        ],
+        "当前状态": "基础详情 选中",
+        "截图": [
+          {
+            "file_token": "OfKvb1fknoGxC1xXzVJcQY8znqe",
+            "name": "T-顶部Tab栏.png",
+            "size": 8495
+          },
+          {
+            "file_token": "YeChb5mk3oxsyIxd6doc3UOcnhn",
+            "name": "T-顶部Tab栏.png",
+            "size": 8495
+          }
+        ],
+        "截图文件": "T-顶部Tab栏.png",
+        "控件形态": [
+          "按钮"
+        ],
+        "编号": "P-01",
+        "视觉特征": "横向 4 项，选中项下方黄色下划线；滚动时吸顶",
+        "选择器": "[class*=tab-text]（4 个，文字匹配）"
+      }
+    },
+    {
+      "id": "tblUJCkmbMnP1LcV",
+      "name": "商品编辑页操作流程",
+      "rows": 22,
+      "fields": [
+        {
+          "name": "截图文件",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "定位方式",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "动作",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "风险提示",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "步骤号",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "预期结果",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "流程_步骤",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "流程",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "改价",
+            "改开关",
+            "上架下架",
+            "保存取消",
+            "Tab跳转"
+          ]
+        },
+        {
+          "name": "目标对象",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QSHN0he4P",
+          "动作": "打开商品编辑页",
+          "定位方式": "URL: /reuse/sc/product/page/detail-v2/editNew?spuId=&wmPoiId=&from=single&mode=edit",
+          "截图文件": "00-全页总览.png",
+          "步骤号": 1,
+          "流程": [
+            "改价"
+          ],
+          "流程_步骤": "改价-01",
+          "目标对象": "editNew 页",
+          "预期结果": "页面加载，顶部 4 Tab 可见",
+          "风险提示": "确认 spuId 与 wmPoiId 属同一门店"
+        },
+        {
+          "record_id": "reczz28QSHN0jTi5",
+          "动作": "点 Tab「售卖信息」",
+          "定位方式": "文字匹配 [class*=tab-text]",
+          "截图文件": "T-顶部Tab栏.png",
+          "步骤号": 2,
+          "流程": [
+            "改价"
+          ],
+          "流程_步骤": "改价-02",
+          "目标对象": "Tab",
+          "预期结果": "hash=#sellInfo，scrollTop≈1706",
+          "风险提示": "锚点滚动，不丢编辑"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QSHN0he4P",
+        "动作": "打开商品编辑页",
+        "定位方式": "URL: /reuse/sc/product/page/detail-v2/editNew?spuId=&wmPoiId=&from=single&mode=edit",
+        "截图文件": "00-全页总览.png",
+        "步骤号": 1,
+        "流程": [
+          "改价"
+        ],
+        "流程_步骤": "改价-01",
+        "目标对象": "editNew 页",
+        "预期结果": "页面加载，顶部 4 Tab 可见",
+        "风险提示": "确认 spuId 与 wmPoiId 属同一门店"
+      }
+    },
+    {
+      "id": "tblykp2gQPaQsG0E",
+      "name": "采集器注册表",
+      "rows": 13,
+      "fields": [
+        {
+          "name": "sha16",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "翻页等级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "T1",
+            "T2",
+            "T3",
+            "T4",
+            "—"
+          ]
+        },
+        {
+          "name": "目标页",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "版本",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "采集器",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "参数",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "校验",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "工作流名称",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "工作流标识",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "达标",
+            "待改",
+            "退役候选",
+            "待建",
+            "非采集器"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QdSEiOzL6",
+          "sha16": null,
+          "参数": "{}",
+          "备注": null,
+          "工作流名称": "t",
+          "工作流标识": "test",
+          "校验": "{}",
+          "版本": "COLLECTOR-SPEC-v1",
+          "状态": [
+            "达标"
+          ],
+          "目标页": "p",
+          "翻页等级": [
+            "T1"
+          ],
+          "采集器": "x"
+        },
+        {
+          "record_id": "reczz28QdSVV3KJb",
+          "sha16": "c885a240ef487097",
+          "参数": "{\"pageSize\": 50, \"timeRange\": [\"近7日\", \"近30日\"], \"requiredColumns\": [\"曝光人数\", \"点击人数\", \"加购人数\", \"下单人数\"]}",
+          "备注": "486/486 全量，销量合计与数据总览逐位相同",
+          "工作流名称": "商品漏斗（曝光/点击/加购/下单）",
+          "工作流标识": "product-funnel",
+          "校验": "{\"countVsTotal\": true, \"salesSumAlign\": true, \"missingPageRate\": 0.02}",
+          "版本": "COLLECTOR-SPEC-v1",
+          "状态": [
+            "达标"
+          ],
+          "目标页": "productAnalysis",
+          "翻页等级": [
+            "T2"
+          ],
+          "采集器": "product-funnel-collect.js"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QdSEiOzL6",
+        "sha16": null,
+        "参数": "{}",
+        "备注": null,
+        "工作流名称": "t",
+        "工作流标识": "test",
+        "校验": "{}",
+        "版本": "COLLECTOR-SPEC-v1",
+        "状态": [
+          "达标"
+        ],
+        "目标页": "p",
+        "翻页等级": [
+          "T1"
+        ],
+        "采集器": "x"
+      }
+    },
+    {
+      "id": "tblDjnNrBmEe6PHm",
+      "name": "采集策略表",
+      "rows": 3,
+      "fields": [
+        {
+          "name": "阈值",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "校验式",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "生效状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "生效",
+            "待验证",
+            "停用"
+          ]
+        },
+        {
+          "name": "工作流",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "口径",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "版本",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "策略标识",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QdmHk9GBE",
+          "口径": "商品级点击率=点击人数÷曝光人数（商品级无进店率列）",
+          "备注": "严格口径，仅1个",
+          "工作流": "product-funnel",
+          "校验式": "count=total_reported 且 销量合计对齐",
+          "版本": "COLLECTOR-SPEC-v1",
+          "生效状态": [
+            "生效"
+          ],
+          "策略标识": "INEFF-EXPO-STRICT",
+          "阈值": "曝光>100 且 月售>0 且 点击率<1%"
+        },
+        {
+          "record_id": "reczz28QdmHkAm6q",
+          "口径": "同上",
+          "备注": "低效有动销19个",
+          "工作流": "product-funnel",
+          "校验式": "同上",
+          "版本": "COLLECTOR-SPEC-v1",
+          "生效状态": [
+            "生效"
+          ],
+          "策略标识": "INEFF-EXPO-LOOSE",
+          "阈值": "曝光>100 且 月售>0 且 点击率<3%"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QdmHk9GBE",
+        "口径": "商品级点击率=点击人数÷曝光人数（商品级无进店率列）",
+        "备注": "严格口径，仅1个",
+        "工作流": "product-funnel",
+        "校验式": "count=total_reported 且 销量合计对齐",
+        "版本": "COLLECTOR-SPEC-v1",
+        "生效状态": [
+          "生效"
+        ],
+        "策略标识": "INEFF-EXPO-STRICT",
+        "阈值": "曝光>100 且 月售>0 且 点击率<1%"
+      }
+    },
+    {
+      "id": "tblTtvE4KXepfKy2",
+      "name": "采集执行记录",
+      "rows": 1,
+      "fields": [
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "条数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "runId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "退出码",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "工作流",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "开始时间",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "结束时间",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "覆盖率",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "校验结果",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "门店",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "采集器",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QddNyPGAD",
+          "runId": "RUN-20261022T233046Z",
+          "备注": "T2全量486/486（近30日 2026-09-23~10-22）",
+          "工作流": "product-funnel",
+          "开始时间": "2026-10-22T23:27:00Z",
+          "条数": 486,
+          "校验结果": "①条数486=total_reported486 ✅ ②销量合计9206 ✅ ③缺页率0%≤2% ✅",
+          "结束时间": "2026-10-23T00:00:00Z",
+          "覆盖率": 100,
+          "退出码": 0,
+          "采集器": "product-funnel-collect.js",
+          "门店": "s2天河"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QddNyPGAD",
+        "runId": "RUN-20261022T233046Z",
+        "备注": "T2全量486/486（近30日 2026-09-23~10-22）",
+        "工作流": "product-funnel",
+        "开始时间": "2026-10-22T23:27:00Z",
+        "条数": 486,
+        "校验结果": "①条数486=total_reported486 ✅ ②销量合计9206 ✅ ③缺页率0%≤2% ✅",
+        "结束时间": "2026-10-23T00:00:00Z",
+        "覆盖率": 100,
+        "退出码": 0,
+        "采集器": "product-funnel-collect.js",
+        "门店": "s2天河"
+      }
+    },
+    {
+      "id": "tbl50phqwemRrAXd",
+      "name": "工作流聚合",
+      "rows": 22,
+      "fields": [
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "工作流标识",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "表id",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "阈值",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "数据源",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "page",
+            "order_sales"
+          ]
+        },
+        {
+          "name": "动作",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "采集器",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "门",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "窗口",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "工作流名称",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已落地",
+            "规划中"
+          ]
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QflXTCWye",
+          "动作": "decline",
+          "备注": "A：全店商品，同周期环比（30日 vs 前30日）",
+          "工作流名称": "页面环比下滑",
+          "工作流标识": "page-ring-decline",
+          "数据源": [
+            "page"
+          ],
+          "状态": [
+            "已落地"
+          ],
+          "窗口": "7,15,30",
+          "表id": "tblVl4IEd6T0fjmG",
+          "采集器": "product-funnel-collect.js",
+          "门": "none",
+          "阈值": "{\"light\": 25, \"deep\": 50, \"crash\": 70}"
+        },
+        {
+          "record_id": "reczz28QflXTBHHL",
+          "动作": "decline",
+          "备注": "B：先筛日均>2 稳定动销，四周期环比20%",
+          "工作流名称": "本地动销下滑",
+          "工作流标识": "local-sales-decline",
+          "数据源": [
+            "order_sales"
+          ],
+          "状态": [
+            "规划中"
+          ],
+          "窗口": "2,7,15,30",
+          "表id": "tblVl4IEd6T0fjmG",
+          "采集器": "order_sales",
+          "门": "daily-sales-gt2",
+          "阈值": "{\"light\": 20, \"deep\": 50, \"crash\": 70}"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QflXTCWye",
+        "动作": "decline",
+        "备注": "A：全店商品，同周期环比（30日 vs 前30日）",
+        "工作流名称": "页面环比下滑",
+        "工作流标识": "page-ring-decline",
+        "数据源": [
+          "page"
+        ],
+        "状态": [
+          "已落地"
+        ],
+        "窗口": "7,15,30",
+        "表id": "tblVl4IEd6T0fjmG",
+        "采集器": "product-funnel-collect.js",
+        "门": "none",
+        "阈值": "{\"light\": 25, \"deep\": 50, \"crash\": 70}"
+      }
+    },
+    {
+      "id": "tblcufTuMvSxkz5y",
+      "name": "取数锚点表",
+      "rows": 7,
+      "fields": [
+        {
+          "name": "状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "已锚定",
+            "待锚定"
+          ]
+        },
+        {
+          "name": "数值名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "来源原语/工作流",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "飞书子页面链接",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "数值口径",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "来源页面",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "来源按钮/操作",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "验证方法",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28Qdyj0wNSe",
+          "数值口径": "商品级曝光次数（近N日累计）",
+          "数值名": "曝光人数",
+          "来源原语/工作流": "product-funnel-collect.js（T2 跳页+首行变化+三重校验）",
+          "来源按钮/操作": "右上「指标配置」→ 勾选「曝光人数」（默认列不含，必须勾）",
+          "来源页面": "商品分析 → 全部商品分析 → 商品明细",
+          "状态": [
+            "已锚定"
+          ],
+          "飞书子页面链接": "https://my.feishu.cn/docx/I3eAdi1FJoxWNIxo6UKcpjwFnMb",
+          "验证方法": "采集器读表头断言「曝光人数」列索引≥0；条数=total_reported"
+        },
+        {
+          "record_id": "reczz28Qdyj0uJdn",
+          "数值口径": "商品级点击人数（近N日累计）",
+          "数值名": "点击人数",
+          "来源原语/工作流": "product-funnel-collect.js",
+          "来源按钮/操作": "右上「指标配置」→ 勾选「点击人数」（默认列不含，必须勾）",
+          "来源页面": "商品分析 → 全部商品分析 → 商品明细",
+          "状态": [
+            "已锚定"
+          ],
+          "飞书子页面链接": "https://my.feishu.cn/docx/I3eAdi1FJoxWNIxo6UKcpjwFnMb",
+          "验证方法": "表头断言「点击人数」列存在；点击率=点击/曝光 可反算"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28Qdyj0wNSe",
+        "数值口径": "商品级曝光次数（近N日累计）",
+        "数值名": "曝光人数",
+        "来源原语/工作流": "product-funnel-collect.js（T2 跳页+首行变化+三重校验）",
+        "来源按钮/操作": "右上「指标配置」→ 勾选「曝光人数」（默认列不含，必须勾）",
+        "来源页面": "商品分析 → 全部商品分析 → 商品明细",
+        "状态": [
+          "已锚定"
+        ],
+        "飞书子页面链接": "https://my.feishu.cn/docx/I3eAdi1FJoxWNIxo6UKcpjwFnMb",
+        "验证方法": "采集器读表头断言「曝光人数」列索引≥0；条数=total_reported"
+      }
+    },
+    {
+      "id": "tblAcyUnsKSJGfOd",
+      "name": "低效曝光明细",
+      "rows": 101,
+      "fields": [
+        {
+          "name": "建议",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "点击人数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "主表图片",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "档位",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "严格低效(<1%)",
+            "低效有动销(<3%)",
+            "有曝光零成交"
+          ]
+        },
+        {
+          "name": "主表价格",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "runId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "pcode",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "创建时间",
+          "type": "created_at",
+          "multiple": false
+        },
+        {
+          "name": "门店名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "最后更新时间",
+          "type": "updated_at",
+          "multiple": false
+        },
+        {
+          "name": "点击率",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "销量",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "日期",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主表件数",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "曝光人数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "主表商品名",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "商品名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "统计区间",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "spuId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "唯一键",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "pcode": "MH4Z708",
+          "record_id": "reczz28Qe5DFC0gG",
+          "runId": "RUN-20261023T072800Z",
+          "spuId": "26461334952",
+          "主表件数": "",
+          "主表价格": "195.00",
+          "主表商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+          "主表图片": "http://p1.meituan.net/sgopen/8736dcc0b4dcf7a4411b4cbd845024fa2057386.png@800h_800w_1e",
+          "创建时间": "2026-10-23T07:57:07.000+08:00",
+          "唯一键": "2026-10-23_s2_MH4Z708",
+          "商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+          "建议": "有曝光零成交→主图/标题/价格严重问题",
+          "日期": "2026-10-23",
+          "曝光人数": 145,
+          "最后更新时间": "2026-10-23T16:52:52.000+08:00",
+          "档位": [
+            "有曝光零成交"
+          ],
+          "点击人数": 0,
+          "点击率": 0,
+          "统计区间": "近30日",
+          "销量": 0,
+          "门店ID": "32768686",
+          "门店名": "初蘅（天河店）"
+        },
+        {
+          "pcode": "MT4ZBYJ01",
+          "record_id": "reczz28Qe5DFDAe8",
+          "runId": "RUN-20261023T072800Z",
+          "spuId": "26462282469",
+          "主表件数": "",
+          "主表价格": "167.50",
+          "主表商品名": "-向日葵混搭香槟玫瑰花束送男生毕业礼物鲜花送同学送老师花店送花上门小学毕业花束",
+          "主表图片": "http://p0.meituan.net/sgopen/3fe1052bb27a90f6b70cf4e360b1db43649687.jpg@800h_800w_1e",
+          "创建时间": "2026-10-23T07:57:07.000+08:00",
+          "唯一键": "2026-10-23_s2_MT4ZBYJ01",
+          "商品名": "向日葵混搭香槟玫瑰花束送男生毕业礼物鲜花送同学送老师花店送花上门",
+          "建议": "有曝光零成交→主图/标题/价格严重问题",
+          "日期": "2026-10-23",
+          "曝光人数": 114,
+          "最后更新时间": "2026-10-23T16:52:53.000+08:00",
+          "档位": [
+            "有曝光零成交"
+          ],
+          "点击人数": 0,
+          "点击率": 0,
+          "统计区间": "近30日",
+          "销量": 0,
+          "门店ID": "32768686",
+          "门店名": "初蘅（天河店）"
+        }
+      ],
+      "firstRow": {
+        "pcode": "MH4Z708",
+        "record_id": "reczz28Qe5DFC0gG",
+        "runId": "RUN-20261023T072800Z",
+        "spuId": "26461334952",
+        "主表件数": "",
+        "主表价格": "195.00",
+        "主表商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+        "主表图片": "http://p1.meituan.net/sgopen/8736dcc0b4dcf7a4411b4cbd845024fa2057386.png@800h_800w_1e",
+        "创建时间": "2026-10-23T07:57:07.000+08:00",
+        "唯一键": "2026-10-23_s2_MH4Z708",
+        "商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+        "建议": "有曝光零成交→主图/标题/价格严重问题",
+        "日期": "2026-10-23",
+        "曝光人数": 145,
+        "最后更新时间": "2026-10-23T16:52:52.000+08:00",
+        "档位": [
+          "有曝光零成交"
+        ],
+        "点击人数": 0,
+        "点击率": 0,
+        "统计区间": "近30日",
+        "销量": 0,
+        "门店ID": "32768686",
+        "门店名": "初蘅（天河店）"
+      }
+    },
+    {
+      "id": "tblveQW9tr4sLKCJ",
+      "name": "低效曝光汇总",
+      "rows": 1,
+      "fields": [
+        {
+          "name": "零成交数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "低效有动销数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "runId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "总低效数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "零成交变化",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "告警等级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "正常",
+            "关注",
+            "警告",
+            "严重"
+          ]
+        },
+        {
+          "name": "日期",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "昨日零成交数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "严格低效数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "采集覆盖率",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店名",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QdzkNUIYx",
+          "runId": "RUN-20261023T072800Z",
+          "严格低效数": 1,
+          "低效有动销数": 17,
+          "告警等级": [
+            "警告"
+          ],
+          "备注": "排除6个单拍不送/贺卡/赠品/配花配叶配件后：零成交5+低效有动销17=22个唯一商品",
+          "总低效数": 22,
+          "日期": "2026-10-23",
+          "昨日零成交数": 0,
+          "采集覆盖率": 100,
+          "门店ID": "32768686",
+          "门店名": "初蘅（天河店）",
+          "零成交变化": 5,
+          "零成交数": 5
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QdzkNUIYx",
+        "runId": "RUN-20261023T072800Z",
+        "严格低效数": 1,
+        "低效有动销数": 17,
+        "告警等级": [
+          "警告"
+        ],
+        "备注": "排除6个单拍不送/贺卡/赠品/配花配叶配件后：零成交5+低效有动销17=22个唯一商品",
+        "总低效数": 22,
+        "日期": "2026-10-23",
+        "昨日零成交数": 0,
+        "采集覆盖率": 100,
+        "门店ID": "32768686",
+        "门店名": "初蘅（天河店）",
+        "零成交变化": 5,
+        "零成交数": 5
+      }
+    },
+    {
+      "id": "tblVl4IEd6T0fjmG",
+      "name": "成交下滑明细",
+      "rows": 129,
+      "fields": [
+        {
+          "name": "档位",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "崩降≥70%",
+            "深降≥50%",
+            "轻降≥25%",
+            "无下滑",
+            "上涨",
+            "不可判"
+          ]
+        },
+        {
+          "name": "门店名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主表商品名",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "日期",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "唯一键",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "对比销量",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "主表图片",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "点击率",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "runId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主表价格",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "曝光人数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "商品名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "对比点击",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "下滑率",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "主表件数",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "对比曝光",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "周期天数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "当前销量",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "pcode",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "ring原文",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "点击人数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "ring语义",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "spuId",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "pcode": "MH4SDJ04",
+          "record_id": "reczz28QfOuon9qz",
+          "ring原文": "7,341 较前30日22.04% 商圈同行-",
+          "ring语义": "相对百分比",
+          "runId": "RUN-20261023T082000Z",
+          "spuId": "26460387804",
+          "下滑率": null,
+          "主表件数": "125.64",
+          "主表价格": "8.00",
+          "主表商品名": "天生靓丽-粉玫瑰白玫瑰花混搭玩偶KT猫花束生日礼物鲜花送女友闺蜜花店送花上门",
+          "主表图片": "http://p0.meituan.net/sgopen/2f9576d2e30ad703928cd1d408cce2e1868230.png@800h_800w_1e",
+          "周期天数": 30,
+          "唯一键": "20261023_32768686_MH4SDJ04_30",
+          "商品名": "天生靓丽-33朵粉玫瑰白玫瑰花混搭玩偶kt猫花束生日鲜花礼物送女友花店送花上门",
+          "备注": "剔除配件后干净清单",
+          "对比曝光": null,
+          "对比点击": null,
+          "对比销量": null,
+          "当前销量": 7341,
+          "日期": "2026-10-23",
+          "曝光人数": 28696,
+          "档位": [
+            "无下滑"
+          ],
+          "点击人数": 2920,
+          "点击率": 10.176,
+          "门店ID": "32768686",
+          "门店名": "初蘅（天河店）"
+        },
+        {
+          "pcode": "GZ4Z822",
+          "record_id": "reczz28QfOuomT1t",
+          "ring原文": "223 较前30日3.72% 商圈同行-",
+          "ring语义": "相对百分比",
+          "runId": "RUN-20261023T082000Z",
+          "spuId": null,
+          "下滑率": null,
+          "主表件数": "",
+          "主表价格": "",
+          "主表商品名": null,
+          "主表图片": null,
+          "周期天数": 30,
+          "唯一键": "20261023_32768686_GZ4Z822_30",
+          "商品名": "【Fairy仙女的花】粉玫瑰蝴蝶兰抱抱桶鲜花送女友朋友长辈生日鲜花店配送上门\n店",
+          "备注": "剔除配件后干净清单",
+          "对比曝光": null,
+          "对比点击": null,
+          "对比销量": null,
+          "当前销量": 223,
+          "日期": "2026-10-23",
+          "曝光人数": 26184,
+          "档位": [
+            "无下滑"
+          ],
+          "点击人数": 2607,
+          "点击率": 9.956,
+          "门店ID": "32768686",
+          "门店名": "初蘅（天河店）"
+        }
+      ],
+      "firstRow": {
+        "pcode": "MH4SDJ04",
+        "record_id": "reczz28QfOuon9qz",
+        "ring原文": "7,341 较前30日22.04% 商圈同行-",
+        "ring语义": "相对百分比",
+        "runId": "RUN-20261023T082000Z",
+        "spuId": "26460387804",
+        "下滑率": null,
+        "主表件数": "125.64",
+        "主表价格": "8.00",
+        "主表商品名": "天生靓丽-粉玫瑰白玫瑰花混搭玩偶KT猫花束生日礼物鲜花送女友闺蜜花店送花上门",
+        "主表图片": "http://p0.meituan.net/sgopen/2f9576d2e30ad703928cd1d408cce2e1868230.png@800h_800w_1e",
+        "周期天数": 30,
+        "唯一键": "20261023_32768686_MH4SDJ04_30",
+        "商品名": "天生靓丽-33朵粉玫瑰白玫瑰花混搭玩偶kt猫花束生日鲜花礼物送女友花店送花上门",
+        "备注": "剔除配件后干净清单",
+        "对比曝光": null,
+        "对比点击": null,
+        "对比销量": null,
+        "当前销量": 7341,
+        "日期": "2026-10-23",
+        "曝光人数": 28696,
+        "档位": [
+          "无下滑"
+        ],
+        "点击人数": 2920,
+        "点击率": 10.176,
+        "门店ID": "32768686",
+        "门店名": "初蘅（天河店）"
+      }
+    },
+    {
+      "id": "tbl0D5Shg4BcNRq3",
+      "name": "成交下滑汇总",
+      "rows": 1,
+      "fields": [
+        {
+          "name": "下滑变化",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "告警等级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "正常",
+            "关注",
+            "警告",
+            "严重"
+          ]
+        },
+        {
+          "name": "门店名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "runId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "崩降数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "深降数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "日期",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "昨日总下滑数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "采集覆盖率",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "轻降数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "备注",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "总下滑数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "周期天数",
+          "type": "number",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28Qf93n1f3Q",
+          "runId": "RUN-20261023T081000Z",
+          "下滑变化": 20,
+          "告警等级": [
+            "警告"
+          ],
+          "周期天数": 30,
+          "备注": "486全量采集，sales ring 47条，下滑20个",
+          "崩降数": 2,
+          "总下滑数": 20,
+          "日期": "2026-10-23",
+          "昨日总下滑数": 0,
+          "深降数": 12,
+          "轻降数": 6,
+          "采集覆盖率": 100,
+          "门店ID": "32768686",
+          "门店名": "初蘅（天河店）"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28Qf93n1f3Q",
+        "runId": "RUN-20261023T081000Z",
+        "下滑变化": 20,
+        "告警等级": [
+          "警告"
+        ],
+        "周期天数": 30,
+        "备注": "486全量采集，sales ring 47条，下滑20个",
+        "崩降数": 2,
+        "总下滑数": 20,
+        "日期": "2026-10-23",
+        "昨日总下滑数": 0,
+        "深降数": 12,
+        "轻降数": 6,
+        "采集覆盖率": 100,
+        "门店ID": "32768686",
+        "门店名": "初蘅（天河店）"
+      }
+    },
+    {
+      "id": "tblTmmYLRcQwvpCF",
+      "name": "高曝光零成交",
+      "rows": 46,
+      "fields": [
+        {
+          "name": "主表件数",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "点击人数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "商品名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主表图片",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "原因",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主表价格",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "主表商品名",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "数据依据",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "曝光人数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "销量",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "建议",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "周期",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "点击率",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "spuId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "pcode",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "pcode": "MH4Z708",
+          "record_id": "reczz28Qfpj0pm0I",
+          "spuId": "26461334952",
+          "主表件数": "",
+          "主表价格": "195.00",
+          "主表商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+          "主表图片": "http://p1.meituan.net/sgopen/8736dcc0b4dcf7a4411b4cbd845024fa2057386.png@800h_800w_1e",
+          "原因": "30天曝光>100但0点击，差「成交」一环",
+          "周期": "30天",
+          "商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+          "建议": "补单",
+          "数据依据": "30天曝光151/点击0/销量0，点击率0%",
+          "曝光人数": 151,
+          "点击人数": 0,
+          "点击率": 0,
+          "销量": 0,
+          "门店ID": "32768686"
+        },
+        {
+          "pcode": "MT4ZBYJ01",
+          "record_id": "reczz28Qfpj0sYpg",
+          "spuId": "26462282469",
+          "主表件数": "",
+          "主表价格": "167.50",
+          "主表商品名": "-向日葵混搭香槟玫瑰花束送男生毕业礼物鲜花送同学送老师花店送花上门小学毕业花束",
+          "主表图片": "http://p0.meituan.net/sgopen/3fe1052bb27a90f6b70cf4e360b1db43649687.jpg@800h_800w_1e",
+          "原因": "30天曝光>100但0点击，差「成交」一环",
+          "周期": "30天",
+          "商品名": "向日葵混搭香槟玫瑰花束送男生毕业礼物鲜花送同学送老师花店送花上门",
+          "建议": "补单",
+          "数据依据": "30天曝光120/点击0/销量0，点击率0%",
+          "曝光人数": 120,
+          "点击人数": 0,
+          "点击率": 0,
+          "销量": 0,
+          "门店ID": "32768686"
+        }
+      ],
+      "firstRow": {
+        "pcode": "MH4Z708",
+        "record_id": "reczz28Qfpj0pm0I",
+        "spuId": "26461334952",
+        "主表件数": "",
+        "主表价格": "195.00",
+        "主表商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+        "主表图片": "http://p1.meituan.net/sgopen/8736dcc0b4dcf7a4411b4cbd845024fa2057386.png@800h_800w_1e",
+        "原因": "30天曝光>100但0点击，差「成交」一环",
+        "周期": "30天",
+        "商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+        "建议": "补单",
+        "数据依据": "30天曝光151/点击0/销量0，点击率0%",
+        "曝光人数": 151,
+        "点击人数": 0,
+        "点击率": 0,
+        "销量": 0,
+        "门店ID": "32768686"
+      }
+    },
+    {
+      "id": "tbl4BBTmft6czkgy",
+      "name": "补单建议",
+      "rows": 49,
+      "fields": [
+        {
+          "name": "建议",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "补单",
+            "观察",
+            "不补"
+          ]
+        },
+        {
+          "name": "spuId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主表商品名",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "主表图片",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "优先级",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "🥇高",
+            "🥈中",
+            "🥉低"
+          ]
+        },
+        {
+          "name": "pcode",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "原因",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "销量",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "数据依据",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "分析逻辑",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "曝光人数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "主表件数",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "点击率",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "商品名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "点击人数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "周期",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主表价格",
+          "type": "lookup",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "pcode": "MH4Z708",
+          "record_id": "reczz28QfplDev0F",
+          "spuId": "26461334952",
+          "主表件数": "",
+          "主表价格": "195.00",
+          "主表商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+          "主表图片": "http://p1.meituan.net/sgopen/8736dcc0b4dcf7a4411b4cbd845024fa2057386.png@800h_800w_1e",
+          "优先级": [
+            "🥇高"
+          ],
+          "分析逻辑": "曝光>100（流量够）+ 点击=0（转化断）→ 补单带动「点→销→权重」",
+          "原因": "30天曝光>100但0点击，差「成交」一环",
+          "周期": "30天",
+          "商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+          "建议": [
+            "补单"
+          ],
+          "数据依据": "30天曝光151/点击0/销量0，点击率0%",
+          "曝光人数": 151,
+          "点击人数": 0,
+          "点击率": 0,
+          "销量": 0,
+          "门店ID": "32768686"
+        },
+        {
+          "pcode": "MT4ZBYJ01",
+          "record_id": "reczz28QfplDcGPM",
+          "spuId": "26462282469",
+          "主表件数": "",
+          "主表价格": "167.50",
+          "主表商品名": "-向日葵混搭香槟玫瑰花束送男生毕业礼物鲜花送同学送老师花店送花上门小学毕业花束",
+          "主表图片": "http://p0.meituan.net/sgopen/3fe1052bb27a90f6b70cf4e360b1db43649687.jpg@800h_800w_1e",
+          "优先级": [
+            "🥇高"
+          ],
+          "分析逻辑": "曝光>100（流量够）+ 点击=0（转化断）→ 补单带动「点→销→权重」",
+          "原因": "30天曝光>100但0点击，差「成交」一环",
+          "周期": "30天",
+          "商品名": "向日葵混搭香槟玫瑰花束送男生毕业礼物鲜花送同学送老师花店送花上门",
+          "建议": [
+            "补单"
+          ],
+          "数据依据": "30天曝光120/点击0/销量0，点击率0%",
+          "曝光人数": 120,
+          "点击人数": 0,
+          "点击率": 0,
+          "销量": 0,
+          "门店ID": "32768686"
+        }
+      ],
+      "firstRow": {
+        "pcode": "MH4Z708",
+        "record_id": "reczz28QfplDev0F",
+        "spuId": "26461334952",
+        "主表件数": "",
+        "主表价格": "195.00",
+        "主表商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+        "主表图片": "http://p1.meituan.net/sgopen/8736dcc0b4dcf7a4411b4cbd845024fa2057386.png@800h_800w_1e",
+        "优先级": [
+          "🥇高"
+        ],
+        "分析逻辑": "曝光>100（流量够）+ 点击=0（转化断）→ 补单带动「点→销→权重」",
+        "原因": "30天曝光>100但0点击，差「成交」一环",
+        "周期": "30天",
+        "商品名": "黄金万两-300支大麦花篮开业花篮开业大吉开业乔迁送礼祝贺朋友鲜花花篮同城送花篮送货上门",
+        "建议": [
+          "补单"
+        ],
+        "数据依据": "30天曝光151/点击0/销量0，点击率0%",
+        "曝光人数": 151,
+        "点击人数": 0,
+        "点击率": 0,
+        "销量": 0,
+        "门店ID": "32768686"
+      }
+    },
+    {
+      "id": "tblvKu3WM8PUyK0r",
+      "name": "两级维度下滑",
+      "rows": 104,
+      "fields": [
+        {
+          "name": "主表图片",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "二级单量7",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "数据依据",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "二级单量30",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "主表价格",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "日均7",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主表件数",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "一级单量30",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "pcode",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "日均30",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "降幅",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "档位",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "崩降≥70%",
+            "深降≥50%",
+            "轻降≥25%"
+          ]
+        },
+        {
+          "name": "spuId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主表商品名",
+          "type": "lookup",
+          "multiple": false
+        },
+        {
+          "name": "商品名",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "pcode": "MH4Z1012",
+          "record_id": "reczz28QkHFYT9a0",
+          "spuId": "26461334942",
+          "一级单量30": 6,
+          "主表件数": "1.00",
+          "主表价格": "8.00",
+          "主表商品名": "甜心kitty-33朵曼塔玫瑰心形kt猫花束生日礼物送女友送闺蜜送朋友生日花束鲜花配送上门",
+          "主表图片": "http://p0.meituan.net/sgopen/203d0d694f6f8e48d879d1cf93e043a2803034.jpg@800h_800w_1e",
+          "二级单量30": 6,
+          "二级单量7": 0,
+          "商品名": "甜心kitty-33朵曼塔玫瑰心形kt猫礼物送女友闺蜜生日鲜花配送上门",
+          "数据依据": "30天单量6(日均0.2) vs 7天单量0(日均0) 降幅100%（单量=下单人数，非qty）",
+          "日均30": 0.2,
+          "日均7": 0,
+          "档位": [
+            "崩降≥70%"
+          ],
+          "门店ID": "32768686",
+          "降幅": 100
+        },
+        {
+          "pcode": "MH4Z335",
+          "record_id": "reczz28QkHFYSJJ4",
+          "spuId": "26460341062",
+          "一级单量30": 8,
+          "主表件数": "",
+          "主表价格": "48.00",
+          "主表商品名": "追忆缅怀-9朵黄白菊花祭奠悼念逝者清明节中元节扫墓鲜花祭祀花束",
+          "主表图片": "http://p0.meituan.net/sgopen/bed940751ce9a93192890f81c37b529b70679.jpg@800h_800w_1e",
+          "二级单量30": 8,
+          "二级单量7": 0,
+          "商品名": "追忆缅怀-9朵黄白菊花祭奠悼念逝者清明节中元节扫墓鲜花祭祀花束",
+          "数据依据": "30天单量8(日均0.27) vs 7天单量0(日均0) 降幅100%（单量=下单人数，非qty）",
+          "日均30": 0.27,
+          "日均7": 0,
+          "档位": [
+            "崩降≥70%"
+          ],
+          "门店ID": "32768686",
+          "降幅": 100
+        }
+      ],
+      "firstRow": {
+        "pcode": "MH4Z1012",
+        "record_id": "reczz28QkHFYT9a0",
+        "spuId": "26461334942",
+        "一级单量30": 6,
+        "主表件数": "1.00",
+        "主表价格": "8.00",
+        "主表商品名": "甜心kitty-33朵曼塔玫瑰心形kt猫花束生日礼物送女友送闺蜜送朋友生日花束鲜花配送上门",
+        "主表图片": "http://p0.meituan.net/sgopen/203d0d694f6f8e48d879d1cf93e043a2803034.jpg@800h_800w_1e",
+        "二级单量30": 6,
+        "二级单量7": 0,
+        "商品名": "甜心kitty-33朵曼塔玫瑰心形kt猫礼物送女友闺蜜生日鲜花配送上门",
+        "数据依据": "30天单量6(日均0.2) vs 7天单量0(日均0) 降幅100%（单量=下单人数，非qty）",
+        "日均30": 0.2,
+        "日均7": 0,
+        "档位": [
+          "崩降≥70%"
+        ],
+        "门店ID": "32768686",
+        "降幅": 100
+      }
+    },
+    {
+      "id": "tbl8OFpH1oINjG8z",
+      "name": "全量商品主表",
+      "rows": 3105,
+      "fields": [
+        {
+          "name": "活动价",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "月售",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "售卖状态",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "朵数",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "单位类型",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "色系",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主分类",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "端口",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "库存",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "支数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "全部场景分类",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "标签",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "花材",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "价格",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "件数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "商品名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "销量状态",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "有销量",
+            "零销量"
+          ]
+        },
+        {
+          "name": "图片",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "spuId",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28Qn8eJBmTm",
+          "spuId": "28237430120",
+          "主分类": "送爱人【心动】",
+          "件数": null,
+          "价格": 472,
+          "全部场景分类": "送爱人【心动】 / 送闺蜜【相伴】",
+          "单位类型": "普通",
+          "售卖状态": 0,
+          "商品名": "【紫黛】紫玫瑰蝴蝶兰混搭花束送女友送闺蜜生日惊喜鲜花速递同城配送花店送花上门",
+          "图片": "http://p0.meituan.net/shangouproductapi/ec119dfe9eaec42e912919168ba9f795254739.jpg@800h_800w_1e",
+          "库存": 100,
+          "支数": null,
+          "月售": 0,
+          "朵数": null,
+          "标签": "10月新品",
+          "活动价": null,
+          "端口": "9201",
+          "色系": "粉色系【柔情】",
+          "花材": "蝴蝶兰【高雅】",
+          "销量状态": [
+            "零销量"
+          ],
+          "门店ID": "32768686"
+        },
+        {
+          "record_id": "reczz28Qn8eJALd8",
+          "spuId": "28237430119",
+          "主分类": "送爱人【心动】",
+          "件数": null,
+          "价格": 480,
+          "全部场景分类": "送爱人【心动】 / 送闺蜜【相伴】",
+          "单位类型": "普通",
+          "售卖状态": 1,
+          "商品名": "【一见倾心】仙子之吻混搭甜美花束送女友送闺蜜生日惊喜鲜花速递同城配送花店送花上门",
+          "图片": "https://img.meituan.net/shangouproductapi/4a17daf279acb48e1c2a617d5d31ffdb119883.jpg@800h_800w_1e",
+          "库存": 100,
+          "支数": null,
+          "月售": 0,
+          "朵数": null,
+          "标签": "10月新品",
+          "活动价": null,
+          "端口": "9201",
+          "色系": "多巴胺【活力】",
+          "花材": "玫瑰【经典】",
+          "销量状态": [
+            "零销量"
+          ],
+          "门店ID": "32768686"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28Qn8eJBmTm",
+        "spuId": "28237430120",
+        "主分类": "送爱人【心动】",
+        "件数": null,
+        "价格": 472,
+        "全部场景分类": "送爱人【心动】 / 送闺蜜【相伴】",
+        "单位类型": "普通",
+        "售卖状态": 0,
+        "商品名": "【紫黛】紫玫瑰蝴蝶兰混搭花束送女友送闺蜜生日惊喜鲜花速递同城配送花店送花上门",
+        "图片": "http://p0.meituan.net/shangouproductapi/ec119dfe9eaec42e912919168ba9f795254739.jpg@800h_800w_1e",
+        "库存": 100,
+        "支数": null,
+        "月售": 0,
+        "朵数": null,
+        "标签": "10月新品",
+        "活动价": null,
+        "端口": "9201",
+        "色系": "粉色系【柔情】",
+        "花材": "蝴蝶兰【高雅】",
+        "销量状态": [
+          "零销量"
+        ],
+        "门店ID": "32768686"
+      }
+    },
+    {
+      "id": "tbl5zCCtZu2zHGsX",
+      "name": "订单日汇总",
+      "rows": 809,
+      "fields": [
+        {
+          "name": "净销售额",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "日期",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "订单数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "件数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "毛销售额",
+          "type": "number",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QuFer2WjL",
+          "件数": 115,
+          "净销售额": 1427.61,
+          "日期": "20261021",
+          "毛销售额": 4892,
+          "订单数": 18,
+          "门店ID": "2"
+        },
+        {
+          "record_id": "reczz28QuFmyYWPt",
+          "件数": 115,
+          "净销售额": 1427.61,
+          "日期": "20261021",
+          "毛销售额": 4892,
+          "订单数": 18,
+          "门店ID": "2"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QuFer2WjL",
+        "件数": 115,
+        "净销售额": 1427.61,
+        "日期": "20261021",
+        "毛销售额": 4892,
+        "订单数": 18,
+        "门店ID": "2"
+      }
+    },
+    {
+      "id": "tblI9Ro4yefcam8G",
+      "name": "商品日销汇总",
+      "rows": 16803,
+      "fields": [
+        {
+          "name": "商品名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "件数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "毛销售额",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "日期",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QuFwZNszK",
+          "件数": 3,
+          "商品名": "【Fairy仙女的花】粉玫瑰蝴蝶兰抱抱桶鲜花送女友朋友长辈生日鲜花店配送上门",
+          "日期": "20261021",
+          "毛销售额": 644,
+          "门店ID": "2"
+        },
+        {
+          "record_id": "reczz28QuFwZOZZn",
+          "件数": 3,
+          "商品名": "【四时有序】粉玫瑰花紫罗兰洋桔梗混搭花束生日鲜花礼物花店送花上门",
+          "日期": "20261021",
+          "毛销售额": 774,
+          "门店ID": "2"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QuFwZNszK",
+        "件数": 3,
+        "商品名": "【Fairy仙女的花】粉玫瑰蝴蝶兰抱抱桶鲜花送女友朋友长辈生日鲜花店配送上门",
+        "日期": "20261021",
+        "毛销售额": 644,
+        "门店ID": "2"
+      }
+    },
+    {
+      "id": "tbl7V4RGcVYrMoty",
+      "name": "商品大类",
+      "rows": 198,
+      "fields": [
+        {
+          "name": "商品数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "采集时间",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "分类名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "排序",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "分类ID",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "父分类",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "层级",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店名",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QuHxM4yXf",
+          "分类ID": 1513092585,
+          "分类名": "未分类",
+          "商品数": 39,
+          "层级": 1,
+          "排序": 1,
+          "父分类": null,
+          "采集时间": null,
+          "门店ID": "32768686",
+          "门店名": "天河"
+        },
+        {
+          "record_id": "reczz28QuHxM87BM",
+          "分类ID": 1513166523,
+          "分类名": "店家推荐【热卖】",
+          "商品数": 72,
+          "层级": 1,
+          "排序": 1,
+          "父分类": null,
+          "采集时间": null,
+          "门店ID": "32768686",
+          "门店名": "天河"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QuHxM4yXf",
+        "分类ID": 1513092585,
+        "分类名": "未分类",
+        "商品数": 39,
+        "层级": 1,
+        "排序": 1,
+        "父分类": null,
+        "采集时间": null,
+        "门店ID": "32768686",
+        "门店名": "天河"
+      }
+    },
+    {
+      "id": "tbldIVx1MXWgpzXb",
+      "name": "商品大类清单",
+      "rows": 198,
+      "fields": [
+        {
+          "name": "采集时间",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "分类名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "门店名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "层级",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "父分类",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "商品数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "分类ID",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "排序",
+          "type": "number",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QtMDiJ7kg",
+          "分类ID": 1513092585,
+          "分类名": "未分类",
+          "商品数": 39,
+          "层级": 1,
+          "排序": 1,
+          "父分类": null,
+          "采集时间": "2026-10-23 14:51:36",
+          "门店ID": "32768686",
+          "门店名": "天河"
+        },
+        {
+          "record_id": "reczz28QtMDiGf5Q",
+          "分类ID": 1513166523,
+          "分类名": "店家推荐【热卖】",
+          "商品数": 72,
+          "层级": 1,
+          "排序": 1,
+          "父分类": null,
+          "采集时间": "2026-10-23 14:51:36",
+          "门店ID": "32768686",
+          "门店名": "天河"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QtMDiJ7kg",
+        "分类ID": 1513092585,
+        "分类名": "未分类",
+        "商品数": 39,
+        "层级": 1,
+        "排序": 1,
+        "父分类": null,
+        "采集时间": "2026-10-23 14:51:36",
+        "门店ID": "32768686",
+        "门店名": "天河"
+      }
+    },
+    {
+      "id": "tblYtKqFNnM3kIMQ",
+      "name": "订单明细-2026Q4",
+      "rows": 2501,
+      "fields": [
+        {
+          "name": "毛销售额",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "净销售额",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "数量",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "商品名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "sku",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "日期",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "订单号",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QuIzhcF9Q",
+          "sku": "MH4Z205",
+          "净销售额": 60,
+          "商品名": "无畏山海-19朵碎冰蓝抱抱桶小熊抱抱桶花束送男友女友闺蜜花店送花上门",
+          "数量": 1,
+          "日期": "20261021",
+          "毛销售额": 320,
+          "订单号": "2902354180385892473",
+          "门店ID": "2"
+        },
+        {
+          "record_id": "reczz28QuIzhb9FB",
+          "sku": "a2728850868165162797",
+          "净销售额": 63,
+          "商品名": "【雾里桃花】一束粉玫瑰混搭苏菲宝贝鲜花束生日鲜花礼物送爱人闺蜜花店送花",
+          "数量": 1,
+          "日期": "20261021",
+          "毛销售额": 138,
+          "订单号": "5402353864029412603",
+          "门店ID": "2"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QuIzhcF9Q",
+        "sku": "MH4Z205",
+        "净销售额": 60,
+        "商品名": "无畏山海-19朵碎冰蓝抱抱桶小熊抱抱桶花束送男友女友闺蜜花店送花上门",
+        "数量": 1,
+        "日期": "20261021",
+        "毛销售额": 320,
+        "订单号": "2902354180385892473",
+        "门店ID": "2"
+      }
+    },
+    {
+      "id": "tblccSXx7ZtovBXW",
+      "name": "未分类建议",
+      "rows": 379,
+      "fields": [
+        {
+          "name": "依据",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "商品名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "门店",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "spuId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "建议分类",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28QuRn1YPiG",
+          "spuId": "24479759615",
+          "依据": "名字关键词匹配",
+          "商品名": "【生意兴隆】（单个）向日葵玫瑰混搭花篮送朋友开业大吉乔迁之喜花店送花上门",
+          "建议分类": "向日葵花【阳光】",
+          "门店": "体育东"
+        },
+        {
+          "record_id": "reczz28QuRn1VlHF",
+          "spuId": "24479759617",
+          "依据": "无匹配",
+          "商品名": "【开业大卖】大麦开业花篮（单个花篮）开业大麦开业大卖/开业大吉/大麦花篮鲜花店送",
+          "建议分类": "待人工",
+          "门店": "体育东"
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28QuRn1YPiG",
+        "spuId": "24479759615",
+        "依据": "名字关键词匹配",
+        "商品名": "【生意兴隆】（单个）向日葵玫瑰混搭花篮送朋友开业大吉乔迁之喜花店送花上门",
+        "建议分类": "向日葵花【阳光】",
+        "门店": "体育东"
+      }
+    },
+    {
+      "id": "tbl6kB6qTfxAZCzR",
+      "name": "商品分类结构",
+      "rows": 144,
+      "fields": [
+        {
+          "name": "顺序",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "二级明细",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "类型",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "运营位",
+            "结构轴",
+            "场景",
+            "人群",
+            "自用",
+            "空间",
+            "配件",
+            "低频",
+            "兜底",
+            "其他"
+          ]
+        },
+        {
+          "name": "二级数",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "分类名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "分类ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "商品数",
+          "type": "number",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "record_id": "reczz28R6dvTkAae",
+          "二级数": 0,
+          "二级明细": null,
+          "分类ID": "1775576632",
+          "分类名": "店长推荐【热卖】",
+          "商品数": 5,
+          "类型": [
+            "运营位"
+          ],
+          "门店": "守白鲜花",
+          "门店ID": "28964828",
+          "顺序": 1
+        },
+        {
+          "record_id": "reczz28R6dvTjO76",
+          "二级数": 0,
+          "二级明细": null,
+          "分类ID": "1775626184",
+          "分类名": "门店热销",
+          "商品数": 0,
+          "类型": [
+            "运营位"
+          ],
+          "门店": "守白鲜花",
+          "门店ID": "28964828",
+          "顺序": 2
+        }
+      ],
+      "firstRow": {
+        "record_id": "reczz28R6dvTkAae",
+        "二级数": 0,
+        "二级明细": null,
+        "分类ID": "1775576632",
+        "分类名": "店长推荐【热卖】",
+        "商品数": 5,
+        "类型": [
+          "运营位"
+        ],
+        "门店": "守白鲜花",
+        "门店ID": "28964828",
+        "顺序": 1
+      }
+    },
+    {
+      "id": "tbl5EMpLHB7sl47v",
+      "name": "商品分类归属",
+      "rows": 0,
+      "fields": [
+        {
+          "name": "月售",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店ID",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "主分类",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "色系",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "朵数",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "花材",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "spuId",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "价格",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "门店",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "全部场景分类",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "商品名",
+          "type": "text",
+          "multiple": false
+        }
+      ],
+      "sample": [],
+      "firstRow": null
+    },
+    {
+      "id": "tblxXyUHv1yaHuWq",
+      "name": "巡检结果-双兜底",
+      "rows": 814,
+      "fields": [
+        {
+          "name": "裁决",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "一致",
+            "不一致",
+            "仅DOM可信",
+            "仅视觉可信",
+            "两通道皆失败",
+            "无数据",
+            "无页面"
+          ]
+        },
+        {
+          "name": "结果编号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "视觉耗时ms",
+          "type": "number",
+          "multiple": false
+        },
+        {
+          "name": "数据源",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "采集时点",
+          "type": "datetime",
+          "multiple": false
+        },
+        {
+          "name": "批次号",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "关联店铺",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "明细",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "分组",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "共识值",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "异常标记",
+          "type": "checkbox",
+          "multiple": false
+        },
+        {
+          "name": "截图路径",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "DOM原值",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "项名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "严重程度",
+          "type": "select",
+          "multiple": false,
+          "options": [
+            "P0",
+            "P1",
+            "P2",
+            "—"
+          ]
+        },
+        {
+          "name": "项别名",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "视觉原值",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "唯一键",
+          "type": "text",
+          "multiple": false
+        },
+        {
+          "name": "日期",
+          "type": "datetime",
+          "multiple": false
+        }
+      ],
+      "sample": [
+        {
+          "DOM原值": "494",
+          "record_id": "reczz28RslsqJs41",
+          "严重程度": [
+            "—"
+          ],
+          "共识值": "494",
+          "关联店铺": "体育东",
+          "分组": "供给",
+          "唯一键": "20261026_3_A01",
+          "异常标记": false,
+          "截图路径": "/Users/coreyleung/dsh-collab/logs/dual-inspect/2026-10-26/体育东/shots/体育东-I10.png",
+          "批次号": "BATCH2-20261026-1058",
+          "数据源": "双兜底巡检",
+          "日期": "2026-10-26T00:00:00.000+08:00",
+          "明细": "{\"归一化\":\"count\",\"domError\":null,\"visionError\":null}",
+          "结果编号": "R2-20261026-3-A01",
+          "裁决": [
+            "一致"
+          ],
+          "视觉原值": "全部494",
+          "视觉耗时ms": 28196,
+          "采集时点": "2026-10-26T10:26:00.000+08:00",
+          "项别名": "A01",
+          "项名": "商品总数"
+        },
+        {
+          "DOM原值": "0",
+          "record_id": "reczz28RslsqKfTN",
+          "严重程度": [
+            "—"
+          ],
+          "共识值": "0",
+          "关联店铺": "体育东",
+          "分组": "供给",
+          "唯一键": "20261026_3_A02",
+          "异常标记": false,
+          "截图路径": "/Users/coreyleung/dsh-collab/logs/dual-inspect/2026-10-26/体育东/shots/体育东-I10b.png",
+          "批次号": "BATCH2-20261026-1058",
+          "数据源": "双兜底巡检",
+          "日期": "2026-10-26T00:00:00.000+08:00",
+          "明细": "{\"归一化\":\"count\",\"domError\":null,\"visionError\":null}",
+          "结果编号": "R2-20261026-3-A02",
+          "裁决": [
+            "一致"
+          ],
+          "视觉原值": "0",
+          "视觉耗时ms": 16074,
+          "采集时点": "2026-10-26T10:27:00.000+08:00",
+          "项别名": "A02",
+          "项名": "商品健康异常数"
+        }
+      ],
+      "firstRow": {
+        "DOM原值": "494",
+        "record_id": "reczz28RslsqJs41",
+        "严重程度": [
+          "—"
+        ],
+        "共识值": "494",
+        "关联店铺": "体育东",
+        "分组": "供给",
+        "唯一键": "20261026_3_A01",
+        "异常标记": false,
+        "截图路径": "/Users/coreyleung/dsh-collab/logs/dual-inspect/2026-10-26/体育东/shots/体育东-I10.png",
+        "批次号": "BATCH2-20261026-1058",
+        "数据源": "双兜底巡检",
+        "日期": "2026-10-26T00:00:00.000+08:00",
+        "明细": "{\"归一化\":\"count\",\"domError\":null,\"visionError\":null}",
+        "结果编号": "R2-20261026-3-A01",
+        "裁决": [
+          "一致"
+        ],
+        "视觉原值": "全部494",
+        "视觉耗时ms": 28196,
+        "采集时点": "2026-10-26T10:26:00.000+08:00",
+        "项别名": "A01",
+        "项名": "商品总数"
+      }
+    }
+  ]
+}

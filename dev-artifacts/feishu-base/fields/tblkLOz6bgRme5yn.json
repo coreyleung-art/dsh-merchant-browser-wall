@@ -1,0 +1,120 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fld6OKWFRZ",
+        "name": "症状码",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldfaDea57",
+        "id": "fldwe0NlhZ",
+        "link_table": "tblZLf3lnT3No3oY",
+        "name": "关联场景",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldiY2SJjP",
+        "name": "症状名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldf6VlNtf",
+        "name": "定义阈值",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldlynjyzG",
+        "name": "数据源",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldqlJboaM",
+        "multiple": false,
+        "name": "经营域",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "商品域"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "履约域"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "流量域"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "服务域"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "经营域"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "售后域"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "供给域"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "竞争域"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "平台域"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "系统域"
+          }
+        ],
+        "type": "select"
+      }
+    ],
+    "total": 6
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

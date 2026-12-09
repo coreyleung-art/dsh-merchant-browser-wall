@@ -1,0 +1,144 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblTtvE4KXepfKy2",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 1,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblTtvE4KXepfKy2-0.ndjson",
+  "record_file_size_bytes": 430,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblTtvE4KXepfKy2-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QddNyPGAD"
+    },
+    "runId": {
+      "field_id": "fld5BO0RSZ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 20
+      },
+      "example": "RUN-20261022T233046Z"
+    },
+    "备注": {
+      "field_id": "fld1co0cWe",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 34
+      },
+      "example": "T2全量486/486（近30日 2026-09-23~10-22）"
+    },
+    "工作流": {
+      "field_id": "fld5muSl6P",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 14
+      },
+      "example": "product-funnel"
+    },
+    "开始时间": {
+      "field_id": "fldd7fiuZ5",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 20
+      },
+      "example": "2026-10-22T23:27:00Z"
+    },
+    "条数": {
+      "field_id": "fld7Ot603M",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 486,
+        "max": 486,
+        "avg": 486
+      },
+      "example": 486
+    },
+    "校验结果": {
+      "field_id": "fldT52ZHsx",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 50
+      },
+      "example": "①条数486=total_reported486 ✅ ②销量合计9206 ✅ ③缺页率0%≤2% ✅"
+    },
+    "结束时间": {
+      "field_id": "fldXXjRMkb",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 20
+      },
+      "example": "2026-10-23T00:00:00Z"
+    },
+    "覆盖率": {
+      "field_id": "fldLK9kLYH",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 100,
+        "max": 100,
+        "avg": 100
+      },
+      "example": 100
+    },
+    "退出码": {
+      "field_id": "fldgunEYRJ",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 0,
+        "avg": 0
+      },
+      "example": 0
+    },
+    "采集器": {
+      "field_id": "fldrcfCSbD",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 25
+      },
+      "example": "product-funnel-collect.js"
+    },
+    "门店": {
+      "field_id": "flds2JrLDw",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 4
+      },
+      "example": "s2天河"
+    }
+  }
+}

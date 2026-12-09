@@ -1,0 +1,123 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblUJCkmbMnP1LcV",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 22,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblUJCkmbMnP1LcV-0.ndjson",
+  "record_file_size_bytes": 7447,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblUJCkmbMnP1LcV-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QSHN0he4P"
+    },
+    "动作": {
+      "field_id": "flddlReVl6",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 14
+      },
+      "example": "回读校验"
+    },
+    "定位方式": {
+      "field_id": "fldIWi6dA8",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 83
+      },
+      "example": "同步骤3"
+    },
+    "截图文件": {
+      "field_id": "fldtdLDJsU",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 25
+      },
+      "example": "—"
+    },
+    "步骤号": {
+      "field_id": "flddueGJXS",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 1,
+        "max": 6,
+        "avg": 2.909090909090909
+      },
+      "example": 1
+    },
+    "流程": {
+      "field_id": "fldm8ZxImQ",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "改价"
+      ]
+    },
+    "流程_步骤": {
+      "field_id": "flde2Gizy3",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "改价-01"
+    },
+    "目标对象": {
+      "field_id": "fldVhrGwS7",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 23
+      },
+      "example": "Tab"
+    },
+    "预期结果": {
+      "field_id": "fldbCEkXED",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 29
+      },
+      "example": "scrollTop=0"
+    },
+    "风险提示": {
+      "field_id": "fldSJdeZ2N",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 29
+      },
+      "example": "—"
+    }
+  }
+}

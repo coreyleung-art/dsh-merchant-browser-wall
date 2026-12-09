@@ -1,0 +1,155 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldA1B8dZ1",
+        "name": "日期",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fldGJC51dL",
+        "name": "有效期",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld60iOqU7",
+        "multiple": false,
+        "name": "置信度",
+        "options": [
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "事实"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "不变量"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "上限"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "推断"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "不可判"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldCGTpVOp",
+        "name": "结论内容",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldFjxE5uO",
+        "name": "结论编号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldyqj3mor",
+        "name": "依赖口径",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldu46Fwp7",
+        "id": "fldtPKUqPm",
+        "link_table": "tblYuurfRI24PGGn",
+        "name": "关联店铺",
+        "type": "link"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fld0CRs3g4",
+        "id": "fld1XQOM7L",
+        "link_table": "tblK7QCRrloe7X98",
+        "name": "关联决策",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fld4b1ObXq",
+        "multiple": false,
+        "name": "是否入策略",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "是"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "否"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldkbdbfLd",
+        "multiple": false,
+        "name": "验证结果",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "已验证"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "未验证"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "部分验证"
+          }
+        ],
+        "type": "select"
+      }
+    ],
+    "total": 10
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

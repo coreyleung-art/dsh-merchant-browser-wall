@@ -1,0 +1,11 @@
+[
+  {"name":"插件名","type":"text"},
+  {"name":"插件ID","type":"text"},
+  {"name":"版本","type":"text"},
+  {"name":"状态","type":"select","multiple":false,"options":[{"name":"启用"},{"name":"停用"},{"name":"实验"}]},
+  {"name":"类型","type":"select","multiple":false,"options":[{"name":"Host"},{"name":"Client"},{"name":"Bundle"},{"name":"技能"},{"name":"MCP"}]},
+  {"name":"能力摘要","type":"text"},
+  {"name":"仓库路径","type":"text"},
+  {"name":"最后验证","type":"datetime"},
+  {"name":"Owner","type":"text"}
+]

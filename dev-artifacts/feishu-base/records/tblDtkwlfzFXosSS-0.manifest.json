@@ -1,0 +1,208 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblDtkwlfzFXosSS",
+  "rev": 142,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 9,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblDtkwlfzFXosSS-0.ndjson",
+  "record_file_size_bytes": 7091,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblDtkwlfzFXosSS-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28Pz3ouzdz7"
+    },
+    "低位毛利": {
+      "field_id": "fldvgNzv1z",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 5
+      },
+      "example": "55.6"
+    },
+    "低位毛利率": {
+      "field_id": "fldE7YFBGi",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 11
+      },
+      "example": "0.50962963"
+    },
+    "出品尺寸要求": {
+      "field_id": "fld5WAbpdB",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "M"
+      ]
+    },
+    "原价": {
+      "field_id": "fldKashfLb",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 3
+      },
+      "example": "472"
+    },
+    "可上架日期": {
+      "field_id": "fldirie3fc",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "min": "2026-10-22T00:00:00.000+08:00",
+        "max": "2026-10-25T00:00:00.000+08:00"
+      },
+      "example": "2026-10-22T00:00:00.000+08:00"
+    },
+    "商品名称": {
+      "field_id": "fld5SDMJMm",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 43
+      },
+      "example": "【紫黛】紫玫瑰蝴蝶兰混搭花束送女友送闺蜜生日惊喜鲜花速递同城配送花店送花上门"
+    },
+    "商品图片": {
+      "field_id": "fldJzKhRyo",
+      "field_type": "attachment",
+      "physical_type": "array<struct<file_token string, size number, name string>>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 2,
+        "avg_length": 1.8888888888888888
+      },
+      "example": [
+        {
+          "file_token": "Kp4lbYp1Bo57B7x1yrGcbjyEnDN",
+          "name": "product_4.png",
+          "size": 670333
+        }
+      ]
+    },
+    "店内码": {
+      "field_id": "fldrcbOBXg",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 14
+      },
+      "example": "a2026101217008"
+    },
+    "店铺": {
+      "field_id": "fld2K9ybhE",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 13
+      },
+      "example": "越秀账号(客村店/越秀店)"
+    },
+    "所属分类": {
+      "field_id": "fldgEz1ZfZ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 5
+      },
+      "example": "10月新品"
+    },
+    "状态": {
+      "field_id": "fld5VNfyfR",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "已下架"
+      ]
+    },
+    "预估低位成本（花材资产+配送）": {
+      "field_id": "fldGVcxcgF",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 25,
+        "max": 55,
+        "avg": 39.77777777777778
+      },
+      "example": 38
+    },
+    "预估到手": {
+      "field_id": "flddS1nLkg",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 78,
+        "max": 120,
+        "avg": 102.88888888888889
+      },
+      "example": 88
+    },
+    "预估高位成本（花材资材+配送）": {
+      "field_id": "fldh8FQ7i9",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 35,
+        "max": 80,
+        "avg": 55
+      },
+      "example": 50
+    },
+    "高位毛利": {
+      "field_id": "fldIOeQey3",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 5
+      },
+      "example": "25.6"
+    },
+    "高位毛利率": {
+      "field_id": "fldD9DQHlC",
+      "field_type": "formula",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 11
+      },
+      "example": "0.24440678"
+    }
+  }
+}

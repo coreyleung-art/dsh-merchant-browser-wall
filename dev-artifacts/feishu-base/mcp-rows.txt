@@ -1,0 +1,83 @@
+﻿{"名称":"报名状态权威核查（enterTime判定）","文本":"apply_status_check","平台":["跨平台"],"风险级":["只读"],"参数":"port、inviteId","关联SOP":[]}
+{"名称":"聊天记录库查询","文本":"chat_records_query","平台":["跨平台"],"风险级":["只读"],"参数":"store、client、product、keyword、direction、limit","关联SOP":[]}
+{"名称":"节日备货流水线（价格雷达+成本核算+报名核查+款式BOM）","文本":"festival_pipeline","平台":["跨平台"],"风险级":["只读"],"参数":"cmd、festival","关联SOP":[]}
+{"名称":"rule-judge L1 schema 校验器（动作契约校验）","文本":"l1_validate","平台":["跨平台"],"风险级":["只读"],"参数":"action、params","关联SOP":[]}
+{"名称":"消息数据登记扫描","文本":"message_registry_scan","平台":["跨平台"],"风险级":["只读"],"参数":"action、port","关联SOP":[]}
+{"名称":"大促联动批量计划","文本":"promo_batch_plan","平台":["跨平台"],"风险级":["只读"],"参数":"festival、date、topN","关联SOP":[]}
+{"名称":"全原语状态判定器（verify+反向用例自检）","文本":"verify_registry","平台":["跨平台"],"风险级":["只读"],"参数":"cmd","关联SOP":[]}
+{"名称":"接单","文本":"accept","平台":["美团"],"风险级":["低"],"参数":"match、index","关联SOP":[]}
+{"名称":"营销活动查询 [执行侧:老登]","文本":"activity_query","平台":["美团"],"风险级":["只读"],"参数":"storeId、status","关联SOP":[]}
+{"名称":"告警处理","文本":"alerts_handle","平台":["美团"],"风险级":["低"],"参数":null,"关联SOP":[]}
+{"名称":"账单扣项分项（扣点构成唯一来源）","文本":"bill_deduction_detail","平台":["美团"],"风险级":["只读"],"参数":"date","关联SOP":[]}
+{"名称":"账单对账查询（商家实收唯一来源）","文本":"bill_reconcile","平台":["美团"],"风险级":["只读"],"参数":"mode、date","关联SOP":[]}
+{"名称":"改价","文本":"change_price","平台":["美团"],"风险级":["高"],"参数":"product、price","关联SOP":[]}
+{"名称":"单店串行 Chrome 会话（用完即关·缓存保留）","文本":"chrome_session","平台":["美团"],"风险级":["低"],"参数":"action、purpose、timeoutMs","关联SOP":[]}
+{"名称":"关店（休息中）","文本":"close_store","平台":["美团"],"风险级":["高"],"参数":null,"关联SOP":[]}
+{"名称":"客户诉求分类","文本":"customer_need_classify","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"桌态状态","文本":"desk_status","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"改活动折扣","文本":"edit_discount","平台":["美团"],"风险级":["高"],"参数":"product、mode、value","关联SOP":[]}
+{"名称":"商品导出(下载全部)","文本":"export_products","平台":["美团"],"风险级":["只读"],"参数":"keyword、status","关联SOP":[]}
+{"名称":"报表/财务导出","文本":"export_report","平台":["美团"],"风险级":["低"],"参数":"report_type、data_type、date_from、date_to","关联SOP":[]}
+{"名称":"门店财务明细导出（商家实收口径）","文本":"finance_export","平台":["美团"],"风险级":["低"],"参数":"date、storeIds","关联SOP":[]}
+{"名称":"配送履约时长查询","文本":"fulfillment_duration","平台":["美团"],"风险级":["只读"],"参数":"storeId、days","关联SOP":[]}
+{"名称":"IM积压会话","文本":"im_backlog","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"IM超时监控","文本":"im_overdue","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"客服消息发送","文本":"im_send","平台":["美团"],"风险级":["低"],"参数":null,"关联SOP":[]}
+{"名称":"IM会话处理","文本":"im_session_handle","平台":["美团"],"风险级":["低"],"参数":null,"关联SOP":[]}
+{"名称":"IM回复时效统计","文本":"im_timeout","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"IM工作台窗口修复","文本":"im_window_fix","平台":["美团"],"风险级":["低"],"参数":"storeId、action","关联SOP":[]}
+{"名称":"商品导入(Excel批量新建)","文本":"import_products","平台":["美团"],"风险级":["高"],"参数":"file、preview_only","关联SOP":[]}
+{"名称":"双口径到手率对照","文本":"income_reconcile","平台":["美团"],"风险级":["只读"],"参数":"billCumulative、customerPaid、revenueDeducted","关联SOP":[]}
+{"名称":"商家版主页面巡检修复","文本":"main_page_ensure","平台":["美团"],"风险级":["低"],"参数":"storeId、action","关联SOP":[]}
+{"名称":"聚合数据刷新","文本":"mosaic_refresh","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"页面跳转","文本":"navigate","平台":["美团"],"风险级":["只读"],"参数":"url","关联SOP":[]}
+{"名称":"商品下架","文本":"off_shelf","平台":["美团"],"风险级":["高"],"参数":"product","关联SOP":[]}
+{"名称":"商品上架","文本":"on_shelf","平台":["美团"],"风险级":["高"],"参数":"product","关联SOP":[]}
+{"名称":"开店（营业中）","文本":"open_store","平台":["美团"],"风险级":["高"],"参数":null,"关联SOP":[]}
+{"名称":"进单频率查询（超时告警）","文本":"order_frequency","平台":["美团"],"风险级":["只读"],"参数":"storeId、thresholdMinutes","关联SOP":[]}
+{"名称":"平台消息中心提取","文本":"platform_notice_extract","平台":["美团"],"风险级":["只读"],"参数":"storeId","关联SOP":[]}
+{"名称":"价格策略分析（锚定/大促抬价/SKU/时间维度）","文本":"price_analysis","平台":["美团"],"风险级":["只读"],"参数":"action、start、end、keyword","关联SOP":[]}
+{"名称":"批量下架 [执行侧:老登]","文本":"product_batch_downshelf","平台":["美团"],"风险级":["高"],"参数":"storeId、spuIds、skuIds、opTab","关联SOP":[]}
+{"名称":"批量修改库存 [执行侧:老登]","文本":"product_batch_stock","平台":["美团"],"风险级":["高"],"参数":"storeId、spuIds、skuIds、stock","关联SOP":[]}
+{"名称":"批量上架 [执行侧:老登]","文本":"product_batch_upshelf","平台":["美团"],"风险级":["高"],"参数":"storeId、spuIds、skuIds、opTab","关联SOP":[]}
+{"名称":"商品销售订单数据导出","文本":"product_download","平台":["美团"],"风险级":["低"],"参数":"date、storeIds","关联SOP":[]}
+{"名称":"商品列表查询","文本":"product_list_query","平台":["美团"],"风险级":["只读"],"参数":"storeId、state、searchWord、pageSize、pageNum","关联SOP":[]}
+{"名称":"商品级曝光明细采集","文本":"product_traffic_detail","平台":["美团"],"风险级":["只读"],"参数":"period、maxPages、write","关联SOP":[]}
+{"名称":"大促节奏预演","文本":"promo_rehearsal","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"查询折扣活动列表","文本":"query_discounts","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"查询待处理订单","文本":"query_orders","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"拒单","文本":"reject","平台":["美团"],"风险级":["高"],"参数":"match、index","关联SOP":[]}
+{"名称":"售后回复（退款/投诉）","文本":"reply_refund","平台":["美团"],"风险级":["低"],"参数":"review、template","关联SOP":[]}
+{"名称":"评价回复","文本":"reply_review","平台":["美团"],"风险级":["低"],"参数":"review、template","关联SOP":[]}
+{"名称":"话术模板推荐","文本":"reply_template_recommend","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"报表导出·售后订单数据","文本":"report_export_afterSalesOrderDetails","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·配送费用数据","文本":"report_export_deliveryFee","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·评价数据","文本":"report_export_evaluate","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·商品分类销售","文本":"report_export_hotSaleClassify","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·商品销售","文本":"report_export_hotSaleSingle","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·问题订单数据","文本":"report_export_order","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·门店成交明细","文本":"report_export_poiDataDetail","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·门店财务明细","文本":"report_export_poiFinanceDetail","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·门店流量明细(旧)","文本":"report_export_poiTrafficDetail","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·商品数据","文本":"report_export_product","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·流量渠道明细(新)","文本":"report_export_trafficChannelDetail","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"报表导出·流量明细(新)","文本":"report_export_trafficDetail","平台":["美团"],"风险级":["低"],"参数":"date、report、storeIds","关联SOP":[]}
+{"名称":"资源监控（并发决策依据）","文本":"resource_check","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"客服返图提取+反馈登记","文本":"return_photos_extract","平台":["美团"],"风险级":["只读"],"参数":"storeName、limit、outDir","关联SOP":[]}
+{"名称":"评价查询","文本":"review_query","平台":["美团"],"风险级":["只读"],"参数":"storeId、mode、days","关联SOP":[]}
+{"名称":"评价抓取（DOM法·含回复状态）","文本":"review_scrape","平台":["美团"],"风险级":["只读"],"参数":"period、maxPages、write","关联SOP":[]}
+{"名称":"门店健康度卡","文本":"store_health_card","平台":["美团"],"风险级":["只读"],"参数":null,"关联SOP":[]}
+{"名称":"违规列表查询","文本":"violation_list","平台":["美团"],"风险级":["只读"],"参数":"storeId","关联SOP":[]}
+{"名称":"窗口精确定位与置前","文本":"window_bounds","平台":["美团"],"风险级":["低"],"参数":"left、top、width、height","关联SOP":[]}
+{"名称":"报名活动列表查询","文本":"activity_list_query","平台":["美团"],"风险级":["只读"],"参数":"wmPoiId,applyType,curPageNum,numPerPage,source","关联SOP":[]}
+{"名称":"活动类型枚举查询","文本":"activity_type_query","平台":["美团"],"风险级":["只读"],"参数":"poiId,source","关联SOP":[]}
+{"名称":"创建折扣活动","文本":"discount_create","平台":["美团"],"风险级":["高"],"参数":"活动名称,活动日期(开始/结束),周期循环(周一~日),生效时段,面向用户(全部/闪购新客/门店新客),自动延期,折扣商品(添加商品/Excel批量二选一),协议确认","关联SOP":[]}
+{"名称":"batchUpdateMultiTag","文本":"批量修改商品店内分类(增/删/换)","平台":[],"风险级":[],"参数":"tagCat=0&opTab=0&wmPoiId&spuIds(逗号分隔)&skuIds&tagIds&opType(1追加/2全量替换/3移出)","关联SOP":[]}
+{"名称":"tagList","文本":"读店铺完整分类树(含二级和商品数)","平台":[],"风险级":[],"参数":"wmPoiId&needSmartSort=true","关联SOP":[]}
+{"名称":"batchSaveTags","文本":"建/改分类(支持一次建一级+多个二级)","平台":[],"风险级":[],"参数":"wmPoiId&tagInfo(JSON: id/name/parentId/level/isLeaf/subTags)","关联SOP":[]}
+{"名称":"tag/delete","文本":"删分类(type=2只删分类,type=1连商品删)","平台":[],"风险级":[],"参数":"wmPoiId&tagId&type=2","关联SOP":[]}
+{"名称":"batchUpdateTagSequence","文本":"重排分类顺序(注意前缀是food/w不是retail/w)","平台":[],"风险级":[],"参数":"wmPoiId&tagIds(按目标顺序逗号分隔)","关联SOP":[]}
+{"名称":"searchListPageNew","文本":"读商品列表(含标签/销量/价格)","平台":[],"风险级":[],"参数":"wmPoiId&pageSize(≤50)&pageNum&needTag=1&tagId(可选过滤)","关联SOP":[]}
+{"名称":"uniDetail","文本":"读单个商品完整详情(含类目属性:色系/枝数朵数/适用人群)","平台":[],"风险级":[],"参数":"wmPoiId&spuId","关联SOP":[]}
+{"名称":"listPageModel","文本":"读平台配置(分类上限/多标签上限等)","平台":[],"风险级":[],"参数":"wmPoiId","关联SOP":[]}
+{"名称":"H5guard.sign","文本":"API签名(所有业务API必须签名否则403,必须在主世界执行)","平台":[],"风险级":[],"参数":"{url, data} → {headers:{mtgsig}}","关联SOP":[]}

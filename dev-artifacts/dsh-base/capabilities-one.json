@@ -1,0 +1,24 @@
+{
+  "create_records": [
+    {
+      "能力ID": "store.start",
+      "能力名": "启动门店",
+      "平台": "meituan",
+      "类型": [
+        "control"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        null
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    }
+  ]
+}

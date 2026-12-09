@@ -1,0 +1,12 @@
+[
+  {"name":"能力ID","type":"text"},
+  {"name":"能力名","type":"text"},
+  {"name":"平台","type":"text"},
+  {"name":"类型","type":"select","multiple":false,"options":[{"name":"read"},{"name":"write"},{"name":"control"}]},
+  {"name":"风险","type":"select","multiple":false,"options":[{"name":"low"},{"name":"medium"},{"name":"high"}]},
+  {"name":"实现状态","type":"select","multiple":false,"options":[{"name":"implemented"},{"name":"contract-only"},{"name":"dry-run-only"},{"name":"defer"}]},
+  {"name":"可执行","type":"checkbox"},
+  {"name":"验证状态","type":"select","multiple":false,"options":[{"name":"verified"},{"name":"code-verified"},{"name":"dry-run"},{"name":"pending"}]},
+  {"name":"关联插件","type":"text"},
+  {"name":"说明","type":"text"}
+]

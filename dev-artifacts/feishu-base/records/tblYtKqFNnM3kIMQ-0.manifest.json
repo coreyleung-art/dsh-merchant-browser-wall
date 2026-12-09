@@ -1,0 +1,115 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblYtKqFNnM3kIMQ",
+  "rev": 13,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 2000,
+  "page_count": 1,
+  "has_more": true,
+  "next_offset": 2000,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblYtKqFNnM3kIMQ-0.ndjson",
+  "record_file_size_bytes": 586565,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblYtKqFNnM3kIMQ-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QuIzhcF9Q"
+    },
+    "sku": {
+      "field_id": "fldHwCmYjK",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 1,
+        "max_length": 26
+      },
+      "example": "MH4XP3"
+    },
+    "净销售额": {
+      "field_id": "fldMxgfqG0",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 406,
+        "avg": 73.51925499999983
+      },
+      "example": 0
+    },
+    "商品名": {
+      "field_id": "flduxbIxk6",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 40
+      },
+      "example": "梯形手提袋-单拍不送-鲜花礼物手提袋一个-下单同拍"
+    },
+    "数量": {
+      "field_id": "flduODDZJt",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 1,
+        "max": 66,
+        "avg": 6.335
+      },
+      "example": 1
+    },
+    "日期": {
+      "field_id": "fldK1QcqHv",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "20261021"
+    },
+    "毛销售额": {
+      "field_id": "flds1wSfAy",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0.01,
+        "max": 9735,
+        "avg": 291.963655
+      },
+      "example": 1
+    },
+    "订单号": {
+      "field_id": "fldnpFGETn",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 19
+      },
+      "example": "302349313287988718"
+    },
+    "门店ID": {
+      "field_id": "fldkpNXySc",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 1
+      },
+      "example": "2"
+    }
+  }
+}

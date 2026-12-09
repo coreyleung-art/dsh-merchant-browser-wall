@@ -1,0 +1,83 @@
+{"record_id":"reczz28PUXyTaFOc","关联SOP":[],"关联问题":[],"创建时间":"2026-09-01 00:26:00","参数":"port、inviteId","名称":"报名状态权威核查（enterTime判定）","平台":["跨平台"],"文本":"apply_status_check","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTb5mL","关联SOP":[],"关联问题":[],"创建时间":"2026-08-30 19:06:03","参数":"store、client、product、keyword、direction、limit","名称":"聊天记录库查询","平台":["跨平台"],"文本":"chat_records_query","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTakGQ","关联SOP":[],"关联问题":[],"创建时间":"2026-09-01 05:12:59","参数":"cmd、festival","名称":"节日备货流水线（价格雷达+成本核算+报名核查+款式BOM）","平台":["跨平台"],"文本":"festival_pipeline","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTbF41","关联SOP":[],"关联问题":[],"创建时间":"2026-09-01 06:28:21","参数":"action、params","名称":"rule-judge L1 schema 校验器（动作契约校验）","平台":["跨平台"],"文本":"l1_validate","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTawb8","关联SOP":[],"关联问题":[],"创建时间":"2026-09-01 05:31:22","参数":"action、port","名称":"消息数据登记扫描","平台":["跨平台"],"文本":"message_registry_scan","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTYQcq","关联SOP":[],"关联问题":[],"创建时间":"2026-08-31 04:10:35","参数":"festival、date、topN","名称":"大促联动批量计划","平台":["跨平台"],"文本":"promo_batch_plan","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTZPiC","关联SOP":[],"关联问题":[],"创建时间":"2026-09-01 00:32:04","参数":"cmd","名称":"全原语状态判定器（verify+反向用例自检）","平台":["跨平台"],"文本":"verify_registry","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTbn9H","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"match、index","名称":"接单","平台":["美团"],"文本":"accept","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTYuf6","关联SOP":[],"关联问题":[],"创建时间":"2026-08-31 04:09:42","参数":"storeId、status","名称":"营销活动查询 [执行侧:老登]","平台":["美团"],"文本":"activity_query","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTbtfu","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:07:13","参数":null,"名称":"告警处理","平台":["美团"],"文本":"alerts_handle","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTbnWa","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 09:54:19","参数":"date","名称":"账单扣项分项（扣点构成唯一来源）","平台":["美团"],"文本":"bill_deduction_detail","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTYsKH","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 09:54:19","参数":"mode、date","名称":"账单对账查询（商家实收唯一来源）","平台":["美团"],"文本":"bill_reconcile","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTYrJP","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"product、price","名称":"改价","平台":["美团"],"文本":"change_price","点价":15,"风险级":["高"]}
+{"record_id":"reczz28PUXyTbNGK","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 09:54:19","参数":"action、purpose、timeoutMs","名称":"单店串行 Chrome 会话（用完即关·缓存保留）","平台":["美团"],"文本":"chrome_session","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTZ7KF","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":null,"名称":"关店（休息中）","平台":["美团"],"文本":"close_store","点价":20,"风险级":["高"]}
+{"record_id":"reczz28PUXyTcEOm","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:08:22","参数":null,"名称":"客户诉求分类","平台":["美团"],"文本":"customer_need_classify","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTb9Na","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:07:13","参数":null,"名称":"桌态状态","平台":["美团"],"文本":"desk_status","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTaJAr","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"product、mode、value","名称":"改活动折扣","平台":["美团"],"文本":"edit_discount","点价":15,"风险级":["高"]}
+{"record_id":"reczz28PUXyTZYkC","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"keyword、status","名称":"商品导出(下载全部)","平台":["美团"],"文本":"export_products","点价":10,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTYoaE","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"report_type、data_type、date_from、date_to","名称":"报表/财务导出","平台":["美团"],"文本":"export_report","点价":10,"风险级":["低"]}
+{"record_id":"reczz28PUXyTYQgx","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 18:02:14","参数":"date、storeIds","名称":"门店财务明细导出（商家实收口径）","平台":["美团"],"文本":"finance_export","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTZVTV","关联SOP":[],"关联问题":[],"创建时间":"2026-10-20 09:42:40","参数":"storeId、days","名称":"配送履约时长查询","平台":["美团"],"文本":"fulfillment_duration","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTZLxI","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:07:13","参数":null,"名称":"IM积压会话","平台":["美团"],"文本":"im_backlog","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTbBMg","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:07:13","参数":null,"名称":"IM超时监控","平台":["美团"],"文本":"im_overdue","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTa0Er","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:07:13","参数":null,"名称":"客服消息发送","平台":["美团"],"文本":"im_send","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTb7d7","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:07:13","参数":null,"名称":"IM会话处理","平台":["美团"],"文本":"im_session_handle","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTYycA","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:07:13","参数":null,"名称":"IM回复时效统计","平台":["美团"],"文本":"im_timeout","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTaDTx","关联SOP":[],"关联问题":[],"创建时间":"2026-08-31 01:46:49","参数":"storeId、action","名称":"IM工作台窗口修复","平台":["美团"],"文本":"im_window_fix","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTZzmU","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"file、preview_only","名称":"商品导入(Excel批量新建)","平台":["美团"],"文本":"import_products","点价":20,"风险级":["高"]}
+{"record_id":"reczz28PUXyTZapQ","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 09:54:19","参数":"billCumulative、customerPaid、revenueDeducted","名称":"双口径到手率对照","平台":["美团"],"文本":"income_reconcile","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTYOBL","关联SOP":[],"关联问题":[],"创建时间":"2026-08-31 01:48:14","参数":"storeId、action","名称":"商家版主页面巡检修复","平台":["美团"],"文本":"main_page_ensure","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTbf3p","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:07:13","参数":null,"名称":"聚合数据刷新","平台":["美团"],"文本":"mosaic_refresh","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTYcnE","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"url","名称":"页面跳转","平台":["美团"],"文本":"navigate","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTcEMa","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"product","名称":"商品下架","平台":["美团"],"文本":"off_shelf","点价":10,"风险级":["高"]}
+{"record_id":"reczz28PUXyTaNAM","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"product","名称":"商品上架","平台":["美团"],"文本":"on_shelf","点价":10,"风险级":["高"]}
+{"record_id":"reczz28PUXyTbXuu","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":null,"名称":"开店（营业中）","平台":["美团"],"文本":"open_store","点价":20,"风险级":["高"]}
+{"record_id":"reczz28PUXyTbuuC","关联SOP":[],"关联问题":[],"创建时间":"2026-10-20 09:42:40","参数":"storeId、thresholdMinutes","名称":"进单频率查询（超时告警）","平台":["美团"],"文本":"order_frequency","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTblhc","关联SOP":[],"关联问题":[],"创建时间":"2026-09-01 05:21:32","参数":"storeId","名称":"平台消息中心提取","平台":["美团"],"文本":"platform_notice_extract","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTZedP","关联SOP":[],"关联问题":[],"创建时间":"2026-08-25 11:34:19","参数":"action、start、end、keyword","名称":"价格策略分析（锚定/大促抬价/SKU/时间维度）","平台":["美团"],"文本":"price_analysis","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTYUZm","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:26:50","参数":"storeId、spuIds、skuIds、opTab","名称":"批量下架 [执行侧:老登]","平台":["美团"],"文本":"product_batch_downshelf","点价":10,"风险级":["高"]}
+{"record_id":"reczz28PUXyTYLRQ","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:26:50","参数":"storeId、spuIds、skuIds、stock","名称":"批量修改库存 [执行侧:老登]","平台":["美团"],"文本":"product_batch_stock","点价":10,"风险级":["高"]}
+{"record_id":"reczz28PUXyTafXw","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:26:50","参数":"storeId、spuIds、skuIds、opTab","名称":"批量上架 [执行侧:老登]","平台":["美团"],"文本":"product_batch_upshelf","点价":10,"风险级":["高"]}
+{"record_id":"reczz28PUXyTZnjs","关联SOP":[],"关联问题":[],"创建时间":"2026-08-22 03:27:30","参数":"date、storeIds","名称":"商品销售订单数据导出","平台":["美团"],"文本":"product_download","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTbExz","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:26:50","参数":"storeId、state、searchWord、pageSize、pageNum","名称":"商品列表查询","平台":["美团"],"文本":"product_list_query","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTZucp","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 01:57:53","参数":"period、maxPages、write","名称":"商品级曝光明细采集","平台":["美团"],"文本":"product_traffic_detail","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTbXxs","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:08:22","参数":null,"名称":"大促节奏预演","平台":["美团"],"文本":"promo_rehearsal","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTZKgn","关联SOP":[],"关联问题":[],"创建时间":"2026-08-16 22:57:45","参数":null,"名称":"查询折扣活动列表","平台":["美团"],"文本":"query_discounts","点价":2,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTYf2c","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":null,"名称":"查询待处理订单","平台":["美团"],"文本":"query_orders","点价":2,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTbuna","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"match、index","名称":"拒单","平台":["美团"],"文本":"reject","点价":10,"风险级":["高"]}
+{"record_id":"reczz28PUXyTarSe","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"review、template","名称":"售后回复（退款/投诉）","平台":["美团"],"文本":"reply_refund","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTboo4","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 14:01:33","参数":"review、template","名称":"评价回复","平台":["美团"],"文本":"reply_review","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTYm45","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:08:22","参数":null,"名称":"话术模板推荐","平台":["美团"],"文本":"reply_template_recommend","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTYpPb","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 19:26:25","参数":"date、report、storeIds","名称":"报表导出·售后订单数据","平台":["美团"],"文本":"report_export_afterSalesOrderDetails","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTZuxA","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 19:26:25","参数":"date、report、storeIds","名称":"报表导出·配送费用数据","平台":["美团"],"文本":"report_export_deliveryFee","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTc5Of","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 20:17:05","参数":"date、report、storeIds","名称":"报表导出·评价数据","平台":["美团"],"文本":"report_export_evaluate","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTZ7h2","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 19:26:25","参数":"date、report、storeIds","名称":"报表导出·商品分类销售","平台":["美团"],"文本":"report_export_hotSaleClassify","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTZqqQ","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 19:26:25","参数":"date、report、storeIds","名称":"报表导出·商品销售","平台":["美团"],"文本":"report_export_hotSaleSingle","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTbBrh","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 19:26:25","参数":"date、report、storeIds","名称":"报表导出·问题订单数据","平台":["美团"],"文本":"report_export_order","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTZyX4","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 19:26:25","参数":"date、report、storeIds","名称":"报表导出·门店成交明细","平台":["美团"],"文本":"report_export_poiDataDetail","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTc5CL","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 19:26:25","参数":"date、report、storeIds","名称":"报表导出·门店财务明细","平台":["美团"],"文本":"report_export_poiFinanceDetail","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTaYoB","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 20:17:05","参数":"date、report、storeIds","名称":"报表导出·门店流量明细(旧)","平台":["美团"],"文本":"report_export_poiTrafficDetail","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTaXKG","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 19:18:09","参数":"date、report、storeIds","名称":"报表导出·商品数据","平台":["美团"],"文本":"report_export_product","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTaNE9","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 20:17:05","参数":"date、report、storeIds","名称":"报表导出·流量渠道明细(新)","平台":["美团"],"文本":"report_export_trafficChannelDetail","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTZVlp","关联SOP":[],"关联问题":[],"创建时间":"2026-08-23 19:26:25","参数":"date、report、storeIds","名称":"报表导出·流量明细(新)","平台":["美团"],"文本":"report_export_trafficDetail","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PUXyTbFLj","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 09:54:19","参数":null,"名称":"资源监控（并发决策依据）","平台":["美团"],"文本":"resource_check","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTZnd2","关联SOP":[],"关联问题":[],"创建时间":"2026-08-29 19:55:27","参数":"storeName、limit、outDir","名称":"客服返图提取+反馈登记","平台":["美团"],"文本":"return_photos_extract","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTZrHa","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:10:25","参数":"storeId、mode、days","名称":"评价查询","平台":["美团"],"文本":"review_query","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTabz4","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 01:57:53","参数":"period、maxPages、write","名称":"评价抓取（DOM法·含回复状态）","平台":["美团"],"文本":"review_scrape","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTa2Pt","关联SOP":[],"关联问题":[],"创建时间":"2026-08-28 04:08:22","参数":null,"名称":"门店健康度卡","平台":["美团"],"文本":"store_health_card","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTahRx","关联SOP":[],"关联问题":[],"创建时间":"2026-10-20 09:42:40","参数":"storeId","名称":"违规列表查询","平台":["美团"],"文本":"violation_list","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PUXyTcL1O","关联SOP":[],"关联问题":[],"创建时间":"2026-10-19 09:54:19","参数":"left、top、width、height","名称":"窗口精确定位与置前","平台":["美团"],"文本":"window_bounds","点价":5,"风险级":["低"]}
+{"record_id":"reczz28PfKD8TCMU","关联SOP":[],"关联问题":[],"创建时间":"2026-10-20 00:00:00","参数":"wmPoiId,applyType,curPageNum,numPerPage,source","名称":"报名活动列表查询","平台":["美团"],"文本":"activity_list_query","点价":2,"风险级":["只读"]}
+{"record_id":"reczz28PfKD8SIP3","关联SOP":[],"关联问题":[],"创建时间":"2026-10-20 00:00:00","参数":"poiId,source","名称":"活动类型枚举查询","平台":["美团"],"文本":"activity_type_query","点价":1,"风险级":["只读"]}
+{"record_id":"reczz28PfjQcrrQI","关联SOP":[],"关联问题":[],"创建时间":"2026-10-20 00:00:00","参数":"活动名称,活动日期(开始/结束),周期循环(周一~日),生效时段,面向用户(全部/闪购新客/门店新客),自动延期,折扣商品(添加商品/Excel批量二选一),协议确认","名称":"创建折扣活动","平台":["美团"],"文本":"discount_create","点价":20,"风险级":["高"]}
+{"record_id":"reczz28R6x6xSmdB","关联SOP":[],"关联问题":[],"创建时间":"2026-10-24","参数":"tagCat=0&opTab=0&wmPoiId&spuIds(逗号分隔)&skuIds&tagIds&opType(1追加/2全量替换/3移出)","名称":"batchUpdateMultiTag","平台":[],"文本":"批量修改商品店内分类(增/删/换)","点价":null,"风险级":[]}
+{"record_id":"reczz28R6x6xQgGa","关联SOP":[],"关联问题":[],"创建时间":"2026-10-24","参数":"wmPoiId&needSmartSort=true","名称":"tagList","平台":[],"文本":"读店铺完整分类树(含二级和商品数)","点价":null,"风险级":[]}
+{"record_id":"reczz28R6x6xT8US","关联SOP":[],"关联问题":[],"创建时间":"2026-10-24","参数":"wmPoiId&tagInfo(JSON: id/name/parentId/level/isLeaf/subTags)","名称":"batchSaveTags","平台":[],"文本":"建/改分类(支持一次建一级+多个二级)","点价":null,"风险级":[]}
+{"record_id":"reczz28R6x6xU7kv","关联SOP":[],"关联问题":[],"创建时间":"2026-10-24","参数":"wmPoiId&tagId&type=2","名称":"tag/delete","平台":[],"文本":"删分类(type=2只删分类,type=1连商品删)","点价":null,"风险级":[]}
+{"record_id":"reczz28R6x6xTwgz","关联SOP":[],"关联问题":[],"创建时间":"2026-10-24","参数":"wmPoiId&tagIds(按目标顺序逗号分隔)","名称":"batchUpdateTagSequence","平台":[],"文本":"重排分类顺序(注意前缀是food/w不是retail/w)","点价":null,"风险级":[]}
+{"record_id":"reczz28R6x6xSCos","关联SOP":[],"关联问题":[],"创建时间":"2026-10-24","参数":"wmPoiId&pageSize(≤50)&pageNum&needTag=1&tagId(可选过滤)","名称":"searchListPageNew","平台":[],"文本":"读商品列表(含标签/销量/价格)","点价":null,"风险级":[]}
+{"record_id":"reczz28R6x6xRZjr","关联SOP":[],"关联问题":[],"创建时间":"2026-10-24","参数":"wmPoiId&spuId","名称":"uniDetail","平台":[],"文本":"读单个商品完整详情(含类目属性:色系/枝数朵数/适用人群)","点价":null,"风险级":[]}
+{"record_id":"reczz28R6x6xRkwe","关联SOP":[],"关联问题":[],"创建时间":"2026-10-24","参数":"wmPoiId","名称":"listPageModel","平台":[],"文本":"读平台配置(分类上限/多标签上限等)","点价":null,"风险级":[]}
+{"record_id":"reczz28R6x6xSm2B","关联SOP":[],"关联问题":[],"创建时间":"2026-10-24","参数":"{url, data} → {headers:{mtgsig}}","名称":"H5guard.sign","平台":[],"文本":"API签名(所有业务API必须签名否则403,必须在主世界执行)","点价":null,"风险级":[]}

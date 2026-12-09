@@ -1,0 +1,9 @@
+[
+  {"name":"日期","type":"datetime"},
+  {"name":"插件","type":"text"},
+  {"name":"能力ID","type":"text"},
+  {"name":"路径","type":"text"},
+  {"name":"结果","type":"select","multiple":false,"options":[{"name":"通过"},{"name":"失败"},{"name":"部分"},{"name":"未执行"}]},
+  {"name":"证据","type":"text"},
+  {"name":"备注","type":"text"}
+]

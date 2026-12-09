@@ -1,0 +1,259 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldw163GqD",
+        "name": "体验分",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldcBlmHHF",
+        "name": "顾客端评分",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldtPKUqPm",
+        "id": "fldu46Fwp7",
+        "link_table": "tblLN5SSaMevVLpR",
+        "name": "关联结论",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldKeYNn70",
+        "multiple": false,
+        "name": "增长状态",
+        "options": [
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "下滑"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "持平"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "增长"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld54M35I0",
+        "name": "店名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldef6nGzc",
+        "id": "fld55b6uXh",
+        "link_table": "tbl414cqZN3IKefw",
+        "name": "关联策略",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldPKRxloU",
+        "multiple": false,
+        "name": "营业状态",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "营业中"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "停业"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "关店"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldpbgr3hC",
+        "multiple": false,
+        "name": "动销状态",
+        "options": [
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "不动销"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "低动销"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "正常动销"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "高动销"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld3MKOTyH",
+        "name": "备注",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldHOs1CIJ",
+        "multiple": false,
+        "name": "平台",
+        "options": [
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "美团"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "京东"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "抖音"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldH5StNgh",
+        "name": "店铺ID",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldjtoZgKB",
+        "id": "fldPR1oWQ1",
+        "link_table": "tblK7QCRrloe7X98",
+        "name": "关联决策",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldUtzBf4D",
+        "multiple": false,
+        "name": "采集状态",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "采集中"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "停采"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldQS68yHn",
+        "multiple": false,
+        "name": "品牌",
+        "options": [
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "守白"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "初蘅"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "江南西"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "客村·越秀"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "佛山禅城"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "体育东"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "觅趣"
+          }
+        ],
+        "type": "select"
+      }
+    ],
+    "total": 14
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

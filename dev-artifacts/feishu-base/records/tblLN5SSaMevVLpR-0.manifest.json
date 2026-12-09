@@ -1,0 +1,140 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblLN5SSaMevVLpR",
+  "rev": 5,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 13,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblLN5SSaMevVLpR-0.ndjson",
+  "record_file_size_bytes": 4432,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblLN5SSaMevVLpR-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28PW6T5UEXy"
+    },
+    "依赖口径": {
+      "field_id": "fldyqj3mor",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 22
+      },
+      "example": "数据口径陷阱10条"
+    },
+    "关联决策": {
+      "field_id": "fld1XQOM7L",
+      "field_type": "link",
+      "physical_type": "array<struct<id string>>",
+      "stats": {
+        "empty_count": 13,
+        "max_length": 0,
+        "avg_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "关联店铺": {
+      "field_id": "fldtPKUqPm",
+      "field_type": "link",
+      "physical_type": "array<struct<id string>>",
+      "stats": {
+        "empty_count": 13,
+        "max_length": 0,
+        "avg_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "日期": {
+      "field_id": "fldA1B8dZ1",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 12,
+        "min": "2026-10-20T00:00:00.000+08:00",
+        "max": "2026-10-20T00:00:00.000+08:00"
+      },
+      "example": "2026-10-20T00:00:00.000+08:00"
+    },
+    "是否入策略": {
+      "field_id": "fld4b1ObXq",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "否"
+      ]
+    },
+    "有效期": {
+      "field_id": "fldGJC51dL",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 12,
+        "max_length": 3
+      },
+      "example": "30天"
+    },
+    "结论内容": {
+      "field_id": "fldCGTpVOp",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 44
+      },
+      "example": "store3体育东经营诊断分57最低(印证停业)"
+    },
+    "结论编号": {
+      "field_id": "fldFjxE5uO",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 15
+      },
+      "example": "CL-001"
+    },
+    "置信度": {
+      "field_id": "fld60iOqU7",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "事实"
+      ]
+    },
+    "验证结果": {
+      "field_id": "fldkbdbfLd",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 1,
+        "max_length": 1,
+        "avg_length": 0.9230769230769231
+      },
+      "example": [
+        "已验证"
+      ]
+    }
+  }
+}

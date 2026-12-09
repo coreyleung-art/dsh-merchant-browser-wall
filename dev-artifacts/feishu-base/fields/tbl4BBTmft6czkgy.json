@@ -1,0 +1,269 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldyuJd2iR",
+        "multiple": false,
+        "name": "建议",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "补单"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "观察"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "不补"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldKS44ciM",
+        "name": "spuId",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fldLnYimBy",
+        "name": "主表商品名",
+        "select": "商品名",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fldMueBngA",
+        "name": "主表图片",
+        "select": "图片",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "default_value": null,
+        "id": "fldkgjTqbP",
+        "multiple": false,
+        "name": "优先级",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "🥇高"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "🥈中"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "🥉低"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld8Sv1I4a",
+        "name": "pcode",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldgQLYu7Y",
+        "name": "原因",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldVR3z1wi",
+        "name": "销量",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldrxuw6El",
+        "name": "数据依据",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldzbQSKZB",
+        "name": "分析逻辑",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldbJT0an7",
+        "name": "曝光人数",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fldKJCNran",
+        "name": "主表件数",
+        "select": "件数",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "default_value": null,
+        "id": "fldD2crzzv",
+        "name": "点击率",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldhunwfLc",
+        "name": "门店ID",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldGA6MCbk",
+        "name": "商品名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldNkkwT78",
+        "name": "点击人数",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldzQj1OJz",
+        "name": "周期",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fldSI7PwSh",
+        "name": "主表价格",
+        "select": "价格",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      }
+    ],
+    "total": 18
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

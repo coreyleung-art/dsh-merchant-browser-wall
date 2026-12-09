@@ -1,0 +1,95 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldr2wVoRW",
+        "name": "预防动作",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldOmYB2t4",
+        "name": "异常处置",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldYEOduS9",
+        "name": "场景名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldXTpPBNy",
+        "multiple": false,
+        "name": "场景类型",
+        "options": [
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "节日大促"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "平台大促"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "生命周期"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "天气"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "舆情"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldmCKvM8u",
+        "name": "时间窗口",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldwe0NlhZ",
+        "id": "fldfaDea57",
+        "link_table": "tblkLOz6bgRme5yn",
+        "name": "易发症状",
+        "type": "link"
+      }
+    ],
+    "total": 6
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

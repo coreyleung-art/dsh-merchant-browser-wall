@@ -1,0 +1,175 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblveQW9tr4sLKCJ",
+  "rev": 10,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 1,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblveQW9tr4sLKCJ-0.ndjson",
+  "record_file_size_bytes": 433,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblveQW9tr4sLKCJ-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QdzkNUIYx"
+    },
+    "runId": {
+      "field_id": "fldgfMMlab",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 20
+      },
+      "example": "RUN-20261023T072800Z"
+    },
+    "严格低效数": {
+      "field_id": "fldOVRLPac",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 1,
+        "max": 1,
+        "avg": 1
+      },
+      "example": 1
+    },
+    "低效有动销数": {
+      "field_id": "fldEQ2MYBP",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 17,
+        "max": 17,
+        "avg": 17
+      },
+      "example": 17
+    },
+    "告警等级": {
+      "field_id": "fldhmDxkFd",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "警告"
+      ]
+    },
+    "备注": {
+      "field_id": "fldOppFumi",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 43
+      },
+      "example": "排除6个单拍不送/贺卡/赠品/配花配叶配件后：零成交5+低效有动销17=22个唯一商品"
+    },
+    "总低效数": {
+      "field_id": "fldi7nGUNv",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 22,
+        "max": 22,
+        "avg": 22
+      },
+      "example": 22
+    },
+    "日期": {
+      "field_id": "fld3MEphfy",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 10
+      },
+      "example": "2026-10-23"
+    },
+    "昨日零成交数": {
+      "field_id": "fldP2McBWA",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 0,
+        "avg": 0
+      },
+      "example": 0
+    },
+    "采集覆盖率": {
+      "field_id": "fldqTz3dKZ",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 100,
+        "max": 100,
+        "avg": 100
+      },
+      "example": 100
+    },
+    "门店ID": {
+      "field_id": "fldErGtSz6",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "32768686"
+    },
+    "门店名": {
+      "field_id": "fldMD5GXLF",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 7
+      },
+      "example": "初蘅（天河店）"
+    },
+    "零成交变化": {
+      "field_id": "fldsN6Zj7h",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 5,
+        "max": 5,
+        "avg": 5
+      },
+      "example": 5
+    },
+    "零成交数": {
+      "field_id": "fldoC7Q7t7",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 5,
+        "max": 5,
+        "avg": 5
+      },
+      "example": 5
+    }
+  }
+}

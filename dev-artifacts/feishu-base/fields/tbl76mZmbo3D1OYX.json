@@ -1,0 +1,168 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldmIzCrPB",
+        "multiple": false,
+        "name": "动作类型",
+        "options": [
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "add_node"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "change_threshold"
+          },
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "fix_conflict"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "fix_bug"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "migrate"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "other"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld4UvryN6",
+        "name": "变更单号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldK40XBfq",
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "已登记"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "已执行"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "已验证"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldXxzjaqg",
+        "name": "爆炸半径",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldF1cXTma",
+        "name": "证据",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldWFNgTtx",
+        "name": "变更内容",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld19ODUfT",
+        "name": "回滚点",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldo3rrDcL",
+        "name": "变更原因",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldqflo7oK",
+        "multiple": false,
+        "name": "通道",
+        "options": [
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "feishu-structure"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "manual-plugin"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "relearn-plugin"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "document"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "capability"
+          }
+        ],
+        "type": "select"
+      }
+    ],
+    "total": 9
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

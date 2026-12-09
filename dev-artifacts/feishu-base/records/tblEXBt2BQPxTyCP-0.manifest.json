@@ -1,0 +1,154 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblEXBt2BQPxTyCP",
+  "rev": 59,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 31,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblEXBt2BQPxTyCP-0.ndjson",
+  "record_file_size_bytes": 17789,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblEXBt2BQPxTyCP-0.manifest.json",
+  "columns": {
+    "Tab": {
+      "field_id": "fldwH860HF",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "页面级"
+      ]
+    },
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28QSHC6ja4a"
+    },
+    "名称": {
+      "field_id": "fld4NJrQdo",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 20
+      },
+      "example": "上/下架"
+    },
+    "备注": {
+      "field_id": "fldSrDBxns",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 6,
+        "max_length": 82
+      },
+      "example": "上限 45 字"
+    },
+    "层级": {
+      "field_id": "fldD5ojYhe",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "页面"
+      ]
+    },
+    "当前状态": {
+      "field_id": "fldwHTSReF",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 34
+      },
+      "example": "—"
+    },
+    "截图": {
+      "field_id": "fldaTI7d4m",
+      "field_type": "attachment",
+      "physical_type": "array<struct<file_token string, size number, name string>>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 2,
+        "avg_length": 1.8387096774193548
+      },
+      "example": [
+        {
+          "file_token": "Jn72b1UbLoCrB4xgLr0caIXhn4f",
+          "name": "F-力荐标签.png",
+          "size": 35447
+        }
+      ]
+    },
+    "截图文件": {
+      "field_id": "fld2JaSNSI",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 25
+      },
+      "example": "F-上下架.png"
+    },
+    "控件形态": {
+      "field_id": "fldkrQUoih",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "按钮"
+      ]
+    },
+    "编号": {
+      "field_id": "fldFvcudaH",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 4
+      },
+      "example": "P-01"
+    },
+    "视觉特征": {
+      "field_id": "fldXz6f09m",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 70
+      },
+      "example": "下拉选择，标签带红星"
+    },
+    "选择器": {
+      "field_id": "fldjmqGDuh",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 48
+      },
+      "example": "#name"
+    }
+  }
+}

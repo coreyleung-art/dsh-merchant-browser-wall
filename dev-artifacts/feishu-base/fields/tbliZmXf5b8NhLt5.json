@@ -1,0 +1,267 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "description": "营业/停业/断更/已停用（10-19 后京东抖音已停用）",
+        "id": "fld1mz1AwM",
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "营业中"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "停业"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "断更"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "已停用"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "description": "平台品类（如 鲜花蛋糕 xianhuadangao）",
+        "id": "fldZXRJI6t",
+        "name": "品类",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "已登录=CDP 页面在且非登录页；未运行=浏览器未启动",
+        "id": "fldO2zMcVm",
+        "multiple": false,
+        "name": "登录态",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "已登录"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "未登录"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "未运行"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "未核验"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "description": "平台渠道",
+        "id": "fldrxEAYOo",
+        "multiple": false,
+        "name": "渠道",
+        "options": [
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "美团"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "京东"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "抖音"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "淘宝"
+          },
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "快手"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldC1acj93",
+        "name": "备注",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "履约门店地址（shipping_stores.address）",
+        "id": "fldSCbJpYk",
+        "name": "地址",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "实体履约门店（shipping_stores）",
+        "id": "flduqqOTDf",
+        "multiple": false,
+        "name": "发货门店",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "天河店"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "客村店"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "佛山禅城店"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "越秀店"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "江南西店"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "description": "内部店铺 id（stores 表主键）",
+        "id": "fldYdWSKg0",
+        "name": "store_id",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "description": "CDP 端口（9200-9209）",
+        "id": "fldy0qDcAb",
+        "name": "端口",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "description": "内部门店名（来自 stores 表）",
+        "id": "fldNM2NiY4",
+        "name": "门店名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "平台线上展示店名",
+        "id": "fldKliswHX",
+        "name": "线上店铺名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "description": "平台门店 ID（美团 wmPoiId；京东/抖音待摸查补）",
+        "id": "fld5zBmu6R",
+        "name": "wmPoiId",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "description": "平台账号 ID（美团 acctId）",
+        "id": "fldbNbqFVn",
+        "name": "acctId",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldcsJp9xj",
+        "name": "最后摸查时间",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "description": "order_sales 该店最后有单日期（YYYY-MM-DD），断更判定依据",
+        "id": "fld2re0W8R",
+        "name": "数据最后日期",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 15
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

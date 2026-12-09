@@ -1,0 +1,106 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldPy6WJdV",
+        "name": "调用原语",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldABlT5Vl",
+        "multiple": false,
+        "name": "类型",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "巡检"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "策略"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldad8rVLT",
+        "name": "工作流标识",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldxfhsSnr",
+        "name": "步骤分解",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldztwuGf8",
+        "name": "正常流程",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldBMYN70x",
+        "id": "fldC44A85q",
+        "link_table": "tblavylPPLnrTrQv",
+        "name": "关联原语",
+        "type": "link"
+      },
+      {
+        "default_value": null,
+        "id": "fldaDlGdJB",
+        "name": "异常流程",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldxHHIcyZ",
+        "name": "任务名称",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "bidirectional": true,
+        "bidirectional_link_field_id": "fldikMD62O",
+        "id": "fldTonqtsW",
+        "link_table": "tblYXtAC37f5urlv",
+        "name": "关联处置",
+        "type": "link"
+      }
+    ],
+    "total": 9
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

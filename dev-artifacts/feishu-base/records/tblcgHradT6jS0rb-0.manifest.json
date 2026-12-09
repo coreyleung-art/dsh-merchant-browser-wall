@@ -1,0 +1,135 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblcgHradT6jS0rb",
+  "rev": 5,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 24,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblcgHradT6jS0rb-0.ndjson",
+  "record_file_size_bytes": 8544,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblcgHradT6jS0rb-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28Psju9dlur"
+    },
+    "一句话结论": {
+      "field_id": "fldIqRGDn3",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 80
+      },
+      "example": "客村今日体检正常，14 项无异常"
+    },
+    "保鲜状态": {
+      "field_id": "fld6PF7uo3",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 24,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "关联店铺": {
+      "field_id": "fldQKKpCoQ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 4
+      },
+      "example": "客村"
+    },
+    "写入时间": {
+      "field_id": "fldXlm1NLC",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 24
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "异常项数": {
+      "field_id": "fldMNdogKE",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 3,
+        "avg": 1
+      },
+      "example": 0
+    },
+    "日期": {
+      "field_id": "fldPswnfkA",
+      "field_type": "datetime",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "min": "2026-10-21T00:00:00.000+08:00",
+        "max": "2026-10-21T00:00:00.000+08:00"
+      },
+      "example": "2026-10-21T00:00:00.000+08:00"
+    },
+    "时效状态": {
+      "field_id": "fldwNT3GF9",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 24,
+        "max_length": 0
+      },
+      "hint": "All values are empty; type inference may be ambiguous. Avoid analyzing this column unless required."
+    },
+    "结论编号": {
+      "field_id": "fldPeoqQgY",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 16
+      },
+      "example": "JY-20261021-客村"
+    },
+    "置信度": {
+      "field_id": "fld461B2Zt",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "事实"
+      ]
+    },
+    "超时动作数": {
+      "field_id": "fldsPqebLp",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 2,
+        "avg": 0.7916666666666666
+      },
+      "example": 0
+    }
+  }
+}

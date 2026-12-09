@@ -1,0 +1,99 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tbl414cqZN3IKefw",
+  "rev": 9,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 17,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl414cqZN3IKefw-0.ndjson",
+  "record_file_size_bytes": 4817,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl414cqZN3IKefw-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28PVx47WqL2"
+    },
+    "关联店铺": {
+      "field_id": "fldef6nGzc",
+      "field_type": "link",
+      "physical_type": "array<struct<id string>>",
+      "stats": {
+        "empty_count": 11,
+        "max_length": 1,
+        "avg_length": 0.35294117647058826
+      },
+      "example": [
+        {
+          "id": "reczz28PVucnQBtn"
+        }
+      ]
+    },
+    "状态": {
+      "field_id": "fldEwOzys2",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "生效"
+      ]
+    },
+    "策略名称": {
+      "field_id": "fldZxQCRVg",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 11
+      },
+      "example": "不救"
+    },
+    "类型": {
+      "field_id": "fldnj3jszp",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "铁律"
+      ]
+    },
+    "要点": {
+      "field_id": "fldUAht7dK",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 139
+      },
+      "example": "停业中"
+    },
+    "适用平台": {
+      "field_id": "fldEHr81HJ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 3
+      },
+      "example": "美团"
+    }
+  }
+}

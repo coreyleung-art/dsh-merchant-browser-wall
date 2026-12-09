@@ -1,0 +1,43 @@
+{
+  "plugin": {
+    "products": 3128,
+    "storeProducts": [
+      {
+        "store_id": "mw-11",
+        "spus": 485
+      },
+      {
+        "store_id": "mw-17",
+        "spus": 542
+      },
+      {
+        "store_id": "mw-18",
+        "spus": 544
+      },
+      {
+        "store_id": "mw-19",
+        "spus": 543
+      },
+      {
+        "store_id": "mw-20",
+        "spus": 520
+      },
+      {
+        "store_id": "mw-21",
+        "spus": 494
+      }
+    ],
+    "tagRoots": 150,
+    "tagRows": 276
+  },
+  "base": {
+    "products": 3105,
+    "structureRows": 144,
+    "latestDaily": "20261021",
+    "latestOrder": "20261021"
+  },
+  "differences": {
+    "products": -23,
+    "roots": -6
+  }
+}

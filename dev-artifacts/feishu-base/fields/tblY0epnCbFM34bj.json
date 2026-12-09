@@ -1,0 +1,92 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldUsFBWv5",
+        "multiple": false,
+        "name": "处理状态",
+        "options": [
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "待处理"
+          },
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "处理中"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "已解决"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld3Lk6rBK",
+        "name": "发现时间",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fld2W4SNUx",
+        "name": "解决时间",
+        "style": {
+          "format": "yyyy/MM/dd"
+        },
+        "type": "datetime"
+      },
+      {
+        "default_value": null,
+        "id": "fld8myTJdx",
+        "name": "记录编号",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldQe7Za56",
+        "multiple": false,
+        "name": "严重程度",
+        "options": [
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "高"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "中"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "低"
+          }
+        ],
+        "type": "select"
+      }
+    ],
+    "total": 5
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

@@ -1,0 +1,664 @@
+{
+  "create_records": [
+    {
+      "能力ID": "store.start",
+      "能力名": "启动门店",
+      "平台": "meituan",
+      "类型": [
+        "control"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "store.stop",
+      "能力名": "停止门店",
+      "平台": "meituan",
+      "类型": [
+        "control"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "store.reload",
+      "能力名": "刷新页面",
+      "平台": "meituan",
+      "类型": [
+        "control"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "store.fill_login",
+      "能力名": "填充账号",
+      "平台": "meituan",
+      "类型": [
+        "control"
+      ],
+      "风险": [
+        "medium"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.list",
+      "能力名": "商品列表",
+      "平台": "meituan",
+      "类型": [
+        "read"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.detail",
+      "能力名": "商品详情",
+      "平台": "meituan",
+      "类型": [
+        "read"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.tags",
+      "能力名": "店铺分类 TagTree",
+      "平台": "meituan",
+      "类型": [
+        "read"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.tag.links",
+      "能力名": "商品-分类关联",
+      "平台": "meituan",
+      "类型": [
+        "read"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "category.tree",
+      "能力名": "平台商品类目树",
+      "平台": "meituan",
+      "类型": [
+        "read"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "discount.list",
+      "能力名": "折扣活动列表",
+      "平台": "meituan",
+      "类型": [
+        "read"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "platform.fields",
+      "能力名": "平台字段字典",
+      "平台": "meituan",
+      "类型": [
+        "read"
+      ],
+      "风险": [
+        "low"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.price.write",
+      "能力名": "改价",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "medium"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.stock.write",
+      "能力名": "改库存",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "medium"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.shelf.write",
+      "能力名": "上下架",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "medium"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.tag.write",
+      "能力名": "加入/移出店铺分类",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "medium"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.category.write",
+      "能力名": "修改平台类目",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.title.write",
+      "能力名": "修改标题",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.detail.write",
+      "能力名": "修改文字详情",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.image.write",
+      "能力名": "修改主图",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "product.delete",
+      "能力名": "删除商品",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "category.create",
+      "能力名": "新增一级分类",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "category.createChild",
+      "能力名": "新增二级分类",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "category.rename",
+      "能力名": "分类改名",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "medium"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "category.delete",
+      "能力名": "删除分类",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "category.pin",
+      "能力名": "分类置顶",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "medium"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "category.setLevel",
+      "能力名": "分类设级",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "category.sort",
+      "能力名": "分类排序",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "medium"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "tag.save",
+      "能力名": "建/改分类",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "tag.delete",
+      "能力名": "删除分类",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "tag.sort",
+      "能力名": "分类排序",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "medium"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "discount.edit",
+      "能力名": "修改活动折扣",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "discount.create",
+      "能力名": "创建折扣活动",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "contract-only"
+      ],
+      "可执行": false,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    },
+    {
+      "能力ID": "discount.offline",
+      "能力名": "活动下线",
+      "平台": "meituan",
+      "类型": [
+        "write"
+      ],
+      "风险": [
+        "high"
+      ],
+      "实现状态": [
+        "implemented"
+      ],
+      "可执行": true,
+      "验证状态": [
+        "code-verified"
+      ],
+      "关联插件": "@local/dsh-merchant-browser-wall",
+      "说明": ""
+    }
+  ]
+}

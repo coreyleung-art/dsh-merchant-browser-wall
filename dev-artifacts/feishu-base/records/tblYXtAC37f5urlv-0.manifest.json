@@ -1,0 +1,144 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblYXtAC37f5urlv",
+  "rev": 37,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 164,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblYXtAC37f5urlv-0.ndjson",
+  "record_file_size_bytes": 47355,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblYXtAC37f5urlv-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28PWbEMPZks"
+    },
+    "交叉引用": {
+      "field_id": "fldMwSUBMd",
+      "field_type": "link",
+      "physical_type": "array<struct<id string>>",
+      "stats": {
+        "empty_count": 156,
+        "max_length": 1,
+        "avg_length": 0.04878048780487805
+      },
+      "example": [
+        {
+          "id": "reczz28PWc9v2BgK"
+        }
+      ]
+    },
+    "关联SOP": {
+      "field_id": "fldikMD62O",
+      "field_type": "link",
+      "physical_type": "array<struct<id string>>",
+      "stats": {
+        "empty_count": 129,
+        "max_length": 1,
+        "avg_length": 0.21341463414634146
+      },
+      "example": [
+        {
+          "id": "reczz28PWE62HucW"
+        }
+      ]
+    },
+    "内容": {
+      "field_id": "fld5ptJGws",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 54
+      },
+      "example": "查差评"
+    },
+    "判断条件": {
+      "field_id": "fldaFzGXim",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 80,
+        "max_length": 49
+      },
+      "example": "恢复?"
+    },
+    "否分支去": {
+      "field_id": "fldYKxp07D",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 80,
+        "max_length": 6
+      },
+      "example": "S1-2"
+    },
+    "是分支去": {
+      "field_id": "fldnqkXRaP",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 22,
+        "max_length": 6
+      },
+      "example": "END"
+    },
+    "症状": {
+      "field_id": "fldqOlWtE5",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "S6停业"
+      ]
+    },
+    "节点ID": {
+      "field_id": "fldvOUiSjH",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 6
+      },
+      "example": "S1-1"
+    },
+    "节点类型": {
+      "field_id": "flduxcAGnt",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "检查"
+      ]
+    },
+    "调用原语": {
+      "field_id": "fldwXT7lW6",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 33,
+        "max_length": 23
+      },
+      "example": "见S8"
+    }
+  }
+}

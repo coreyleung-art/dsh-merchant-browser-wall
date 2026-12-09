@@ -1,0 +1,8 @@
+[
+  {"name":"变更单号","type":"text"},
+  {"name":"变更内容","type":"text"},
+  {"name":"原因","type":"text"},
+  {"name":"回滚点","type":"text"},
+  {"name":"状态","type":"select","multiple":false,"options":[{"name":"已登记"},{"name":"已执行"},{"name":"已验证"}]},
+  {"name":"通道","type":"select","multiple":false,"options":[{"name":"manual-plugin"},{"name":"capability"},{"name":"document"},{"name":"feishu"}]}
+]

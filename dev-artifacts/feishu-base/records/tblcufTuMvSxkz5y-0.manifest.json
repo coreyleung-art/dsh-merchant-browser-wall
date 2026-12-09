@@ -1,0 +1,111 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tblcufTuMvSxkz5y",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 7,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblcufTuMvSxkz5y-0.ndjson",
+  "record_file_size_bytes": 3710,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tblcufTuMvSxkz5y-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28Qdyj0wNSe"
+    },
+    "数值口径": {
+      "field_id": "fldML1OJqw",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 34
+      },
+      "example": "近N日销量（sales_qty）"
+    },
+    "数值名": {
+      "field_id": "fldG5eZxyK",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 9
+      },
+      "example": "点击率"
+    },
+    "来源原语/工作流": {
+      "field_id": "fldDbEHa1A",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 42
+      },
+      "example": "product-funnel-collect.js"
+    },
+    "来源按钮/操作": {
+      "field_id": "flday51HPm",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 50
+      },
+      "example": "数据总览显示总商品数"
+    },
+    "来源页面": {
+      "field_id": "fldVPyVWUT",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 24
+      },
+      "example": "商品明细「销量」列"
+    },
+    "状态": {
+      "field_id": "fldWApKYKi",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "已锚定"
+      ]
+    },
+    "飞书子页面链接": {
+      "field_id": "fldX6LFZJn",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 53
+      },
+      "example": "https://my.feishu.cn/docx/I3eAdi1FJoxWNIxo6UKcpjwFnMb"
+    },
+    "验证方法": {
+      "field_id": "fldWNbleLQ",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 52
+      },
+      "example": "采集 count 与 total_reported 一致（486=486）"
+    }
+  }
+}

@@ -1,0 +1,1415 @@
+{
+  "create_records": [
+    {
+      "原语ID": "apply_status_check",
+      "名称": "报名状态权威核查（enterTime判定）",
+      "平台": "跨平台",
+      "风险": [
+        "只读"
+      ],
+      "域": "其他",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTaFOc",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "chat_records_query",
+      "名称": "聊天记录库查询",
+      "平台": "跨平台",
+      "风险": [
+        "只读"
+      ],
+      "域": "IM客服",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTb5mL",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "festival_pipeline",
+      "名称": "节日备货流水线（价格雷达+成本核算+报名核查+款式BOM）",
+      "平台": "跨平台",
+      "风险": [
+        "只读"
+      ],
+      "域": "其他",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTakGQ",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "l1_validate",
+      "名称": "rule-judge L1 schema 校验器（动作契约校验）",
+      "平台": "跨平台",
+      "风险": [
+        "只读"
+      ],
+      "域": "其他",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbF41",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "message_registry_scan",
+      "名称": "消息数据登记扫描",
+      "平台": "跨平台",
+      "风险": [
+        "只读"
+      ],
+      "域": "IM客服",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTawb8",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "promo_batch_plan",
+      "名称": "大促联动批量计划",
+      "平台": "跨平台",
+      "风险": [
+        "只读"
+      ],
+      "域": "营销活动",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTYQcq",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "verify_registry",
+      "名称": "全原语状态判定器（verify+反向用例自检）",
+      "平台": "跨平台",
+      "风险": [
+        "只读"
+      ],
+      "域": "其他",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZPiC",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "accept",
+      "名称": "接单",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "订单售后",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbn9H",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "activity_query",
+      "名称": "营销活动查询 [执行侧:老登]",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "营销活动",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "discount.list",
+      "Base记录ID": "reczz28PUXyTYuf6",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "alerts_handle",
+      "名称": "告警处理",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "平台治理",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbtfu",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "bill_deduction_detail",
+      "名称": "账单扣项分项（扣点构成唯一来源）",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbnWa",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "bill_reconcile",
+      "名称": "账单对账查询（商家实收唯一来源）",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTYsKH",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "change_price",
+      "名称": "改价",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "商品",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.price.write",
+      "Base记录ID": "reczz28PUXyTYrJP",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "chrome_session",
+      "名称": "单店串行 Chrome 会话（用完即关·缓存保留）",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "门店运行时",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "store.start",
+      "Base记录ID": "reczz28PUXyTbNGK",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "close_store",
+      "名称": "关店（休息中）",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "门店运行时",
+      "决策": [
+        "gated-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZ7KF",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "customer_need_classify",
+      "名称": "客户诉求分类",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "分类",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTcEOm",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "desk_status",
+      "名称": "桌态状态",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "其他",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTb9Na",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "edit_discount",
+      "名称": "改活动折扣",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "营销活动",
+      "决策": [
+        "adopt-contract-only"
+      ],
+      "映射动作": "discount.edit",
+      "Base记录ID": "reczz28PUXyTaJAr",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "export_products",
+      "名称": "商品导出(下载全部)",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "商品",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZYkC",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "export_report",
+      "名称": "报表/财务导出",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTYoaE",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "finance_export",
+      "名称": "门店财务明细导出（商家实收口径）",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTYQgx",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "fulfillment_duration",
+      "名称": "配送履约时长查询",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "其他",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZVTV",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "im_backlog",
+      "名称": "IM积压会话",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "IM客服",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZLxI",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "im_overdue",
+      "名称": "IM超时监控",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "IM客服",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbBMg",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "im_send",
+      "名称": "客服消息发送",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "IM客服",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTa0Er",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "im_session_handle",
+      "名称": "IM会话处理",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "IM客服",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTb7d7",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "im_timeout",
+      "名称": "IM回复时效统计",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "IM客服",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTYycA",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "im_window_fix",
+      "名称": "IM工作台窗口修复",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "IM客服",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTaDTx",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "import_products",
+      "名称": "商品导入(Excel批量新建)",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "商品",
+      "决策": [
+        "gated-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZzmU",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "income_reconcile",
+      "名称": "双口径到手率对照",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZapQ",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "main_page_ensure",
+      "名称": "商家版主页面巡检修复",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "其他",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTYOBL",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "mosaic_refresh",
+      "名称": "聚合数据刷新",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "其他",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbf3p",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "navigate",
+      "名称": "页面跳转",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "门店运行时",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTYcnE",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "off_shelf",
+      "名称": "商品下架",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "商品",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.shelf.write",
+      "Base记录ID": "reczz28PUXyTcEMa",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "on_shelf",
+      "名称": "商品上架",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "商品",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.shelf.write",
+      "Base记录ID": "reczz28PUXyTaNAM",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "open_store",
+      "名称": "开店（营业中）",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "门店运行时",
+      "决策": [
+        "gated-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbXuu",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "order_frequency",
+      "名称": "进单频率查询（超时告警）",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "订单售后",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbuuC",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "platform_notice_extract",
+      "名称": "平台消息中心提取",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "IM客服",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTblhc",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "price_analysis",
+      "名称": "价格策略分析（锚定/大促抬价/SKU/时间维度）",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "商品",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZedP",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "product_batch_downshelf",
+      "名称": "批量下架 [执行侧:老登]",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "商品",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.shelf.write",
+      "Base记录ID": "reczz28PUXyTYUZm",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "product_batch_stock",
+      "名称": "批量修改库存 [执行侧:老登]",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "商品",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.stock.write",
+      "Base记录ID": "reczz28PUXyTYLRQ",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "product_batch_upshelf",
+      "名称": "批量上架 [执行侧:老登]",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "商品",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.shelf.write",
+      "Base记录ID": "reczz28PUXyTafXw",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "product_download",
+      "名称": "商品销售订单数据导出",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "商品",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZnjs",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "product_list_query",
+      "名称": "商品列表查询",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "商品",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.list",
+      "Base记录ID": "reczz28PUXyTbExz",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "product_traffic_detail",
+      "名称": "商品级曝光明细采集",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "商品",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZucp",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "promo_rehearsal",
+      "名称": "大促节奏预演",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "营销活动",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbXxs",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "query_discounts",
+      "名称": "查询折扣活动列表",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "营销活动",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "discount.list",
+      "Base记录ID": "reczz28PUXyTZKgn",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "query_orders",
+      "名称": "查询待处理订单",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "订单售后",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTYf2c",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "reject",
+      "名称": "拒单",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "订单售后",
+      "决策": [
+        "gated-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbuna",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "reply_refund",
+      "名称": "售后回复（退款/投诉）",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "订单售后",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTarSe",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "reply_review",
+      "名称": "评价回复",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "评价",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTboo4",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "reply_template_recommend",
+      "名称": "话术模板推荐",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "其他",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTYm45",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_afterSalesOrderDetails",
+      "名称": "报表导出·售后订单数据",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "订单售后",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTYpPb",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_deliveryFee",
+      "名称": "报表导出·配送费用数据",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZuxA",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_evaluate",
+      "名称": "报表导出·评价数据",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "评价",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTc5Of",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_hotSaleClassify",
+      "名称": "报表导出·商品分类销售",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "分类",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZ7h2",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_hotSaleSingle",
+      "名称": "报表导出·商品销售",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "商品",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZqqQ",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_order",
+      "名称": "报表导出·问题订单数据",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "订单售后",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbBrh",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_poiDataDetail",
+      "名称": "报表导出·门店成交明细",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZyX4",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_poiFinanceDetail",
+      "名称": "报表导出·门店财务明细",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTc5CL",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_poiTrafficDetail",
+      "名称": "报表导出·门店流量明细(旧)",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTaYoB",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_product",
+      "名称": "报表导出·商品数据",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "商品",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTaXKG",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_trafficChannelDetail",
+      "名称": "报表导出·流量渠道明细(新)",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTaNE9",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "report_export_trafficDetail",
+      "名称": "报表导出·流量明细(新)",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "财务报表",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZVlp",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "resource_check",
+      "名称": "资源监控（并发决策依据）",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "其他",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTbFLj",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "return_photos_extract",
+      "名称": "客服返图提取+反馈登记",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "IM客服",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZnd2",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "review_query",
+      "名称": "评价查询",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "评价",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTZrHa",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "review_scrape",
+      "名称": "评价抓取（DOM法·含回复状态）",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "评价",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTabz4",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "store_health_card",
+      "名称": "门店健康度卡",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "门店运行时",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTa2Pt",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "violation_list",
+      "名称": "违规列表查询",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "平台治理",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTahRx",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "window_bounds",
+      "名称": "窗口精确定位与置前",
+      "平台": "美团",
+      "风险": [
+        "低"
+      ],
+      "域": "门店运行时",
+      "决策": [
+        "contract-candidate"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PUXyTcL1O",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "activity_list_query",
+      "名称": "报名活动列表查询",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "营销活动",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PfKD8TCMU",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "activity_type_query",
+      "名称": "活动类型枚举查询",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "营销活动",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28PfKD8SIP3",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "discount_create",
+      "名称": "创建折扣活动",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "营销活动",
+      "决策": [
+        "adopt-contract-only"
+      ],
+      "映射动作": "discount.create",
+      "Base记录ID": "reczz28PfjQcrrQI",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "batchUpdateMultiTag",
+      "名称": "批量修改商品店内分类(增/删/换)",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "分类",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.tag.write",
+      "Base记录ID": "reczz28R6x6xSmdB",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "tagList",
+      "名称": "读店铺完整分类树(含二级和商品数)",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "分类",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.tags",
+      "Base记录ID": "reczz28R6x6xQgGa",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "batchSaveTags",
+      "名称": "建/改分类(支持一次建一级+多个二级)",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "分类",
+      "决策": [
+        "adopt-contract-only"
+      ],
+      "映射动作": "tag.save",
+      "Base记录ID": "reczz28R6x6xT8US",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "tag/delete",
+      "名称": "删分类(type=2只删分类,type=1连商品删)",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "分类",
+      "决策": [
+        "adopt-contract-only"
+      ],
+      "映射动作": "tag.delete",
+      "Base记录ID": "reczz28R6x6xU7kv",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "batchUpdateTagSequence",
+      "名称": "重排分类顺序(注意前缀是food/w不是retail/w)",
+      "平台": "美团",
+      "风险": [
+        "高"
+      ],
+      "域": "分类",
+      "决策": [
+        "adopt-contract-only"
+      ],
+      "映射动作": "tag.sort",
+      "Base记录ID": "reczz28R6x6xTwgz",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "searchListPageNew",
+      "名称": "读商品列表(含标签/销量/价格)",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "商品",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.list",
+      "Base记录ID": "reczz28R6x6xSCos",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "uniDetail",
+      "名称": "读单个商品完整详情(含类目属性:色系/枝数朵数/适用人群)",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "商品",
+      "决策": [
+        "adopt-implemented"
+      ],
+      "映射动作": "product.detail",
+      "Base记录ID": "reczz28R6x6xRZjr",
+      "状态": [
+        "mapped"
+      ]
+    },
+    {
+      "原语ID": "listPageModel",
+      "名称": "读平台配置(分类上限/多标签上限等)",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "分类",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28R6x6xRkwe",
+      "状态": [
+        "unmapped"
+      ]
+    },
+    {
+      "原语ID": "H5guard.sign",
+      "名称": "API签名(所有业务API必须签名否则403,必须在主世界执行)",
+      "平台": "美团",
+      "风险": [
+        "只读"
+      ],
+      "域": "其他",
+      "决策": [
+        "defer-read"
+      ],
+      "映射动作": "",
+      "Base记录ID": "reczz28R6x6xSm2B",
+      "状态": [
+        "unmapped"
+      ]
+    }
+  ]
+}

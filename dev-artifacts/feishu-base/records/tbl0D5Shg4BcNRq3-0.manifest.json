@@ -1,0 +1,187 @@
+{
+  "manifest_version": "v1",
+  "format": "ndjson",
+  "base_token": "QyJdbMK7PaL4O2sJIhpcgndQnEh",
+  "table_id": "tbl0D5Shg4BcNRq3",
+  "rev": 1,
+  "timezone": "Asia/Shanghai",
+  "query_context": {
+    "field_scope": "all_fields",
+    "record_scope": "all_records"
+  },
+  "requested_limit": 2000,
+  "records_count": 1,
+  "page_count": 1,
+  "has_more": false,
+  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl0D5Shg4BcNRq3-0.ndjson",
+  "record_file_size_bytes": 372,
+  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl0D5Shg4BcNRq3-0.manifest.json",
+  "columns": {
+    "record_id": {
+      "physical_type": "string",
+      "stats": {
+        "max_length": 16
+      },
+      "example": "reczz28Qf93n1f3Q"
+    },
+    "runId": {
+      "field_id": "fldXwpIWDl",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 20
+      },
+      "example": "RUN-20261023T081000Z"
+    },
+    "下滑变化": {
+      "field_id": "fldrcARToj",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 20,
+        "max": 20,
+        "avg": 20
+      },
+      "example": 20
+    },
+    "告警等级": {
+      "field_id": "flde9swtqn",
+      "field_type": "select",
+      "physical_type": "array<string>",
+      "stats": {
+        "empty_count": 0,
+        "max_length": 1,
+        "avg_length": 1
+      },
+      "example": [
+        "警告"
+      ]
+    },
+    "周期天数": {
+      "field_id": "fldOOTGfQb",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 30,
+        "max": 30,
+        "avg": 30
+      },
+      "example": 30
+    },
+    "备注": {
+      "field_id": "fldHeSr3ac",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 28
+      },
+      "example": "486全量采集，sales ring 47条，下滑20个"
+    },
+    "崩降数": {
+      "field_id": "fldP0CehZt",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 2,
+        "max": 2,
+        "avg": 2
+      },
+      "example": 2
+    },
+    "总下滑数": {
+      "field_id": "fld663VoJN",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 20,
+        "max": 20,
+        "avg": 20
+      },
+      "example": 20
+    },
+    "日期": {
+      "field_id": "fldmbct4Ca",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 10
+      },
+      "example": "2026-10-23"
+    },
+    "昨日总下滑数": {
+      "field_id": "flda9u7QYP",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 0,
+        "max": 0,
+        "avg": 0
+      },
+      "example": 0
+    },
+    "深降数": {
+      "field_id": "fldrpxniib",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 12,
+        "max": 12,
+        "avg": 12
+      },
+      "example": 12
+    },
+    "轻降数": {
+      "field_id": "fld1XNSPuK",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 6,
+        "max": 6,
+        "avg": 6
+      },
+      "example": 6
+    },
+    "采集覆盖率": {
+      "field_id": "fldJmurpy6",
+      "field_type": "number",
+      "physical_type": "number|null",
+      "stats": {
+        "null_count": 0,
+        "min": 100,
+        "max": 100,
+        "avg": 100
+      },
+      "example": 100
+    },
+    "门店ID": {
+      "field_id": "fldzzPvlXV",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 8
+      },
+      "example": "32768686"
+    },
+    "门店名": {
+      "field_id": "fldp6SEA74",
+      "field_type": "text",
+      "physical_type": "string|null",
+      "stats": {
+        "null_count": 0,
+        "max_length": 7
+      },
+      "example": "初蘅（天河店）"
+    }
+  }
+}

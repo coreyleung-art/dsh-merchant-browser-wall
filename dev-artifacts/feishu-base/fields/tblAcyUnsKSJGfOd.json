@@ -1,0 +1,279 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldfBYANY3",
+        "name": "建议",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldi3DPPnz",
+        "name": "点击人数",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fld4rKJowP",
+        "name": "主表图片",
+        "select": "图片",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "default_value": null,
+        "id": "fldlsDfseA",
+        "multiple": false,
+        "name": "档位",
+        "options": [
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "严格低效(\u003c1%)"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "低效有动销(\u003c3%)"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "有曝光零成交"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fldxSNDLMT",
+        "name": "主表价格",
+        "select": "价格",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "default_value": null,
+        "id": "fldcG46ypZ",
+        "name": "门店ID",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldlDAyeOw",
+        "name": "runId",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldvl73i2I",
+        "name": "pcode",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "id": "fld0Fv3pkn",
+        "name": "创建时间",
+        "style": {
+          "format": "yyyy/MM/dd HH:mm"
+        },
+        "type": "created_at"
+      },
+      {
+        "default_value": null,
+        "id": "fldzzWoAQC",
+        "name": "门店名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "id": "fldFCTQqBc",
+        "name": "最后更新时间",
+        "style": {
+          "format": "yyyy/MM/dd HH:mm"
+        },
+        "type": "updated_at"
+      },
+      {
+        "default_value": null,
+        "id": "fldd714n9p",
+        "name": "点击率",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "flddplNLyG",
+        "name": "销量",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "default_value": null,
+        "id": "fldkfoQYHi",
+        "name": "日期",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fldMLI79h2",
+        "name": "主表件数",
+        "select": "件数",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "default_value": null,
+        "id": "fld4Z4K8A1",
+        "name": "曝光人数",
+        "style": {
+          "percentage": false,
+          "precision": 2,
+          "thousands_separator": false,
+          "type": "plain"
+        },
+        "type": "number"
+      },
+      {
+        "aggregate": "raw_value",
+        "from": "全量商品主表",
+        "id": "fld24ZXz9D",
+        "name": "主表商品名",
+        "select": "商品名",
+        "type": "lookup",
+        "where": {
+          "conditions": [
+            [
+              "spuId",
+              "==",
+              {
+                "field": "spuId",
+                "type": "field_ref"
+              }
+            ]
+          ],
+          "logic": "and"
+        }
+      },
+      {
+        "default_value": null,
+        "id": "fldCEWEFnX",
+        "name": "商品名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldq6tCSe0",
+        "name": "统计区间",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldGR1Kn25",
+        "name": "spuId",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldz4nhKDk",
+        "name": "唯一键",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      }
+    ],
+    "total": 21
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

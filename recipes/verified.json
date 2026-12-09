@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "kind": "dangban-primitive-recipe-verifications",
+  "updatedAt": "2026-11-04",
+  "note": "只记录已用真实登录态验证过的原语→配方映射；配方本体在 wall-core.js 的 DEFAULT_PLATFORM_RECIPES。",
+  "verified": [
+    {
+      "primitive": "product_list_query",
+      "recipePage": "product-list",
+      "platform": "meituan",
+      "verifiedAt": "2026-11-03",
+      "verifiedOn": "sample-store / 美团-示例店",
+      "fields": [
+        "productTotal",
+        "productPageCount",
+        "productName0",
+        "productSellCount0",
+        "productStatus0",
+        "productPrice0",
+        "productStock0",
+        "productCategory0"
+      ],
+      "evidence": "sample data verified"
+    },
+    {
+      "primitive": "activity_query",
+      "recipePage": "activity-list",
+      "platform": "meituan",
+      "verifiedAt": "2026-11-04",
+      "verifiedOn": "sample-store / 美团-示例店",
+      "fields": [
+        "activityTotal",
+        "activityCount",
+        "activityFirstId",
+        "activityFirstName",
+        "activityFirstType",
+        "activityFirstStatus",
+        "activityFirstEndTime",
+        "activityAppliedTotal",
+        "activityOverdue",
+        "activitySpecialCount"
+      ],
+      "evidence": "sample data verified"
+    },
+    {
+      "primitive": "bill_reconcile",
+      "recipePage": "bill-reconciliation",
+      "platform": "meituan",
+      "verifiedAt": "2026-11-04",
+      "verifiedOn": "sample-store / 美团-示例店",
+      "fields": [
+        "accountBalance",
+        "settlementPeriodDays",
+        "pendingNextSettleDate",
+        "pendingNextAmount",
+        "settledLatestDate"
+      ],
+      "evidence": "sample data verified",
+      "note": "原语是 module（DOM 取数）；本配方用页面文本正则提取，避免复制其点击逻辑。"
+    },
+    {
+      "primitive": "review_query / review_scrape",
+      "recipePage": "review-overview",
+      "platform": "meituan",
+      "verifiedAt": "2026-11-04",
+      "verifiedOn": "sample-store / 美团-示例店",
+      "fields": [
+        "reviewTotal",
+        "reviewBizScore",
+        "reviewTasteScore",
+        "reviewQualityScore",
+        "reviewPackScore",
+        "reviewDeliveryScore",
+        "reviewAvgDeliveryTime",
+        "reviewGoodCount",
+        "reviewMidCount",
+        "reviewBadCount",
+        "reviewUnrepliedMidBad",
+        "reviewUnreportedMidBad",
+        "reviewListTotal",
+        "reviewListPageCount"
+      ],
+      "evidence": "sample data verified",
+      "note": "原语是 module（lib/review-scrape.js + lib/review.js）；配方改用页面加载后自动触发的 4 个评论接口，无需点击。"
+    },
+    {
+      "primitive": "platform_notice_extract",
+      "recipePage": "notice-summary",
+      "platform": "meituan",
+      "verifiedAt": "2026-11-04",
+      "verifiedOn": "sample-store / 美团-示例店",
+      "fields": [
+        "noticeUnreadCount",
+        "noticeFirstTitle",
+        "noticeFirstBody"
+      ],
+      "evidence": "sample data verified",
+      "note": "原语需要点开 notice-box 抽屉；本配方只取首页可见摘要。完整抽屉见 notice-center。"
+    },
+    {
+      "primitive": "platform_notice_extract",
+      "recipePage": "notice-center",
+      "platform": "meituan",
+      "verifiedAt": "2026-11-04",
+      "verifiedOn": "sample-store / 美团-示例店",
+      "fields": [
+        "noticeCenterUnread",
+        "noticeCenterTotal",
+        "noticeCenterListCount",
+        "noticeCenterFirstTitle",
+        "noticeCenterFirstContent",
+        "noticeCenterFirstCategory",
+        "noticeCenterFirstTag",
+        "noticeCenterFirstTime",
+        "noticeCenterFirstRead",
+        "noticeCenterCategoryCount",
+        "noticeCenterFirstCategoryUnread"
+      ],
+      "evidence": "sample data verified",
+      "note": "新增配方前置点击能力：steps=[{type:'click',selector:'.operation-area .notice-box'}]，点击后捕获 internal/list/v2 与 unread/count。"
+    },
+    {
+      "primitive": "violation_list",
+      "recipePage": "violation-list",
+      "platform": "meituan",
+      "verifiedAt": "2026-11-04",
+      "verifiedOn": "sample-store / 美团-示例店",
+      "fields": [
+        "violationTotal",
+        "violationPageCount",
+        "violationFirstId",
+        "violationFirstRule",
+        "violationFirstScene",
+        "violationFirstReason",
+        "violationFirstLevel",
+        "violationFirstTime",
+        "violationFirstAction",
+        "violationFirstAppeal",
+        "violationUnread",
+        "violationPending",
+        "violationAll",
+        "violationAppealPending",
+        "violationSceneCount"
+      ],
+      "evidence": "sample data verified",
+      "note": "违规页自动加载 violation/list、statistics、scene/list，无需点击。"
+    }
+  ]
+}

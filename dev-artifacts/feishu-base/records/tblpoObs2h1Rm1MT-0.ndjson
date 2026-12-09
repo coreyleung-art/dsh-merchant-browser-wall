@@ -1,0 +1,7 @@
+{"record_id":"reczz28QMgxKE5z6","事故背景":"残留脚本占store2 CDP导致天河初蘅被控固定页面","插件":"dsh-plugin-cleanup-gate","文档":"MTM-工作收尾结构门","状态":["已建立"],"约束":"收尾必杀残留+释放CDP+恢复页面，漏收尾→GATE_CLEANUP_INCOMPLETE","门名":"工作收尾门"}
+{"record_id":"reczz28QMgxKD40x","事故背景":"越秀执行+泛化A簇4店","插件":"dsh-plugin-flight-gate","文档":"MTM-飞行手册规则手册","状态":["已建立"],"约束":"register缺objective/plan/verify→GATE_MISSING_FIELD","门名":"飞行轮次门"}
+{"record_id":"reczz28QMgxKDCkJ","事故背景":"每单限购不限购+库存999统一策略","插件":"dsh-plugin-strategy-gate","文档":"MTM-商品调整统一策略","状态":["已建立"],"约束":"策略项/颗粒度/值域三层枚举","门名":"策略结构门"}
+{"record_id":"reczz28QMgxKBNNM","事故背景":"反复CDP现查wmPoiId浪费token","插件":"dsh-plugin-store-info-gate","文档":"MTM-门店信息查找结构门","状态":["已建立"],"约束":"优先查已有登记，现查CDP前查完前4源","门名":"门店信息查找门"}
+{"record_id":"reczz28QNKViHZLB","事故背景":"observe-bad-review.js常驻占江南西9203 CDP，用户手动点不动","插件":"（架构原则，纳入 cleanup-gate 约束）","文档":"MTM-无常驻占用铁律","状态":["已建立"],"约束":"所有插件脚本做完了就退，不常驻占CDP/端口/锁；唯一常驻=面板锚定策略开关，开了自动化的到点cron激活执行","门名":"无常驻铁律"}
+{"record_id":"reczz28QNMLhyXOF","事故背景":"observe-bad-review.js常驻占江南西9203","插件":"dsh-plugin-no-resident-gate","文档":"MTM-无常驻占用铁律","状态":["已建立"],"约束":"执行模式冻结枚举(一次性/到点激活/常驻守护)，禁止常驻守护+长期占CDP","门名":"无常驻占用门"}
+{"record_id":"reczz28R6ww6VAOA","事故背景":"2026-10-24 误把用户月度运营位「10月新品」当旧分类残留删除,用户阻止并要求恢复。教训:0商品不等于无用,运营位即使空着也有价值","插件":"product-category-crud-primitives","文档":"~/meituan-multi/docs/MTM-商品分类体系-完整沉淀-20261024.md","状态":[],"约束":"①删分类前必须确认商品数为0(否则商品会掉进未分类且树里不可见) ②opType=3移出需商品留至少1分类否则整批失败 ③batchSaveTags的subTags是追加不是替换,改二级要单独删旧 ④一级分类上限25(含未分类),建新分类前先腾位 ⑤0商品分类不等于无用(运营位如10月新品),删前必须问用户","门名":"商品分类操作结构门"}

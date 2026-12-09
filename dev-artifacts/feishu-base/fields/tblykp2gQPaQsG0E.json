@@ -1,0 +1,166 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldClB6sv6",
+        "name": "sha16",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldt7TeQYJ",
+        "multiple": false,
+        "name": "翻页等级",
+        "options": [
+          {
+            "hue": "Lime",
+            "lightness": "Lighter",
+            "name": "T1"
+          },
+          {
+            "hue": "Gray",
+            "lightness": "Lighter",
+            "name": "T2"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "T3"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "T4"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "—"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fld72wh0Jn",
+        "name": "目标页",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldjhoNZKp",
+        "name": "版本",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldvGp4JEc",
+        "name": "采集器",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld65oee4Z",
+        "name": "参数",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldn2bbZ6F",
+        "name": "校验",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld8Z3KKf2",
+        "name": "工作流名称",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fld0bVzhRN",
+        "name": "备注",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldT1HY7Lz",
+        "name": "工作流标识",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldT3N3Qsw",
+        "multiple": false,
+        "name": "状态",
+        "options": [
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "达标"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "待改"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "退役候选"
+          },
+          {
+            "hue": "Turquoise",
+            "lightness": "Lighter",
+            "name": "待建"
+          },
+          {
+            "hue": "Green",
+            "lightness": "Lighter",
+            "name": "非采集器"
+          }
+        ],
+        "type": "select"
+      }
+    ],
+    "total": 11
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+﻿{
+  "ok": true,
+  "identity": "user",
+  "data": {
+    "fields": [
+      {
+        "default_value": null,
+        "id": "fldAA6S29B",
+        "multiple": false,
+        "name": "承载方式",
+        "options": [
+          {
+            "hue": "Wathet",
+            "lightness": "Lighter",
+            "name": "内部"
+          },
+          {
+            "hue": "Blue",
+            "lightness": "Lighter",
+            "name": "iframe"
+          },
+          {
+            "hue": "Red",
+            "lightness": "Lighter",
+            "name": "新窗"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "待验证"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldeLERVIP",
+        "name": "父菜单",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldeL5u98F",
+        "name": "URL",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldycATkLt",
+        "name": "菜单名",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldsv1w7Rt",
+        "name": "dataKey",
+        "style": {
+          "type": "plain"
+        },
+        "type": "text"
+      },
+      {
+        "default_value": null,
+        "id": "fldFsvkAIp",
+        "multiple": false,
+        "name": "跳转类型",
+        "options": [
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "跳转"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "展开"
+          },
+          {
+            "hue": "Orange",
+            "lightness": "Lighter",
+            "name": "外部"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldFQz4aYQ",
+        "multiple": false,
+        "name": "层级",
+        "options": [
+          {
+            "hue": "Yellow",
+            "lightness": "Lighter",
+            "name": "一级"
+          },
+          {
+            "hue": "Purple",
+            "lightness": "Lighter",
+            "name": "二级"
+          }
+        ],
+        "type": "select"
+      },
+      {
+        "default_value": null,
+        "id": "fldZKlsdwz",
+        "multiple": false,
+        "name": "实测状态",
+        "options": [
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "已实测"
+          },
+          {
+            "hue": "Carmine",
+            "lightness": "Lighter",
+            "name": "待验证"
+          }
+        ],
+        "type": "select"
+      }
+    ],
+    "total": 8
+  },
+  "_notice": {
+    "update": {
+      "command": "lark-cli update",
+      "current": "1.0.98",
+      "latest": "1.0.99",
+      "message": "lark-cli 1.0.99 available, current 1.0.98, run: lark-cli update"
+    }
+  }
+}
