@@ -1,8 +1,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 
-const dir = 'C:/Users/LENOVO/.dsh/profiles/desktop/merchant-browser-wall'
-const archive = 'C:/Users/LENOVO/Documents/deepseek-harness/default-workspace/merchant-browser-wall/dev-artifacts'
+const dir = 'C:/Users/YOUR_USERNAME/.dsh/profiles/desktop/merchant-browser-wall'
+const archive = 'C:/Users/YOUR_USERNAME/Documents/deepseek-harness/default-workspace/merchant-browser-wall/dev-artifacts'
 fs.mkdirSync(archive, { recursive: true })
 for (const name of ['product-plans.json', 'product-rules.json']) {
   const file = path.join(dir, name)

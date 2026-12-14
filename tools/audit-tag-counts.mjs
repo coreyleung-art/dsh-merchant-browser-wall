@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
-const db = new DatabaseSync('C:/Users/LENOVO/.dsh/profiles/desktop/merchant-browser-wall/product.db')
+const db = new DatabaseSync('C:/Users/YOUR_USERNAME/.dsh/profiles/desktop/merchant-browser-wall/product.db')
 const rows = db.prepare(`
   select t.store_id, t.name, t.product_count, count(distinct l.spu_id) as links
   from store_tag t

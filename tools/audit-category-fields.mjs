@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
-const db = new DatabaseSync('C:/Users/LENOVO/.dsh/profiles/desktop/merchant-browser-wall/platform.db')
+const db = new DatabaseSync('C:/Users/YOUR_USERNAME/.dsh/profiles/desktop/merchant-browser-wall/platform.db')
 const row = db.prepare("select raw_json from platform_entity where entity_type = 'product_detail' limit 1").get()
 if (!row) {
   console.log('no product_detail')

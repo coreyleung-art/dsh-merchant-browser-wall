@@ -11,7 +11,7 @@ function rows(tableId) {
   }
   return out
 }
-const db = new DatabaseSync('C:/Users/LENOVO/.dsh/profiles/desktop/merchant-browser-wall/product.db')
+const db = new DatabaseSync('C:/Users/YOUR_USERNAME/.dsh/profiles/desktop/merchant-browser-wall/product.db')
 const productCounts = db.prepare('select store_id, count(*) as spus from product_spu group by store_id order by store_id').all()
 const tagCounts = db.prepare('select store_id, count(*) as tags, sum(case when parent_id = 0 then 1 else 0 end) as roots from store_tag group by store_id order by store_id').all()
 const pluginProducts = productCounts.reduce((sum, row) => sum + Number(row.spus || 0), 0)

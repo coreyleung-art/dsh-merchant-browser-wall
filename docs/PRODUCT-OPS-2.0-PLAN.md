@@ -1146,7 +1146,7 @@ SKU 规格写入
 
 证据：
 
-[blocked 展开](C:\Users\LENOVO\Documents\deepseek-harness\default-workspace\.mwall-dev\ui-blocked-8.png)
+[blocked 展开](C:\Users\YOUR_USERNAME\Documents\deepseek-harness\default-workspace\.mwall-dev\ui-blocked-8.png)
 
 结论：
 
@@ -1194,7 +1194,7 @@ P5 全字段抽屉 UI 完整回归
 
 证据：
 
-[全字段抽屉](C:\Users\LENOVO\Documents\deepseek-harness\default-workspace\.mwall-dev\ui-fullfield-6.png)
+[全字段抽屉](C:\Users\YOUR_USERNAME\Documents\deepseek-harness\default-workspace\.mwall-dev\ui-fullfield-6.png)
 
 结论：
 

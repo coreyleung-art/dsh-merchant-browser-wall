@@ -234,7 +234,7 @@ P0 只做自动打开/绑定/状态，**不渲染 IM 画面、不做输入路由
   "name": "示例发货门店",
   "address": "示例地址",
   "contact": "示例联系人",
-  "phone": "13800000000",
+  "phone": "1XXXXXXXXXX",
   "remark": "示例备注",
   "channelCount": 2,                  // 挂载到该门店的渠道账号数量
   "createdAt": 0,

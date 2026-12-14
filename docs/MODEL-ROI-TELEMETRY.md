@@ -144,7 +144,7 @@ start_at / end_at 必填
 来源：
 
 ```text
-C:\Users\LENOVO\.dsh\profiles\desktop\api-router\usage\*.jsonl
+C:\Users\YOUR_USERNAME\.dsh\profiles\desktop\api-router\usage\*.jsonl
 ```
 
 字段：

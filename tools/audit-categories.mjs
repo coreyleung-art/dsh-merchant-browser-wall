@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
-const db = new DatabaseSync('C:/Users/LENOVO/.dsh/profiles/desktop/merchant-browser-wall/product.db')
+const db = new DatabaseSync('C:/Users/YOUR_USERNAME/.dsh/profiles/desktop/merchant-browser-wall/product.db')
 const stores = db.prepare('select s.store_id, count(distinct s.spu_id) spu, count(*) sku, count(distinct p.category) categories from product_sku s join product_spu p on p.store_id=s.store_id and p.spu_id=s.spu_id group by s.store_id').all()
 console.log('STORES', stores)
 for (const store of stores) {

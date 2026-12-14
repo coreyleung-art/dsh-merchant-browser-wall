@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
-const base = 'C:/Users/LENOVO/.dsh/profiles/desktop/merchant-browser-wall/'
+const base = 'C:/Users/YOUR_USERNAME/.dsh/profiles/desktop/merchant-browser-wall/'
 const p = new DatabaseSync(base + 'product.db')
 const d = new DatabaseSync(base + 'discount.db')
 const pl = new DatabaseSync(base + 'platform.db')

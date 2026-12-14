@@ -3,7 +3,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { ProductStore } from '../product-db.js'
 
-const source = 'C:/Users/LENOVO/.dsh/profiles/desktop/merchant-browser-wall/product.db'
+const source = 'C:/Users/YOUR_USERNAME/.dsh/profiles/desktop/merchant-browser-wall/product.db'
 const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'mw-canonical-'))
 const file = path.join(dir, 'product.db')
 fs.copyFileSync(source, file)

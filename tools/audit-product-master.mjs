@@ -1,5 +1,5 @@
 import { DatabaseSync } from 'node:sqlite'
-const db = new DatabaseSync('C:/Users/LENOVO/.dsh/profiles/desktop/merchant-browser-wall/product.db')
+const db = new DatabaseSync('C:/Users/YOUR_USERNAME/.dsh/profiles/desktop/merchant-browser-wall/product.db')
 const n = sql => db.prepare(sql).get().n
 console.log(JSON.stringify({
   crossGroups: n('SELECT COUNT(*) n FROM (SELECT canonical_id FROM product_mapping GROUP BY canonical_id HAVING COUNT(DISTINCT store_id) > 1)'),

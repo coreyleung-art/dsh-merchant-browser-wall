@@ -13,9 +13,9 @@
   "records_count": 809,
   "page_count": 1,
   "has_more": false,
-  "record_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl5zCCtZu2zHGsX-0.ndjson",
+  "record_file": "C:\\Users\\YOUR_USERNAME\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl5zCCtZu2zHGsX-0.ndjson",
   "record_file_size_bytes": 112656,
-  "manifest_file": "C:\\Users\\LENOVO\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl5zCCtZu2zHGsX-0.manifest.json",
+  "manifest_file": "C:\\Users\\YOUR_USERNAME\\Documents\\deepseek-harness\\default-workspace\\merchant-browser-wall\\dev-artifacts\\feishu-base\\records\\tbl5zCCtZu2zHGsX-0.manifest.json",
   "columns": {
     "record_id": {
       "physical_type": "string",
